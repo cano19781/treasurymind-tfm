@@ -1,0 +1,72 @@
+{
+  "nombre": "piloto_referencia_haiku",
+  "descripcion": "Configuración de referencia (SQL en un único paso) sobre las preguntas single-hop específicas",
+  "modelo": "claude-haiku-5-5",
+  "esfuerzo": "medium",
+  "max_tokens": 8000,
+  "repeticiones": 3,
+  "filtro": {
+    "hops": "Single-hop",
+    "naturaleza": "Específica"
+  },
+  "fecha_referencia": "2026-04-30",
+  "prompt_sistema": "prompts/sistema_referencia_v1.txt",
+  "ddl": "sql/2_Modelo_Nucleo_DDL.sql",
+  "conjunto_evaluacion": "data/ground-truth_v2.xlsx",
+  "base_datos": {
+    "servidor": ".\\SQLEXPRESS",
+    "nombre": "TreasuryMindTFM",
+    "driver": "ODBC Driver 18 for SQL Server",
+    "timeout_s": 30
+  },
+  "precios_usd_por_millon": {
+    "_fuente": "https://platform.claude.com/docs/en/about-claude/pricing (consultado el 4 de noviembre de 2026; prompts de hasta 100.000 tokens)",
+    "entrada": 0.1,
+    "salida": 0.5,
+    "cache_lectura": 0.01,
+    "cache_escritura_5m": 0.125
+  },
+  "tope_coste_usd": 2.0,
+  "tokens_estimados_por_llamada": {
+    "entrada": 11500,
+    "salida": 1500
+  },
+  "preguntas": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q009",
+    "Q010",
+    "Q011",
+    "Q012",
+    "Q013",
+    "Q014",
+    "Q015",
+    "Q016",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q020",
+    "Q021",
+    "Q022",
+    "Q023",
+    "Q024",
+    "Q025",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q029",
+    "Q030"
+  ],
+  "modelos_devueltos": [
+    "claude-haiku-5-5"
+  ],
+  "huella_prompt_sha256": "056016b4e978302e2a1c5bbf6fb654c46358d889665044b2dfe352161a841115",
+  "fecha_ejecucion": "2026-11-07T16:32:01",
+  "coste_total_usd": 0.023609
+}

@@ -1,0 +1,14 @@
+# Entorno y secretos
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyCharm
+.idea/
+
+# Ejecuciones de prueba (las ejecuciones completas sí se versionan)
+resultados/*_prueba/
