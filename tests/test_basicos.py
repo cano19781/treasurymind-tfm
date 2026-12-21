@@ -44,7 +44,7 @@ def test_comparacion_ignora_orden_de_filas_y_columnas():
     ref = Resultado(["a", "b"], [(1, "x"), (2, "y")])
     gen = Resultado(["b2", "a2"], [("y", 2), ("x", 1)])
     r = comparar(ref, gen)
-    assert r["principal"] and not r["estricta"] and r["flexible"]
+    assert r["principal"] and r["mismas_columnas"] and not r["estricta"]
 
 
 def test_comparacion_detecta_diferencias():
@@ -57,7 +57,17 @@ def test_flexible_admite_columnas_adicionales():
     ref = Resultado(["isin"], [("ES1",), ("ES2",)])
     gen = Resultado(["isin", "nombre"], [("ES2", "B"), ("ES1", "A")])
     r = comparar(ref, gen)
-    assert not r["principal"] and r["flexible"]
+    assert r["principal"] and not r["mismas_columnas"]
+
+
+def test_las_columnas_deben_coincidir_fila_a_fila():
+    # Mismos valores en cada columna, pero emparejados en filas distintas: no es correcta.
+    ref = Resultado(["cartera", "importe"], [("A", 1), ("B", 2)])
+    gen = Resultado(["cartera", "importe", "extra"], [("A", 2, "x"), ("B", 1, "y")])
+    assert not comparar(ref, gen)["principal"]
+    # Columna adicional con los mismos valores que otra: se prueba cada asignación posible.
+    gen2 = Resultado(["copia", "cartera", "importe"], [(1, "A", 1), (2, "B", 2)])
+    assert comparar(ref, gen2)["principal"]
 
 
 def test_orden_en_consultas_con_top():

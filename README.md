@@ -23,7 +23,7 @@ Todos los datos son sintéticos o públicos. Las entidades del modelo son fictic
 
 - Python 3.12.
 - SQL Server 2016 o posterior (probado con SQL Server 2025 Express) y ODBC Driver 18 for SQL Server.
-- Una clave de la API de Anthropic.
+- Una clave de la API de cada proveedor que se vaya a usar: Anthropic (`ANTHROPIC_API_KEY`), OpenAI (`OPENAI_API_KEY`) o Google (`GEMINI_API_KEY`, proveedor `google`). El proveedor se indica con `"proveedor"` en la configuración (por defecto, `anthropic`).
 
 ## Puesta en marcha
 
@@ -47,6 +47,25 @@ La configuración de referencia genera la consulta SQL en un único paso, sin ci
 ```
 
 Las consultas generadas se validan antes de ejecutarse (solo se admite una sentencia `SELECT` o `WITH`) y se ejecutan dentro de una transacción que siempre se deshace.
+
+## Agente con ciclo de razonamiento y acción (ReAct)
+
+El agente (`src/treasurymind/agente.py`) dispone de dos herramientas de solo lectura (`src/treasurymind/herramientas.py`): `consultar_esquema`, que devuelve la definición de las tablas indicadas, y `ejecutar_sql`, que ejecuta una consulta y devuelve las primeras filas o el error, de modo que el agente puede corregirla. El número de pasos está limitado (`max_pasos` en la configuración) y cada ejecución guarda su traza en `trazas.jsonl`.
+
+```
+.venv\Scripts\python scripts/ejecutar_piloto.py --config config/agente_haiku_120.json --limite 3 --repeticiones 1   # prueba corta
+.venv\Scripts\python scripts/ejecutar_piloto.py --config config/agente_haiku_120.json                               # 120 preguntas × 3
+```
+
+## Interfaz web
+
+La interfaz de consulta se construye solo con la biblioteca estándar de Python y únicamente acepta conexiones desde la propia máquina:
+
+```
+.venv\Scripts\python scripts/interfaz.py      # abrir http://127.0.0.1:8501
+```
+
+Por defecto responde con el agente; con `--config config/piloto_120.json` usa la configuración de referencia. Para cada pregunta muestra el resultado, la consulta SQL ejecutada y los datos de trazabilidad (configuración, versión del prompt, pasos del ciclo, tokens y tiempo). Cada consulta se registra en `resultados/interfaz/registro.jsonl`.
 
 ## Licencia
 

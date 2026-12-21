@@ -1,0 +1,26 @@
+[
+ {
+  "pregunta": "¿Cuántos instrumentos de renta variable hay registrados?",
+  "sql": "SELECT COUNT(*) AS NumInstrumentos\nFROM Agentes.DimInstrumento\nWHERE TipoActivo = 'Renta Variable';"
+ },
+ {
+  "pregunta": "¿Cómo se reparte por trimestre de 2025 el importe en euros de las llamadas de capital?",
+  "sql": "SELECT YEAR(FechaFlujo) AS Anio, DATEPART(QUARTER, FechaFlujo) AS Trimestre, SUM(ImporteEUR) AS ImporteEUR\nFROM Agentes.FactCashFlow\nWHERE TipoFlujo = 'LLAMADA_CAPITAL' AND FechaFlujo BETWEEN '2025-01-01' AND '2025-12-31'\nGROUP BY YEAR(FechaFlujo), DATEPART(QUARTER, FechaFlujo)\nORDER BY Anio, Trimestre;"
+ },
+ {
+  "pregunta": "¿Qué nominal se vendió en 2025 a cada tipo de contraparte?",
+  "sql": "SELECT c.TipoContraparte, SUM(o.Nominal) AS NominalVendido\nFROM Agentes.FactOperacion o\nJOIN Agentes.DimContraparte c ON c.ContraparteId = o.ContraparteId\nWHERE o.CompraVenta = 'Venta' AND o.EstadoOperacion <> 'Cancelada'\n  AND o.FechaOperacion BETWEEN '2025-01-01' AND '2025-12-31'\nGROUP BY c.TipoContraparte;"
+ },
+ {
+  "pregunta": "¿Qué gestora tiene más fondos de Direct Lending?",
+  "sql": "SELECT TOP 1 g.NomGestora, COUNT(*) AS NumFondos\nFROM Agentes.DimFondoAlternativo f\nJOIN Agentes.DimGestora g ON g.GestoraId = f.GestoraId\nWHERE f.Vertical = 'Direct Lending'\nGROUP BY g.NomGestora\nORDER BY NumFondos DESC;"
+ },
+ {
+  "pregunta": "¿Qué acciones en cartera tienen un valor de mercado superior a 10 millones de euros a 30-04-2026?",
+  "sql": "SELECT i.ISIN, v.ValorMercadoEUR\nFROM Agentes.FactValoracion v\nJOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId\nWHERE v.FechaValoracion = '2026-04-30' AND i.TipoActivo = 'Renta Variable'\n  AND v.ValorMercadoEUR > 10000000;"
+ },
+ {
+  "pregunta": "¿Qué porcentaje de las operaciones de 2025 se contrató con cámaras de compensación?",
+  "sql": "SELECT 100.0 * SUM(CASE WHEN c.TipoContraparte = 'Cámara de Compensación' THEN 1 ELSE 0 END) / COUNT(*) AS PctOperaciones\nFROM Agentes.FactOperacion o\nJOIN Agentes.DimContraparte c ON c.ContraparteId = o.ContraparteId\nWHERE o.EstadoOperacion <> 'Cancelada' AND o.FechaOperacion BETWEEN '2025-01-01' AND '2025-12-31';"
+ }
+]

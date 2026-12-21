@@ -1,0 +1,4043 @@
+﻿id;tipo;repeticion;ambigua;estado;tipo_error;detalle_error;correcta;correcta_estricta;correcta_mismas_columnas;filas_referencia;filas_generadas;sql_generada;stop_reason;tokens_entrada;tokens_salida;tokens_cache_lectura;tokens_cache_escritura;coste_usd;latencia_ms;pasos;llamadas_herramientas;errores_corregidos;firma
+Q001;Single-hop específica;1;False;ejecutada;;;True;False;False;2;2;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, i.FechaVencimiento
+FROM Agentes.DimInstrumento AS i
+WHERE i.EsCallable = 1
+  AND i.FechaVencimiento >= '2027-01-01'
+  AND i.FechaVencimiento < '2028-01-01'
+ORDER BY i.FechaVencimiento, i.ISIN, i.CodInstrumento;";completed;6;351;7034;7393;0.001171;4107;2;1;0;717e494f2053ba76
+Q001;Single-hop específica;2;False;ejecutada;;;True;False;False;2;2;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, i.FechaVencimiento
+FROM Agentes.DimInstrumento AS i
+WHERE i.EsCallable = 1
+  AND i.FechaVencimiento >= '2027-01-01'
+  AND i.FechaVencimiento < '2028-01-01';";completed;3;276;7034;0;0.000209;2867;1;0;0;717e494f2053ba76
+Q001;Single-hop específica;3;False;ejecutada;;;True;False;False;2;2;"SELECT
+    ISIN,
+    CodInstrumento,
+    NomInstrumento,
+    FechaVencimiento
+FROM Agentes.DimInstrumento
+WHERE EsCallable = 1
+  AND FechaVencimiento >= '2027-01-01'
+  AND FechaVencimiento < '2028-01-01';";completed;3;286;7034;0;0.000214;2775;1;0;0;717e494f2053ba76
+Q002;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumBonosLigadosInflacion
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Bono Ligado a Inflación';";completed;3;115;7019;15;0.00013;1536;1;0;0;992645f090e7ea8a
+Q002;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumBonosLigadosInflacion
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Bono Ligado a Inflación';";completed;6;183;14068;163;0.000253;3044;2;1;0;992645f090e7ea8a
+Q002;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumBonosLigadosInflacion
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Bono Ligado a Inflación';";completed;3;104;7034;0;0.000123;1315;1;0;0;992645f090e7ea8a
+Q003;Single-hop específica;1;False;ejecutada;;;False;False;False;2;2;"SELECT ISIN, CodInstrumento, NomInstrumento
+FROM Agentes.DimInstrumento
+WHERE FechaEmision >= '2020-01-01'
+  AND FechaEmision < '2021-01-01';";completed;3;209;7019;14;0.000177;2344;1;0;0;bae29f0bfd0251d4
+Q003;Single-hop específica;2;False;ejecutada;;;True;False;False;2;2;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, i.FechaEmision
+FROM Agentes.DimInstrumento AS i
+WHERE i.FechaEmision >= '2020-01-01'
+  AND i.FechaEmision < '2021-01-01';";completed;3;256;7033;0;0.000199;2603;1;0;0;48fd77686f5906de
+Q003;Single-hop específica;3;False;ejecutada;;;False;False;False;2;2;"SELECT ISIN, CodInstrumento
+FROM Agentes.DimInstrumento
+WHERE FechaEmision >= '2020-01-01'
+  AND FechaEmision < '2021-01-01'
+ORDER BY ISIN, CodInstrumento;";completed;3;212;7033;0;0.000177;2124;1;0;0;d310bfb94e1d932b
+Q004;Single-hop específica;1;False;ejecutada;;;True;False;False;8;8;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento
+FROM Agentes.DimInstrumento AS i
+WHERE i.Divisa = 'USD'
+ORDER BY i.ISIN, i.CodInstrumento;";completed;3;373;7019;13;0.000259;3863;1;0;0;6989ab07503ac1ee
+Q004;Single-hop específica;2;False;ejecutada;;;True;False;False;8;8;"SELECT ISIN, CodInstrumento
+FROM Agentes.DimInstrumento
+WHERE Divisa = 'USD';";completed;3;130;7032;0;0.000136;1533;1;0;0;7a80b738c8e2454c
+Q004;Single-hop específica;3;False;ejecutada;;;True;False;False;8;8;"SELECT ISIN, CodInstrumento, NomInstrumento
+FROM Agentes.DimInstrumento
+WHERE Divisa = 'USD';";completed;3;207;7032;0;0.000174;2146;1;0;0;6989ab07503ac1ee
+Q005;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagares
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Pagaré';";completed;3;69;7019;12;0.000106;1491;1;0;0;3ce104dad0febc10
+Q005;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagares
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Pagaré';";completed;3;73;7031;0;0.000107;1147;1;0;0;3ce104dad0febc10
+Q005;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagares
+FROM Agentes.DimInstrumento
+WHERE TipoProducto = 'Pagaré';";completed;6;142;14062;139;0.00023;3111;2;1;0;3ce104dad0febc10
+Q006;Single-hop específica;1;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagosDividendos_Ultimos12Meses
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30';";completed;6;468;14058;452;0.000432;4595;2;1;0;68921d36e33d88b2
+Q006;Single-hop específica;2;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagosDividendos
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30';";completed;6;237;14078;201;0.000285;2722;2;1;0;68921d36e33d88b2
+Q006;Single-hop específica;3;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPagosDividendos
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30';";completed;3;217;7039;0;0.000179;2149;1;0;0;68921d36e33d88b2
+Q007;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2026-01-01' AND '2026-03-31';";completed;3;174;7019;27;0.000161;1740;1;0;0;ee463039882358de
+Q007;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2026-01-01' AND '2026-03-31';";completed;6;219;14092;183;0.000274;2760;2;1;0;ee463039882358de
+Q007;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2026-01-01' AND '2026-03-31';";completed;6;216;14092;180;0.000272;2409;2;1;0;ee463039882358de
+Q008;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'CUPON'
+  AND EsRealizado = 0
+  AND FechaFlujo BETWEEN '2026-05-01' AND '2026-05-31';";completed;3;169;7019;25;0.000158;1621;1;0;0;aec93f6d666fc38a
+Q008;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'CUPON'
+  AND EsRealizado = 0
+  AND FechaFlujo BETWEEN '2026-05-01' AND '2026-05-31';";completed;3;148;7044;0;0.000145;1864;1;0;0;aec93f6d666fc38a
+Q008;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ImporteEUR) AS ImporteTotalEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'CUPON'
+  AND EsRealizado = 0
+  AND FechaFlujo BETWEEN '2026-05-01' AND '2026-05-31';";completed;3;145;7044;0;0.000143;1557;1;0;0;aec93f6d666fc38a
+Q009;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumeroOperacionesCompra
+FROM Agentes.FactOperacion
+WHERE CompraVenta = 'Compra'
+  AND EstadoOperacion <> 'Cancelada'
+  AND FechaOperacion BETWEEN '2026-03-01' AND '2026-03-31';";completed;3;137;7019;20;0.000141;1810;1;0;0;46f141d741da70ca
+Q009;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumOperacionesCompra
+FROM Agentes.FactOperacion
+WHERE CompraVenta = 'Compra'
+  AND EstadoOperacion <> 'Cancelada'
+  AND FechaOperacion BETWEEN '2026-03-01' AND '2026-03-31';";completed;3;105;7039;0;0.000123;1459;1;0;0;46f141d741da70ca
+Q009;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumOperacionesCompra
+FROM Agentes.FactOperacion
+WHERE CompraVenta = 'Compra'
+  AND EstadoOperacion <> 'Cancelada'
+  AND FechaOperacion BETWEEN '2026-03-01' AND '2026-03-31';";completed;3;114;7039;0;0.000128;1296;1;0;0;46f141d741da70ca
+Q010;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumOperacionesPendientes
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion = 'Pendiente';";completed;3;103;7019;14;0.000124;1421;1;0;0;62eeec4b501fd4a9
+Q010;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS OperacionesPendientesDeLiquidar
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion = 'Pendiente';";completed;3;85;7033;0;0.000113;1150;1;0;0;62eeec4b501fd4a9
+Q010;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS OperacionesPendientes
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion = 'Pendiente';";completed;3;74;7033;0;0.000108;1394;1;0;0;62eeec4b501fd4a9
+Q011;Single-hop específica;1;True;ejecutada;;;True;False;False;7;7;"SELECT
+    o.CodOperacionOrigen,
+    o.FechaOperacion,
+    o.FechaLiquidacion,
+    ca.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    o.TipoOperacion,
+    o.CompraVenta,
+    o.Nominal,
+    o.Importe,
+    o.Divisa,
+    cp.NomContraparte
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimCartera ca ON ca.CarteraId = o.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = o.InstrumentoId
+LEFT JOIN Agentes.DimContraparte cp ON cp.ContraparteId = o.ContraparteId
+WHERE o.FechaLiquidacion >= '2026-04-01'
+  AND o.FechaLiquidacion < '2026-05-01'
+  AND o.Divisa <> 'EUR'
+  AND o.EstadoOperacion = 'Liquidada';";completed;3;458;7019;22;0.000302;3666;1;0;0;ddbd0a60110d464e
+Q011;Single-hop específica;2;True;ejecutada;;;False;False;False;7;7;"SELECT
+    o.CodOperacionOrigen,
+    o.FechaLiquidacion,
+    i.ISIN,
+    i.CodInstrumento,
+    o.TipoOperacion,
+    o.CompraVenta,
+    o.Divisa,
+    o.Nominal,
+    o.Importe
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE o.FechaLiquidacion >= '2026-04-01'
+  AND o.FechaLiquidacion < '2026-05-01'
+  AND o.Divisa <> 'EUR'
+  AND o.EstadoOperacion = 'Liquidada';";completed;3;378;7041;0;0.00026;3471;1;0;0;99c610c03a0b932e
+Q011;Single-hop específica;3;True;ejecutada;;;False;False;False;7;7;"SELECT
+    o.CodOperacionOrigen,
+    o.FechaLiquidacion,
+    i.ISIN,
+    i.CodInstrumento,
+    o.CompraVenta,
+    o.TipoOperacion,
+    o.Nominal,
+    o.Importe,
+    o.Divisa
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE o.FechaLiquidacion >= '2026-04-01'
+  AND o.FechaLiquidacion < '2026-05-01'
+  AND o.Divisa <> 'EUR'
+  AND o.EstadoOperacion = 'Liquidada'
+ORDER BY o.FechaLiquidacion, o.CodOperacionOrigen;";completed;3;550;7041;0;0.000346;4713;1;0;0;99c610c03a0b932e
+Q012;Single-hop específica;1;False;ejecutada;;;False;False;False;3;3;"SELECT NomEmisor
+FROM Agentes.DimEmisor
+WHERE Sector = 'Utilities'
+ORDER BY NomEmisor;";completed;3;109;7019;14;0.000127;1464;1;0;0;185a9ad81b99da13
+Q012;Single-hop específica;2;False;ejecutada;;;False;False;False;3;3;"SELECT NomEmisor
+FROM Agentes.DimEmisor
+WHERE Sector = 'Utilities';";completed;3;120;7033;0;0.000131;1524;1;0;0;185a9ad81b99da13
+Q012;Single-hop específica;3;False;ejecutada;;;False;False;False;3;3;"SELECT NomEmisor
+FROM Agentes.DimEmisor
+WHERE Sector = 'Utilities';";completed;3;82;7033;0;0.000112;1086;1;0;0;185a9ad81b99da13
+Q013;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumEmisoresSoberanos
+FROM Agentes.DimEmisor
+WHERE TipoEmisor = 'Soberano';";completed;3;87;7019;14;0.000116;1265;1;0;0;992645f090e7ea8a
+Q013;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumEmisoresSoberanos
+FROM Agentes.DimEmisor
+WHERE TipoEmisor = 'Soberano';";completed;3;65;7033;0;0.000103;984;1;0;0;992645f090e7ea8a
+Q013;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumEmisoresSoberanos
+FROM Agentes.DimEmisor
+WHERE TipoEmisor = 'Soberano';";completed;3;76;7033;0;0.000109;1002;1;0;0;992645f090e7ea8a
+Q014;Single-hop específica;1;False;ejecutada;;;False;False;False;1;1;"SELECT NomCartera
+FROM Agentes.DimCartera
+WHERE ClasificacionContable = 'HTCS';";completed;3;91;7019;16;0.000118;1520;1;0;0;323c63d8010572c2
+Q014;Single-hop específica;2;False;ejecutada;;;False;False;False;1;1;"SELECT NomCartera
+FROM Agentes.DimCartera
+WHERE ClasificacionContable = 'HTCS';";completed;3;117;7035;0;0.000129;1240;1;0;0;323c63d8010572c2
+Q014;Single-hop específica;3;False;ejecutada;;;False;False;False;1;1;"SELECT NomCartera
+FROM Agentes.DimCartera
+WHERE ClasificacionContable = 'HTCS';";completed;3;143;7035;0;0.000142;1554;1;0;0;323c63d8010572c2
+Q015;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumCarterasActivas
+FROM Agentes.DimCartera
+WHERE Activa = 1;";completed;3;66;7019;13;0.000105;1058;1;0;0;992645f090e7ea8a
+Q015;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumCarterasActivas
+FROM Agentes.DimCartera
+WHERE Activa = 1;";completed;3;83;7032;0;0.000112;1003;1;0;0;992645f090e7ea8a
+Q015;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumeroCarterasActivas
+FROM Agentes.DimCartera
+WHERE Activa = 1;";completed;3;80;7032;0;0.000111;1244;1;0;0;992645f090e7ea8a
+Q016;Single-hop específica;1;False;ejecutada;;;True;False;False;3;3;"SELECT f.NomFondo, i.ISIN, i.CodInstrumento
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = f.InstrumentoId
+WHERE f.Vertical = 'Private Equity'
+  AND f.Vintage = 2016;";completed;3;312;7019;18;0.000229;2895;1;0;0;1ce683d404c78365
+Q016;Single-hop específica;2;False;ejecutada;;;True;False;False;3;3;"SELECT f.NomFondo, i.ISIN, i.CodInstrumento
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = f.InstrumentoId
+WHERE f.Vertical = 'Private Equity'
+  AND f.Vintage = 2016;";completed;3;262;7037;0;0.000202;2350;1;0;0;1ce683d404c78365
+Q016;Single-hop específica;3;False;ejecutada;;;True;True;True;3;3;"SELECT NomFondo
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical = 'Private Equity'
+  AND Vintage = 2016;";completed;3;137;7037;0;0.000139;1332;1;0;0;cd66c8cca538d546
+Q017;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumFondosInfraestructuras
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical = 'Infraestructuras';";completed;3;95;7019;15;0.00012;1689;1;0;0;a4f9f9628553a233
+Q017;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumFondosInfraestructuras
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical = 'Infraestructuras';";completed;3;91;7034;0;0.000116;1194;1;0;0;a4f9f9628553a233
+Q017;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumFondosInfraestructuras
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical = 'Infraestructuras';";completed;3;83;7034;0;0.000112;1362;1;0;0;a4f9f9628553a233
+Q018;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT InflacionPct
+FROM Agentes.FactInflacionAnual
+WHERE Anio = 2022
+  AND Pais = 'España';";completed;6;148;14055;172;0.000237;2574;2;1;0;c4e19e831c49811e
+Q018;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT InflacionPct
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'España'
+  AND Anio = 2022;";completed;3;81;7036;0;0.000111;1169;1;0;0;c4e19e831c49811e
+Q018;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT InflacionPct
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'España'
+  AND Anio = 2022;";completed;3;74;7036;0;0.000108;1369;1;0;0;c4e19e831c49811e
+Q019;Single-hop específica;1;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'España'
+  AND InflacionPct > 4
+ORDER BY Anio;";completed;6;140;14057;158;0.000231;2113;2;1;0;4e2133911612b40f
+Q019;Single-hop específica;2;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'España'
+  AND InflacionPct > 4
+ORDER BY Anio;";completed;3;105;7038;0;0.000123;1453;1;0;0;4e2133911612b40f
+Q019;Single-hop específica;3;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'España'
+  AND InflacionPct > 4
+ORDER BY Anio;";completed;6;97;14076;85;0.0002;1687;2;1;0;4e2133911612b40f
+Q020;Single-hop específica;1;False;ejecutada;;;False;False;False;2;2;"SELECT NomContraparte
+FROM Agentes.DimContraparte
+WHERE TipoContraparte = 'Cámara de Compensación';";completed;3;114;7019;14;0.000129;1556;1;0;0;bef92b411befe81b
+Q020;Single-hop específica;2;False;ejecutada;;;False;False;False;2;2;"SELECT NomContraparte
+FROM Agentes.DimContraparte
+WHERE TipoContraparte = 'Cámara de Compensación'
+ORDER BY NomContraparte;";completed;6;212;14066;214;0.000274;3343;2;1;0;bef92b411befe81b
+Q020;Single-hop específica;3;False;ejecutada;;;True;False;True;2;2;"SELECT NomContraparte, CodContraparte, Pais
+FROM Agentes.DimContraparte
+WHERE TipoContraparte = 'Cámara de Compensación';";completed;9;297;21332;451;0.000419;4255;3;2;0;c05b03bd64175eeb
+Q021;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumFechasCallPrevistas
+FROM Agentes.FactCalendarioCall
+WHERE FechaCall >= '2027-01-01'
+  AND FechaCall < '2028-01-01';";completed;3;151;7019;17;0.000148;1677;1;0;0;3b56e658fcd7247f
+Q021;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumeroFechasCallPrevistas
+FROM Agentes.FactCalendarioCall
+WHERE FechaCall >= '2027-01-01'
+  AND FechaCall < '2028-01-01';";completed;6;179;14072;159;0.000251;2307;2;1;0;3b56e658fcd7247f
+Q021;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumeroFechasCallPrevistas
+FROM Agentes.FactCalendarioCall
+WHERE FechaCall >= '2027-01-01'
+  AND FechaCall < '2028-01-01';";completed;6;117;14072;97;0.000212;2627;2;1;0;3b56e658fcd7247f
+Q022;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumRelacionesCobertura
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND TipoCobertura = 'VR'
+  AND EstadoCobertura = 'Activa';";completed;6;172;14064;172;0.000249;2614;2;1;0;992645f090e7ea8a
+Q022;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumRelacionesCobertura
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND TipoCobertura = 'VR'
+  AND EstadoCobertura = 'Activa';";completed;3;104;7045;0;0.000123;1349;1;0;0;992645f090e7ea8a
+Q022;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumRelacionesCoberturaValorRazonableActivas
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND TipoCobertura = 'VR'
+  AND EstadoCobertura = 'Activa';";completed;6;194;14090;168;0.00026;3033;2;1;0;992645f090e7ea8a
+Q023;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumCoberturasDiscontinuadas
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Discontinuada';";completed;3;124;7019;22;0.000135;1551;1;0;0;c849eec852fc93d8
+Q023;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumCoberturasDiscontinuadas
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Discontinuada';";completed;3;126;7041;0;0.000134;2150;1;0;0;c849eec852fc93d8
+Q023;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumCoberturasDiscontinuadas
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Discontinuada';";completed;3;132;7041;0;0.000137;1497;1;0;0;c849eec852fc93d8
+Q024;Single-hop específica;1;False;ejecutada;;;True;False;False;4;4;"SELECT ISIN, CodInstrumentoMercado, NomInstrumento
+FROM Agentes.DimInstrumentoMercado
+WHERE Rating = 'BBB-';";completed;6;308;14052;516;0.00036;3442;2;1;0;43b4bb22fb2c4334
+Q024;Single-hop específica;2;False;ejecutada;;;True;False;False;4;4;"SELECT ISIN, CodInstrumentoMercado, NomInstrumento, Rating
+FROM Agentes.DimInstrumentoMercado
+WHERE Rating = 'BBB-';";completed;3;214;7033;0;0.000178;2138;1;0;0;a508d8b3d3464737
+Q024;Single-hop específica;3;False;ejecutada;;;True;False;False;4;4;"SELECT ISIN, CodInstrumentoMercado, NomInstrumento, Rating
+FROM Agentes.DimInstrumentoMercado
+WHERE Rating = 'BBB-';";completed;3;212;7033;0;0.000177;2052;1;0;0;a508d8b3d3464737
+Q025;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumInstrumentosRentabilidadNegativaYTD
+FROM Agentes.FactPrecioMercado
+WHERE FechaPrecio = '2026-04-30'
+  AND RentabilidadYTD < 0;";completed;6;268;14066;279;0.00031;3203;2;1;0;0913ff949c847e4a
+Q025;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumInstrumentosRentabilidadNegativa
+FROM Agentes.FactPrecioMercado
+WHERE FechaPrecio = '2026-04-30'
+  AND RentabilidadYTD < 0;";completed;6;240;14094;223;0.000289;2921;2;1;0;0913ff949c847e4a
+Q025;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(DISTINCT pm.InstrumentoMercadoId) AS NumInstrumentosRentabilidadNegativa
+FROM Agentes.FactPrecioMercado pm
+WHERE pm.FechaPrecio = '2026-04-30'
+  AND pm.RentabilidadYTD < 0;";completed;6;245;14094;213;0.000291;3240;2;1;0;0913ff949c847e4a
+Q026;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPosicionesVivas
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30'
+  AND EstadoPosicion = 'Viva';";completed;6;202;14055;189;0.000266;3058;2;1;0;9e1578e53a441b56
+Q026;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPosicionesVivas
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30'
+  AND EstadoPosicion = 'Viva';";completed;3;94;7036;0;0.000118;1267;1;0;0;9e1578e53a441b56
+Q026;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT COUNT(*) AS NumPosicionesVivas
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30'
+  AND EstadoPosicion = 'Viva';";completed;3;116;7036;0;0.000129;1442;1;0;0;9e1578e53a441b56
+Q027;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30';";completed;3;127;7019;24;0.000137;1704;1;0;0;2b7a29c39d0fdc0e
+Q027;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30';";completed;3;178;7043;0;0.00016;2067;1;0;0;2b7a29c39d0fdc0e
+Q027;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion = '2026-04-30';";completed;3;102;7043;0;0.000122;1191;1;0;0;2b7a29c39d0fdc0e
+Q028;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(DV01) AS DV01Total
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo = '2026-04-30';";completed;3;117;7019;20;0.000131;1624;1;0;0;d3317e404944d4b0
+Q028;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(DV01) AS DV01TotalEUR
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo = '2026-04-30';";completed;3;138;7039;0;0.00014;1723;1;0;0;d3317e404944d4b0
+Q028;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(DV01) AS DV01Total
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo = '2026-04-30';";completed;3;132;7039;0;0.000137;1433;1;0;0;d3317e404944d4b0
+Q029;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+FROM Agentes.FactValoracion
+WHERE FechaValoracion = '2026-04-30';";completed;3;91;7019;24;0.000119;1512;1;0;0;e7026f286ca81e49
+Q029;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+FROM Agentes.FactValoracion
+WHERE FechaValoracion = '2026-04-30';";completed;3;134;7043;0;0.000138;1613;1;0;0;e7026f286ca81e49
+Q029;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+FROM Agentes.FactValoracion
+WHERE FechaValoracion = '2026-04-30';";completed;3;99;7043;0;0.00012;1177;1;0;0;e7026f286ca81e49
+Q030;Single-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ResultadoNoRealizadoEUR) AS ResultadoNoRealizadoTotalEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable = '2026-03-31';";completed;6;178;14059;191;0.000254;2358;2;1;0;c3ed3bb3e1c93587
+Q030;Single-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ResultadoNoRealizadoEUR) AS ResultadoNoRealizadoTotalEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable = '2026-03-31';";completed;6;164;14080;156;0.000243;2184;2;1;0;c3ed3bb3e1c93587
+Q030;Single-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(ResultadoNoRealizadoEUR) AS ResultadoNoRealizadoTotalEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable = '2026-03-31';";completed;3;134;7040;0;0.000138;1635;1;0;0;c3ed3bb3e1c93587
+Q031;Single-hop abstracta;1;False;ejecutada;;;True;False;False;4;4;"SELECT
+    TipoActivo,
+    COUNT(*) AS NumInstrumentos,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS PctInstrumentos
+FROM Agentes.DimInstrumento
+WHERE TipoActivo IS NOT NULL
+GROUP BY TipoActivo
+ORDER BY TipoActivo;";completed;3;157;7019;15;0.000151;1663;1;0;0;2a79dd98ca63303b
+Q031;Single-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT TipoActivo, COUNT(*) AS NumeroInstrumentos
+FROM Agentes.DimInstrumento
+WHERE TipoActivo IS NOT NULL
+GROUP BY TipoActivo
+ORDER BY TipoActivo;";completed;3;116;7034;0;0.000129;1362;1;0;0;1d334aeb8da3efa5
+Q031;Single-hop abstracta;3;False;ejecutada;;;True;False;False;4;4;"SELECT
+    TipoActivo,
+    COUNT(*) AS NumInstrumentos,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS Porcentaje
+FROM Agentes.DimInstrumento
+WHERE TipoActivo IS NOT NULL
+GROUP BY TipoActivo
+ORDER BY TipoActivo;";completed;3;186;7034;0;0.000164;2029;1;0;0;2a79dd98ca63303b
+Q032;Single-hop abstracta;1;False;ejecutada;;;True;True;True;5;5;"SELECT a.Anio, COUNT(i.InstrumentoId) AS NumInstrumentos
+FROM (VALUES (2026), (2027), (2028), (2029), (2030)) a(Anio)
+LEFT JOIN Agentes.DimInstrumento i
+    ON i.FechaVencimiento >= DATEFROMPARTS(a.Anio, 1, 1)
+   AND i.FechaVencimiento < DATEFROMPARTS(a.Anio + 1, 1, 1)
+GROUP BY a.Anio
+ORDER BY a.Anio;";completed;3;334;7019;21;0.00024;2700;1;0;0;6bcc836f0d7385f0
+Q032;Single-hop abstracta;2;False;ejecutada;;;True;True;True;5;5;"WITH Anios AS (
+    SELECT Anio
+    FROM (VALUES (2026), (2027), (2028), (2029), (2030)) v(Anio)
+)
+SELECT a.Anio, COUNT(i.InstrumentoId) AS NumInstrumentos
+FROM Anios a
+LEFT JOIN Agentes.DimInstrumento i
+    ON i.FechaVencimiento >= DATEFROMPARTS(a.Anio, 1, 1)
+   AND i.FechaVencimiento < DATEFROMPARTS(a.Anio + 1, 1, 1)
+GROUP BY a.Anio
+ORDER BY a.Anio;";completed;3;300;7040;0;0.000221;2606;1;0;0;6bcc836f0d7385f0
+Q032;Single-hop abstracta;3;False;ejecutada;;;True;True;True;5;5;"WITH Anios AS (
+    SELECT Anio
+    FROM (VALUES (2026), (2027), (2028), (2029), (2030)) AS v(Anio)
+)
+SELECT a.Anio, COUNT(i.InstrumentoId) AS NumInstrumentos
+FROM Anios a
+LEFT JOIN Agentes.DimInstrumento i
+    ON i.FechaVencimiento >= DATEFROMPARTS(a.Anio, 1, 1)
+   AND i.FechaVencimiento < DATEFROMPARTS(a.Anio + 1, 1, 1)
+GROUP BY a.Anio
+ORDER BY a.Anio;";completed;3;329;7040;0;0.000235;2976;1;0;0;6bcc836f0d7385f0
+Q033;Single-hop abstracta;1;False;ejecutada;;;True;True;True;5;5;"SELECT Divisa, COUNT(*) AS NumInstrumentos
+FROM Agentes.DimInstrumento
+WHERE Divisa IS NOT NULL
+GROUP BY Divisa
+ORDER BY NumInstrumentos DESC;";completed;3;140;7019;12;0.000142;1735;1;0;0;e409fd18538fe30f
+Q033;Single-hop abstracta;2;False;ejecutada;;;True;True;True;5;5;"SELECT Divisa, COUNT(*) AS NumInstrumentos
+FROM Agentes.DimInstrumento
+WHERE Divisa IS NOT NULL
+GROUP BY Divisa
+ORDER BY NumInstrumentos DESC;";completed;3;151;7031;0;0.000146;2031;1;0;0;e409fd18538fe30f
+Q033;Single-hop abstracta;3;False;ejecutada;;;True;True;True;5;5;"SELECT Divisa, COUNT(*) AS NumInstrumentos
+FROM Agentes.DimInstrumento
+WHERE Divisa IS NOT NULL
+GROUP BY Divisa
+ORDER BY NumInstrumentos DESC;";completed;3;141;7031;0;0.000141;1616;1;0;0;e409fd18538fe30f
+Q034;Single-hop abstracta;1;True;ejecutada;;;True;True;True;10;10;"SELECT
+    YEAR(FechaFlujo) AS Anio,
+    MONTH(FechaFlujo) AS Mes,
+    SUM(ImporteEUR) AS ImporteDividendosCobradosEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30'
+GROUP BY YEAR(FechaFlujo), MONTH(FechaFlujo)
+ORDER BY Anio, Mes;";completed;3;233;7019;23;0.00019;1927;1;0;0;8a49c6b6a1acfae6
+Q034;Single-hop abstracta;2;True;ejecutada;;;True;True;True;10;10;"-- «Último año» es ambiguo; se interpreta como los últimos 12 meses: 2025-05-01 a 2026-04-30.
+SELECT
+    YEAR(FechaFlujo) AS Anio,
+    MONTH(FechaFlujo) AS Mes,
+    SUM(ImporteEUR) AS ImporteDividendosCobradosEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30'
+GROUP BY YEAR(FechaFlujo), MONTH(FechaFlujo)
+ORDER BY Anio, Mes;";completed;3;1008;7042;0;0.000575;8615;1;0;0;8a49c6b6a1acfae6
+Q034;Single-hop abstracta;3;True;ejecutada;;;True;True;True;10;10;"SELECT
+    YEAR(FechaFlujo) AS Anio,
+    MONTH(FechaFlujo) AS Mes,
+    SUM(ImporteEUR) AS ImporteDividendosCobradosEUR
+FROM Agentes.FactCashFlow
+WHERE TipoFlujo = 'DIVIDENDO'
+  AND EsRealizado = 1
+  AND FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30'
+GROUP BY YEAR(FechaFlujo), MONTH(FechaFlujo)
+ORDER BY Anio, Mes;";completed;6;329;14084;378;0.000353;3163;2;1;0;8a49c6b6a1acfae6
+Q035;Single-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    TipoFlujo,
+    SUM(ImporteEUR) AS ImportePrevistoEUR
+FROM Agentes.FactCashFlow
+WHERE EsRealizado = 0
+  AND FechaFlujo BETWEEN '2026-05-01' AND '2026-12-31'
+  AND TipoFlujo IS NOT NULL
+GROUP BY TipoFlujo
+ORDER BY SUM(ImporteEUR) DESC;";completed;3;255;7019;21;0.000201;2301;1;0;0;68bb495ac0dd8938
+Q035;Single-hop abstracta;2;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    TipoFlujo,
+    SUM(ImporteEUR) AS ImportePrevistoEUR
+FROM Agentes.FactCashFlow
+WHERE FechaFlujo BETWEEN '2026-05-01' AND '2026-12-31'
+  AND EsRealizado = 0
+  AND TipoFlujo IS NOT NULL
+GROUP BY TipoFlujo
+ORDER BY SUM(ImporteEUR) DESC;";completed;3;286;7040;0;0.000214;3430;1;0;0;68bb495ac0dd8938
+Q035;Single-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    TipoFlujo,
+    SUM(ImporteEUR) AS ImportePrevistoEUR
+FROM Agentes.FactCashFlow
+WHERE FechaFlujo BETWEEN '2026-05-01' AND '2026-12-31'
+  AND EsRealizado = 0
+GROUP BY TipoFlujo
+ORDER BY SUM(ImporteEUR) DESC;";completed;6;374;14080;334;0.00037;4068;2;1;0;68bb495ac0dd8938
+Q036;Single-hop abstracta;1;False;ejecutada;;;True;True;True;2;2;"SELECT CompraVenta, COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND EstadoOperacion <> 'Cancelada'
+GROUP BY CompraVenta;";completed;6;217;14057;216;0.000277;2632;2;1;0;55f3474666151d80
+Q036;Single-hop abstracta;2;False;ejecutada;;;True;True;True;2;2;"SELECT CompraVenta, COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND EstadoOperacion <> 'Cancelada'
+GROUP BY CompraVenta;";completed;3;202;7038;0;0.000172;2391;1;0;0;55f3474666151d80
+Q036;Single-hop abstracta;3;False;ejecutada;;;True;False;False;2;2;"SELECT
+    CompraVenta,
+    COUNT(*) AS NumOperaciones,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS PorcentajeOperaciones
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion <> 'Cancelada'
+  AND FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY CompraVenta
+ORDER BY CompraVenta;";completed;3;340;7038;0;0.000241;3067;1;0;0;44c431d19369ed78
+Q037;Single-hop abstracta;1;False;ejecutada;;;True;False;False;2;2;"SELECT TOP (2)
+    YEAR(o.FechaOperacion) AS Anio,
+    MONTH(o.FechaOperacion) AS Mes,
+    COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion o
+WHERE o.FechaOperacion >= '2025-01-01'
+  AND o.FechaOperacion < '2026-01-01'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY YEAR(o.FechaOperacion), MONTH(o.FechaOperacion)
+ORDER BY COUNT(*) DESC, MONTH(o.FechaOperacion);";completed;6;350;14060;307;0.000355;3550;2;1;0;229cdf088dafea70
+Q037;Single-hop abstracta;2;False;ejecutada;;;True;False;False;2;2;"SELECT TOP (2)
+    YEAR(FechaOperacion) AS Anio,
+    MONTH(FechaOperacion) AS Mes,
+    COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE FechaOperacion >= '2025-01-01'
+  AND FechaOperacion < '2026-01-01'
+  AND EstadoOperacion <> 'Cancelada'
+GROUP BY YEAR(FechaOperacion), MONTH(FechaOperacion)
+ORDER BY NumOperaciones DESC, Mes;";completed;3;230;7041;0;0.000186;2105;1;0;0;229cdf088dafea70
+Q037;Single-hop abstracta;3;False;ejecutada;;;True;False;False;2;2;"SELECT TOP (2)
+    YEAR(FechaOperacion) AS Anio,
+    MONTH(FechaOperacion) AS Mes,
+    COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE FechaOperacion BETWEEN '2025-01-01' AND '2025-12-31'
+  AND EstadoOperacion <> 'Cancelada'
+GROUP BY YEAR(FechaOperacion), MONTH(FechaOperacion)
+ORDER BY NumOperaciones DESC;";completed;3;187;7041;0;0.000164;2001;1;0;0;229cdf088dafea70
+Q038;Single-hop abstracta;1;False;ejecutada;;;True;True;True;3;3;"SELECT TipoOperacion, COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion <> 'Cancelada'
+  AND TipoOperacion IS NOT NULL
+GROUP BY TipoOperacion
+ORDER BY NumOperaciones DESC;";completed;3;298;7019;12;0.000221;2930;1;0;0;161788e402df85d5
+Q038;Single-hop abstracta;2;False;ejecutada;;;True;True;True;3;3;"SELECT o.TipoOperacion, COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion o
+WHERE o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion <= '2026-04-30'
+  AND o.TipoOperacion IS NOT NULL
+GROUP BY o.TipoOperacion
+ORDER BY NumOperaciones DESC, o.TipoOperacion;";completed;6;503;14062;431;0.000447;5019;2;1;0;161788e402df85d5
+Q038;Single-hop abstracta;3;False;ejecutada;;;True;True;True;3;3;"SELECT
+    TipoOperacion,
+    COUNT(*) AS NumOperaciones
+FROM Agentes.FactOperacion
+WHERE FechaOperacion <= '2026-04-30'
+  AND EstadoOperacion <> 'Cancelada'
+  AND TipoOperacion IS NOT NULL
+GROUP BY TipoOperacion
+ORDER BY NumOperaciones DESC;";completed;3;413;7031;0;0.000277;4635;1;0;0;161788e402df85d5
+Q039;Single-hop abstracta;1;False;ejecutada;;;True;False;False;9;9;"SELECT
+    YEAR(FechaOperacion) AS Anio,
+    MONTH(FechaOperacion) AS Mes,
+    COUNT(*) AS OperacionesCanceladas
+FROM Agentes.FactOperacion
+WHERE EstadoOperacion = 'Cancelada'
+  AND FechaOperacion BETWEEN '2025-01-01' AND '2025-12-31'
+GROUP BY YEAR(FechaOperacion), MONTH(FechaOperacion)
+ORDER BY Anio, Mes;";completed;3;212;7019;18;0.000179;2192;1;0;0;31967e1420ea54ad
+Q039;Single-hop abstracta;2;False;ejecutada;;;False;False;False;9;12;"WITH Meses AS (
+    SELECT Mes
+    FROM (VALUES
+        (1), (2), (3), (4), (5), (6),
+        (7), (8), (9), (10), (11), (12)
+    ) AS m(Mes)
+)
+SELECT
+    2025 AS Anio,
+    m.Mes,
+    COUNT(o.OperacionId) AS OperacionesCanceladas
+FROM Meses AS m
+LEFT JOIN Agentes.FactOperacion AS o
+    ON o.EstadoOperacion = 'Cancelada'
+    AND o.FechaOperacion >= DATEFROMPARTS(2025, m.Mes, 1)
+    AND o.FechaOperacion < DATEADD(MONTH, 1, DATEFROMPARTS(2025, m.Mes, 1))
+GROUP BY m.Mes
+ORDER BY m.Mes;";completed;3;408;7037;0;0.000275;3378;1;0;0;876fd3da02721b1e
+Q039;Single-hop abstracta;3;False;ejecutada;;;False;False;False;9;12;"WITH Meses AS (
+    SELECT Mes
+    FROM (VALUES (1), (2), (3), (4), (5), (6),
+                 (7), (8), (9), (10), (11), (12)) v(Mes)
+)
+SELECT
+    2025 AS Anio,
+    m.Mes,
+    COUNT(o.OperacionId) AS OperacionesCanceladas
+FROM Meses m
+LEFT JOIN Agentes.FactOperacion o
+    ON o.EstadoOperacion = 'Cancelada'
+   AND o.FechaOperacion >= DATEFROMPARTS(2025, m.Mes, 1)
+   AND o.FechaOperacion < DATEADD(MONTH, 1, DATEFROMPARTS(2025, m.Mes, 1))
+GROUP BY m.Mes
+ORDER BY m.Mes;";completed;3;393;7037;0;0.000267;3462;1;0;0;876fd3da02721b1e
+Q040;Single-hop abstracta;1;False;ejecutada;;;True;True;True;11;11;"SELECT Pais, COUNT(*) AS NumEmisores
+FROM Agentes.DimEmisor
+WHERE Pais IS NOT NULL
+GROUP BY Pais
+ORDER BY NumEmisores DESC, Pais;";completed;3;146;7019;14;0.000145;1969;1;0;0;1be0434a71991f0e
+Q040;Single-hop abstracta;2;False;ejecutada;;;True;False;False;11;11;"WITH EmisoresPorPais AS (
+    SELECT Pais, COUNT(*) AS NumEmisores
+    FROM Agentes.DimEmisor
+    WHERE Pais IS NOT NULL
+    GROUP BY Pais
+)
+SELECT
+    Pais,
+    NumEmisores,
+    100.0 * NumEmisores / SUM(NumEmisores) OVER () AS PctEmisores
+FROM EmisoresPorPais
+ORDER BY NumEmisores DESC, Pais;";completed;3;390;7033;0;0.000266;3406;1;0;0;3f56590b8878fdff
+Q040;Single-hop abstracta;3;False;ejecutada;;;True;False;False;11;11;"WITH EmisoresPorPais AS (
+    SELECT
+        e.Pais,
+        COUNT(*) AS NumeroEmisores
+    FROM Agentes.DimEmisor e
+    WHERE e.Pais IS NOT NULL
+    GROUP BY e.Pais
+)
+SELECT
+    Pais,
+    NumeroEmisores,
+    100.0 * NumeroEmisores / SUM(NumeroEmisores) OVER () AS PorcentajeEmisores
+FROM EmisoresPorPais
+ORDER BY NumeroEmisores DESC, Pais;";completed;6;740;14066;1628;0.000715;6577;2;1;0;3f56590b8878fdff
+Q041;Single-hop abstracta;1;False;ejecutada;;;True;True;True;10;10;"SELECT Sector, COUNT(*) AS NumeroEmisores
+FROM Agentes.DimEmisor
+WHERE Sector IS NOT NULL
+GROUP BY Sector
+ORDER BY NumeroEmisores DESC;";completed;3;122;7019;11;0.000133;1372;1;0;0;8917427960fd06a2
+Q041;Single-hop abstracta;2;False;ejecutada;;;True;True;True;10;10;"SELECT Sector, COUNT(*) AS NumEmisores
+FROM Agentes.DimEmisor
+WHERE Sector IS NOT NULL
+GROUP BY Sector
+ORDER BY NumEmisores DESC;";completed;3;125;7030;0;0.000133;1959;1;0;0;8917427960fd06a2
+Q041;Single-hop abstracta;3;False;ejecutada;;;True;True;True;10;10;"SELECT e.Sector, COUNT(*) AS NumEmisores
+FROM Agentes.DimEmisor e
+WHERE e.Sector IS NOT NULL
+GROUP BY e.Sector
+ORDER BY NumEmisores DESC;";completed;3;153;7030;0;0.000147;1979;1;0;0;8917427960fd06a2
+Q042;Single-hop abstracta;1;False;ejecutada;;;True;True;True;11;11;"SELECT
+    YEAR(Fecha) AS Anio,
+    AVG(ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion
+GROUP BY YEAR(Fecha)
+ORDER BY Anio;";completed;6;299;14059;409;0.000342;3549;2;1;0;b3ba73318168e457
+Q042;Single-hop abstracta;2;False;ejecutada;;;True;True;True;11;11;"SELECT
+    YEAR(c.Fecha) AS Anio,
+    AVG(c.ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion c
+WHERE EXISTS (
+    SELECT 1
+    FROM Agentes.DimFondoAlternativo f
+    WHERE f.InstrumentoId = c.InstrumentoId
+)
+GROUP BY YEAR(c.Fecha)
+ORDER BY Anio;";completed;6;512;14080;306;0.000436;5357;2;1;0;b3ba73318168e457
+Q042;Single-hop abstracta;3;False;ejecutada;;;True;True;True;11;11;"SELECT
+    YEAR(c.Fecha) AS Anio,
+    AVG(c.ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoId
+WHERE i.TipoActivo = 'Fondo Alternativo'
+GROUP BY YEAR(c.Fecha)
+ORDER BY Anio;";completed;3;364;7040;0;0.000253;3207;1;0;0;b3ba73318168e457
+Q043;Single-hop abstracta;1;False;ejecutada;;;True;True;True;22;22;"SELECT Vertical, Vintage AS Aniada, COUNT(*) AS NumFondos
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical IS NOT NULL
+  AND Vintage IS NOT NULL
+GROUP BY Vertical, Vintage
+ORDER BY Vertical, Vintage;";completed;3;178;7019;17;0.000162;2171;1;0;0;e143d51291cd26e6
+Q043;Single-hop abstracta;2;False;ejecutada;;;True;True;True;22;22;"SELECT Vertical, Vintage AS Aniada, COUNT(*) AS NumeroFondos
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical IS NOT NULL
+  AND Vintage IS NOT NULL
+GROUP BY Vertical, Vintage
+ORDER BY Vertical, Vintage;";completed;3;151;7036;0;0.000146;1676;1;0;0;e143d51291cd26e6
+Q043;Single-hop abstracta;3;False;ejecutada;;;True;True;True;22;22;"SELECT
+    Vertical,
+    Vintage AS Aniada,
+    COUNT(*) AS NumFondos
+FROM Agentes.DimFondoAlternativo
+WHERE Vertical IS NOT NULL
+  AND Vintage IS NOT NULL
+GROUP BY Vertical, Vintage
+ORDER BY Vertical, Vintage;";completed;3;241;7036;0;0.000191;2206;1;0;0;e143d51291cd26e6
+Q044;Single-hop abstracta;1;False;ejecutada;;;True;True;True;3;3;"SELECT Pais, AVG(InflacionPct) AS InflacionMediaAnualPct
+FROM Agentes.FactInflacionAnual
+WHERE Anio BETWEEN 2015 AND 2025
+  AND Pais IS NOT NULL
+GROUP BY Pais
+ORDER BY Pais;";completed;6;363;14061;363;0.000368;3884;2;1;0;f1ee209038586c2d
+Q044;Single-hop abstracta;2;False;ejecutada;;;True;True;True;3;3;"SELECT Pais, AVG(InflacionPct) AS InflacionMediaAnualPct
+FROM Agentes.FactInflacionAnual
+WHERE Anio BETWEEN 2015 AND 2025
+GROUP BY Pais;";completed;3;136;7042;0;0.000139;1615;1;0;0;f1ee209038586c2d
+Q044;Single-hop abstracta;3;False;ejecutada;;;True;True;True;3;3;"SELECT Pais, AVG(InflacionPct) AS InflacionMediaAnualPct
+FROM Agentes.FactInflacionAnual
+WHERE Anio BETWEEN 2015 AND 2025
+GROUP BY Pais;";completed;3;186;7042;0;0.000164;2115;1;0;0;f1ee209038586c2d
+Q045;Single-hop abstracta;1;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'Zona Euro'
+  AND InflacionPct = (
+      SELECT MAX(InflacionPct)
+      FROM Agentes.FactInflacionAnual
+      WHERE Pais = 'Zona Euro'
+  );";completed;6;215;14056;209;0.000275;2443;2;1;0;4e2133911612b40f
+Q045;Single-hop abstracta;2;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'Zona Euro'
+  AND InflacionPct = (
+      SELECT MAX(InflacionPct)
+      FROM Agentes.FactInflacionAnual
+      WHERE Pais = 'Zona Euro'
+  );";completed;6;239;14074;204;0.000286;2653;2;1;0;4e2133911612b40f
+Q045;Single-hop abstracta;3;False;ejecutada;;;False;False;False;1;1;"SELECT Anio
+FROM Agentes.FactInflacionAnual
+WHERE Pais = 'Zona Euro'
+  AND InflacionPct = (
+      SELECT MAX(InflacionPct)
+      FROM Agentes.FactInflacionAnual
+      WHERE Pais = 'Zona Euro'
+  );";completed;6;236;14074;201;0.000284;2945;2;1;0;4e2133911612b40f
+Q046;Single-hop abstracta;1;False;ejecutada;;;True;False;False;4;4;"WITH Distribucion AS (
+    SELECT
+        ClasificacionContable,
+        COUNT(*) AS NumCarteras
+    FROM Agentes.DimCartera
+    WHERE ClasificacionContable IS NOT NULL
+    GROUP BY ClasificacionContable
+)
+SELECT
+    ClasificacionContable,
+    NumCarteras,
+    100.0 * NumCarteras / SUM(NumCarteras) OVER () AS Porcentaje
+FROM Distribucion
+ORDER BY ClasificacionContable;";completed;3;257;7019;16;0.000201;2487;1;0;0;de979a79db4e2d2d
+Q046;Single-hop abstracta;2;False;ejecutada;;;True;False;False;4;4;"WITH Distribucion AS (
+    SELECT
+        ClasificacionContable,
+        COUNT(*) AS NumeroCarteras
+    FROM Agentes.DimCartera
+    WHERE ClasificacionContable IS NOT NULL
+    GROUP BY ClasificacionContable
+)
+SELECT
+    ClasificacionContable,
+    NumeroCarteras,
+    100.0 * NumeroCarteras / SUM(NumeroCarteras) OVER () AS PorcentajeCarteras
+FROM Distribucion
+ORDER BY ClasificacionContable;";completed;3;305;7035;0;0.000223;2656;1;0;0;de979a79db4e2d2d
+Q046;Single-hop abstracta;3;False;ejecutada;;;True;False;False;4;4;"SELECT
+    ClasificacionContable,
+    COUNT(*) AS NumCarteras,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS Porcentaje
+FROM Agentes.DimCartera
+WHERE ClasificacionContable IS NOT NULL
+GROUP BY ClasificacionContable
+ORDER BY ClasificacionContable;";completed;3;282;7035;0;0.000212;2732;1;0;0;de979a79db4e2d2d
+Q047;Single-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaPosicion) AS Anio,
+    MONTH(FechaPosicion) AS Mes,
+    SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaPosicion), MONTH(FechaPosicion)
+ORDER BY Anio, Mes;";completed;3;290;7019;21;0.000218;2756;1;0;0;d6a68b95032891ed
+Q047;Single-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaPosicion) AS Anio,
+    MONTH(FechaPosicion) AS Mes,
+    SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaPosicion), MONTH(FechaPosicion)
+ORDER BY Anio, Mes;";completed;3;334;7040;0;0.000238;3132;1;0;0;d6a68b95032891ed
+Q047;Single-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaPosicion) AS Anio,
+    MONTH(FechaPosicion) AS Mes,
+    SUM(NominalEUR) AS NominalTotalEUR
+FROM Agentes.FactPosicion
+WHERE FechaPosicion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaPosicion), MONTH(FechaPosicion)
+ORDER BY Anio, Mes;";completed;3;213;7040;0;0.000177;1992;1;0;0;d6a68b95032891ed
+Q048;Single-hop abstracta;1;False;ejecutada;;;True;False;False;2;2;"WITH Valoraciones AS (
+    SELECT
+        FechaValoracion,
+        SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+    FROM Agentes.FactValoracion
+    WHERE FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY FechaValoracion
+),
+Variacion AS (
+    SELECT
+        FechaValoracion,
+        ValorMercadoTotalEUR,
+        LAG(ValorMercadoTotalEUR) OVER (ORDER BY FechaValoracion) AS ValorMercadoFechaAnteriorEUR
+    FROM Valoraciones
+)
+SELECT
+    FechaValoracion,
+    ValorMercadoTotalEUR,
+    ValorMercadoTotalEUR - ValorMercadoFechaAnteriorEUR AS VariacionEUR,
+    100.0 * (ValorMercadoTotalEUR - ValorMercadoFechaAnteriorEUR)
+        / NULLIF(ValorMercadoFechaAnteriorEUR, 0) AS VariacionPct
+FROM Variacion
+ORDER BY FechaValoracion;";completed;3;497;7019;26;0.000322;3872;1;0;0;a15e3b1739ec3208
+Q048;Single-hop abstracta;2;False;ejecutada;;;True;False;False;2;2;"WITH Totales AS (
+    SELECT
+        FechaValoracion,
+        SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+    FROM Agentes.FactValoracion
+    WHERE FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY FechaValoracion
+),
+Variacion AS (
+    SELECT
+        FechaValoracion,
+        ValorMercadoTotalEUR,
+        LAG(ValorMercadoTotalEUR) OVER (ORDER BY FechaValoracion) AS ValorMercadoAnteriorEUR
+    FROM Totales
+)
+SELECT
+    FechaValoracion,
+    ValorMercadoTotalEUR,
+    ValorMercadoTotalEUR - ValorMercadoAnteriorEUR AS VariacionEUR,
+    100.0 * (ValorMercadoTotalEUR - ValorMercadoAnteriorEUR)
+        / NULLIF(ValorMercadoAnteriorEUR, 0) AS VariacionPct
+FROM Variacion
+ORDER BY FechaValoracion;";completed;6;660;14090;548;0.00054;5795;2;1;0;a15e3b1739ec3208
+Q048;Single-hop abstracta;3;False;ejecutada;;;True;False;False;2;2;"WITH ValorPorFecha AS (
+    SELECT
+        FechaValoracion,
+        SUM(ValorMercadoEUR) AS ValorMercadoTotalEUR
+    FROM Agentes.FactValoracion
+    WHERE FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY FechaValoracion
+),
+Variacion AS (
+    SELECT
+        FechaValoracion,
+        ValorMercadoTotalEUR,
+        LAG(ValorMercadoTotalEUR) OVER (ORDER BY FechaValoracion) AS ValorAnteriorEUR
+    FROM ValorPorFecha
+)
+SELECT
+    FechaValoracion,
+    ValorMercadoTotalEUR,
+    ValorMercadoTotalEUR - ValorAnteriorEUR AS VariacionEUR,
+    100.0 * (ValorMercadoTotalEUR - ValorAnteriorEUR) / NULLIF(ValorAnteriorEUR, 0) AS VariacionPct
+FROM Variacion
+ORDER BY FechaValoracion;";completed;3;642;7045;0;0.000392;4958;1;0;0;a15e3b1739ec3208
+Q049;Single-hop abstracta;1;False;ejecutada;;;True;True;True;6;6;"SELECT
+    YEAR(FechaRiesgo) AS Anio,
+    MONTH(FechaRiesgo) AS Mes,
+    SUM(DV01) AS DV01Total
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo BETWEEN '2025-11-01' AND '2026-04-30'
+GROUP BY YEAR(FechaRiesgo), MONTH(FechaRiesgo)
+ORDER BY Anio, Mes;";completed;6;476;14056;464;0.000437;4461;2;1;0;d2e90a31fe7d092d
+Q049;Single-hop abstracta;2;False;ejecutada;;;True;True;True;6;6;"SELECT
+    YEAR(FechaRiesgo) AS Anio,
+    MONTH(FechaRiesgo) AS Mes,
+    SUM(DV01) AS DV01TotalEURPorPb
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo BETWEEN '2025-11-30' AND '2026-04-30'
+GROUP BY YEAR(FechaRiesgo), MONTH(FechaRiesgo)
+ORDER BY Anio, Mes;";completed;6;356;14074;374;0.000366;4515;2;1;0;d2e90a31fe7d092d
+Q049;Single-hop abstracta;3;False;ejecutada;;;True;True;True;6;6;"SELECT
+    YEAR(FechaRiesgo) AS Anio,
+    MONTH(FechaRiesgo) AS Mes,
+    SUM(DV01) AS DV01TotalEUR
+FROM Agentes.FactRiesgo
+WHERE FechaRiesgo BETWEEN '2025-11-01' AND '2026-04-30'
+GROUP BY YEAR(FechaRiesgo), MONTH(FechaRiesgo)
+ORDER BY Anio, Mes;";completed;3;560;7037;0;0.000351;4434;1;0;0;d2e90a31fe7d092d
+Q050;Single-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    YEAR(FechaContable) AS Anio,
+    MONTH(FechaContable) AS Mes,
+    SUM(ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaContable), MONTH(FechaContable)
+ORDER BY SUM(ResultadoRealizadoEUR) DESC;";completed;6;369;14058;334;0.000367;3659;2;1;0;51dfa9b6e2617297
+Q050;Single-hop abstracta;2;False;ejecutada;;;True;True;True;1;1;"SELECT TOP (1)
+    YEAR(FechaContable) AS Anio,
+    MONTH(FechaContable) AS Mes,
+    SUM(ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaContable), MONTH(FechaContable)
+ORDER BY SUM(ResultadoRealizadoEUR) DESC, MONTH(FechaContable);";completed;3;394;7039;0;0.000268;3573;1;0;0;51dfa9b6e2617297
+Q050;Single-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    YEAR(FechaContable) AS Anio,
+    MONTH(FechaContable) AS Mes,
+    SUM(ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable >= '2026-01-01'
+  AND FechaContable <= '2026-04-30'
+GROUP BY YEAR(FechaContable), MONTH(FechaContable)
+ORDER BY SUM(ResultadoRealizadoEUR) DESC;";completed;6;370;14078;287;0.000362;3793;2;1;0;51dfa9b6e2617297
+Q051;Single-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT c.ClasificacionIFRS AS ClasificacionContable,
+       SUM(c.ValorLibroEUR) AS ValorLibroEUR
+FROM Agentes.FactContabilidad c
+WHERE c.FechaContable = '2026-04-30'
+  AND c.ClasificacionIFRS IS NOT NULL
+GROUP BY c.ClasificacionIFRS
+ORDER BY c.ClasificacionIFRS;";completed;3;299;7019;25;0.000223;2596;1;0;0;dd79261b0a1c36f1
+Q051;Single-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT c.ClasificacionContable, SUM(fc.ValorLibroEUR) AS ValorLibroEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-04-30'
+  AND c.ClasificacionContable IS NOT NULL
+GROUP BY c.ClasificacionContable
+ORDER BY c.ClasificacionContable;";completed;3;492;7044;0;0.000317;4197;1;0;0;dd79261b0a1c36f1
+Q051;Single-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT
+    ClasificacionIFRS AS ClasificacionContable,
+    SUM(ValorLibroEUR) AS ValorLibroEUR
+FROM Agentes.FactContabilidad
+WHERE FechaContable = '2026-04-30'
+  AND ClasificacionIFRS IS NOT NULL
+GROUP BY ClasificacionIFRS
+ORDER BY ClasificacionIFRS;";completed;3;215;7044;0;0.000178;2166;1;0;0;dd79261b0a1c36f1
+Q052;Single-hop abstracta;1;False;ejecutada;;;True;False;False;2;2;"SELECT
+    TipoCobertura,
+    COUNT(*) AS NumCoberturas,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS Porcentaje
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+  AND TipoCobertura IS NOT NULL
+GROUP BY TipoCobertura;";completed;3;374;7019;25;0.000261;3079;1;0;0;dd30e56924f11ac2
+Q052;Single-hop abstracta;2;False;ejecutada;;;True;False;False;2;2;"SELECT
+    TipoCobertura,
+    COUNT(*) AS NumCoberturas,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS PctCoberturas
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+  AND TipoCobertura IS NOT NULL
+GROUP BY TipoCobertura
+ORDER BY TipoCobertura;";completed;3;490;7044;0;0.000316;4399;1;0;0;dd30e56924f11ac2
+Q052;Single-hop abstracta;3;False;ejecutada;;;True;False;False;2;2;"SELECT
+    TipoCobertura,
+    COUNT(*) AS NumeroCoberturas,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS Porcentaje
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+GROUP BY TipoCobertura
+ORDER BY TipoCobertura;";completed;6;322;14088;297;0.00034;3970;2;1;0;dd30e56924f11ac2
+Q053;Single-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT TOP (1)
+    TipoCobertura,
+    AVG(Efectividad) AS EfectividadMedia
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+GROUP BY TipoCobertura
+ORDER BY AVG(Efectividad) DESC;";completed;3;425;7019;22;0.000286;3924;1;0;0;fd7d0bc559e3dfa3
+Q053;Single-hop abstracta;2;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1 WITH TIES
+    TipoCobertura,
+    AVG(Efectividad) AS EfectividadMedia
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+GROUP BY TipoCobertura
+ORDER BY AVG(Efectividad) DESC;";completed;3;310;7041;0;0.000226;2873;1;0;0;fd7d0bc559e3dfa3
+Q053;Single-hop abstracta;3;False;ejecutada;;;False;False;False;1;1;"SELECT TOP (1) WITH TIES
+    TipoCobertura,
+    AVG(Efectividad) * 100.0 AS EfectividadMediaPct
+FROM Agentes.FactCobertura
+WHERE FechaCobertura = '2026-04-30'
+  AND EstadoCobertura = 'Activa'
+GROUP BY TipoCobertura
+ORDER BY AVG(Efectividad) DESC;";completed;6;458;14082;379;0.000418;4838;2;1;0;f285c0eef12b9d25
+Q054;Single-hop abstracta;1;False;ejecutada;;;True;True;True;12;12;"SELECT YEAR(FechaCall) AS Anio, COUNT(*) AS NumFechasCall
+FROM Agentes.FactCalendarioCall
+GROUP BY YEAR(FechaCall)
+ORDER BY Anio;";completed;3;314;7019;15;0.000229;2761;1;0;0;37eb919d15870aeb
+Q054;Single-hop abstracta;2;False;ejecutada;;;True;True;True;12;12;"SELECT YEAR(FechaCall) AS Anio, COUNT(*) AS NumFechasCall
+FROM Agentes.FactCalendarioCall
+GROUP BY YEAR(FechaCall)
+ORDER BY Anio;";completed;3;295;7034;0;0.000218;2882;1;0;0;37eb919d15870aeb
+Q054;Single-hop abstracta;3;False;ejecutada;;;True;True;True;12;12;"SELECT YEAR(FechaCall) AS Anio, COUNT(*) AS NumFechasCall
+FROM Agentes.FactCalendarioCall
+GROUP BY YEAR(FechaCall)
+ORDER BY Anio;";completed;3;254;7034;0;0.000198;2316;1;0;0;37eb919d15870aeb
+Q055;Single-hop abstracta;1;False;ejecutada;;;True;False;False;13;13;"SELECT
+    Rating,
+    COUNT(*) AS NumInstrumentos,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS Porcentaje
+FROM Agentes.DimInstrumentoMercado
+WHERE Rating IS NOT NULL
+GROUP BY Rating
+ORDER BY
+    CASE Rating
+        WHEN 'AAA' THEN 1
+        WHEN 'AA+' THEN 2 WHEN 'AA' THEN 3 WHEN 'AA-' THEN 4
+        WHEN 'A+' THEN 5 WHEN 'A' THEN 6 WHEN 'A-' THEN 7
+        WHEN 'BBB+' THEN 8 WHEN 'BBB' THEN 9 WHEN 'BBB-' THEN 10
+        WHEN 'BB+' THEN 11 WHEN 'BB' THEN 12 WHEN 'BB-' THEN 13
+        WHEN 'B+' THEN 14 WHEN 'B' THEN 15 WHEN 'B-' THEN 16
+        WHEN 'CCC' THEN 17 WHEN 'D' THEN 18
+    END;";completed;3;506;7019;15;0.000325;4393;1;0;0;41e2e22db880b358
+Q055;Single-hop abstracta;2;False;ejecutada;;;True;False;False;13;13;"WITH Distribucion AS (
+    SELECT
+        Rating,
+        COUNT(*) AS NumInstrumentos
+    FROM Agentes.DimInstrumentoMercado
+    WHERE Rating IS NOT NULL
+    GROUP BY Rating
+)
+SELECT
+    Rating,
+    NumInstrumentos,
+    100.0 * NumInstrumentos / SUM(NumInstrumentos) OVER () AS Porcentaje
+FROM Distribucion
+ORDER BY CASE Rating
+    WHEN 'AAA' THEN 1
+    WHEN 'AA+' THEN 2
+    WHEN 'AA' THEN 3
+    WHEN 'AA-' THEN 4
+    WHEN 'A+' THEN 5
+    WHEN 'A' THEN 6
+    WHEN 'A-' THEN 7
+    WHEN 'BBB+' THEN 8
+    WHEN 'BBB' THEN 9
+    WHEN 'BBB-' THEN 10
+    WHEN 'BB+' THEN 11
+    WHEN 'BB' THEN 12
+    WHEN 'BB-' THEN 13
+    WHEN 'B+' THEN 14
+    WHEN 'B' THEN 15
+    WHEN 'B-' THEN 16
+    WHEN 'CCC' THEN 17
+    WHEN 'D' THEN 18
+END;";completed;3;621;7034;0;0.000381;4810;1;0;0;41e2e22db880b358
+Q055;Single-hop abstracta;3;False;ejecutada;;;True;False;False;13;13;"SELECT
+    Rating,
+    COUNT(*) AS NumInstrumentos,
+    100.0 * COUNT(*) / SUM(COUNT(*)) OVER () AS PctInstrumentos
+FROM Agentes.DimInstrumentoMercado
+WHERE Rating IS NOT NULL
+GROUP BY Rating
+ORDER BY Rating;";completed;6;360;14068;506;0.000385;3508;2;1;0;41e2e22db880b358
+Q056;Single-hop abstracta;1;False;ejecutada;;;False;False;False;6;1;"SELECT TOP (1) im.SectorMercado, COUNT(*) AS NumInstrumentos
+FROM Agentes.DimInstrumentoMercado im
+WHERE im.Rating IN ('BB+','BB','BB-','B+','B','B-','CCC','D')
+  AND im.SectorMercado IS NOT NULL
+GROUP BY im.SectorMercado
+ORDER BY COUNT(*) DESC, im.SectorMercado;";completed;6;395;14055;356;0.000383;4349;2;1;0;0a197c810818a5ff
+Q056;Single-hop abstracta;2;False;ejecutada;;;False;False;False;6;1;"WITH ConteoPorSector AS (
+    SELECT
+        SectorMercado,
+        COUNT(*) AS NumInstrumentos
+    FROM Agentes.DimInstrumentoMercado
+    WHERE Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+      AND SectorMercado IS NOT NULL
+    GROUP BY SectorMercado
+)
+SELECT SectorMercado, NumInstrumentos
+FROM ConteoPorSector
+WHERE NumInstrumentos = (SELECT MAX(NumInstrumentos) FROM ConteoPorSector);";completed;3;388;7036;0;0.000265;3437;1;0;0;0a197c810818a5ff
+Q056;Single-hop abstracta;3;False;ejecutada;;;False;False;False;6;1;"SELECT TOP 1
+    m.SectorMercado,
+    COUNT(*) AS NumInstrumentos
+FROM Agentes.DimInstrumentoMercado m
+WHERE m.Rating IN ('BB+','BB','BB-','B+','B','B-','CCC','D')
+  AND m.SectorMercado IS NOT NULL
+GROUP BY m.SectorMercado
+ORDER BY COUNT(*) DESC, m.SectorMercado;";completed;6;547;14072;453;0.000471;5641;2;1;0;0a197c810818a5ff
+Q057;Single-hop abstracta;1;False;ejecutada;;;True;True;True;9;9;"SELECT
+    TipoContraparte,
+    Pais,
+    COUNT(*) AS NumContrapartes
+FROM Agentes.DimContraparte
+WHERE TipoContraparte IS NOT NULL
+  AND Pais IS NOT NULL
+GROUP BY TipoContraparte, Pais
+ORDER BY TipoContraparte, Pais;";completed;3;315;7019;17;0.00023;3029;1;0;0;093235cce3a4df53
+Q057;Single-hop abstracta;2;False;ejecutada;;;True;True;True;9;9;"SELECT
+    TipoContraparte,
+    Pais,
+    COUNT(*) AS NumContrapartes
+FROM Agentes.DimContraparte
+WHERE TipoContraparte IS NOT NULL
+  AND Pais IS NOT NULL
+GROUP BY TipoContraparte, Pais
+ORDER BY TipoContraparte, Pais;";completed;3;402;7036;0;0.000272;3179;1;0;0;093235cce3a4df53
+Q057;Single-hop abstracta;3;False;ejecutada;;;True;True;True;9;9;"SELECT
+    TipoContraparte,
+    Pais,
+    COUNT(*) AS NumContrapartes
+FROM Agentes.DimContraparte
+WHERE TipoContraparte IS NOT NULL
+  AND Pais IS NOT NULL
+GROUP BY TipoContraparte, Pais
+ORDER BY TipoContraparte, Pais;";completed;3;327;7036;0;0.000234;3213;1;0;0;093235cce3a4df53
+Q058;Single-hop abstracta;1;False;ejecutada;;;True;True;True;59;59;"SELECT
+    YEAR(Fecha) AS Anio,
+    DATEPART(QUARTER, Fecha) AS Trimestre,
+    AVG(TVPI) AS TVPIMedio
+FROM Agentes.FactMetricasFondoAlternativo
+WHERE Fecha <= '2026-04-30'
+GROUP BY YEAR(Fecha), DATEPART(QUARTER, Fecha)
+ORDER BY Anio, Trimestre;";completed;3;256;7019;21;0.000201;2677;1;0;0;ec871f0e5850939b
+Q058;Single-hop abstracta;2;False;ejecutada;;;True;True;True;59;59;"SELECT
+    YEAR(Fecha) AS Anio,
+    DATEPART(QUARTER, Fecha) AS Trimestre,
+    AVG(TVPI) AS TVPIMedio
+FROM Agentes.FactMetricasFondoAlternativo
+GROUP BY YEAR(Fecha), DATEPART(QUARTER, Fecha)
+ORDER BY Anio, Trimestre;";completed;3;227;7040;0;0.000184;2375;1;0;0;ec871f0e5850939b
+Q058;Single-hop abstracta;3;False;ejecutada;;;True;True;True;59;59;"SELECT
+    YEAR(Fecha) AS Anio,
+    DATEPART(QUARTER, Fecha) AS Trimestre,
+    AVG(TVPI) AS TVPIMedio
+FROM Agentes.FactMetricasFondoAlternativo
+GROUP BY YEAR(Fecha), DATEPART(QUARTER, Fecha)
+ORDER BY Anio, Trimestre;";completed;3;197;7040;0;0.000169;1935;1;0;0;ec871f0e5850939b
+Q059;Single-hop abstracta;1;False;ejecutada;;;False;False;False;2;2;"SELECT
+    CASE WHEN p.RentabilidadYTD > 0 THEN 'Positivos' ELSE 'Negativos' END AS Signo,
+    AVG(p.RentabilidadYTD) AS RentabilidadMediaYTD
+FROM Agentes.FactPrecioMercado p
+WHERE p.FechaPrecio = '2026-04-30'
+  AND p.PrecioCierre IS NOT NULL
+  AND p.RentabilidadYTD <> 0
+GROUP BY CASE WHEN p.RentabilidadYTD > 0 THEN 'Positivos' ELSE 'Negativos' END;";completed;3;700;7019;37;0.000425;5220;1;0;0;212dd595b62ae88c
+Q059;Single-hop abstracta;2;False;ejecutada;;;False;False;False;2;2;"SELECT
+    CASE
+        WHEN RentabilidadYTD > 0 THEN 'Positivos'
+        WHEN RentabilidadYTD < 0 THEN 'Negativos'
+    END AS Categoria,
+    AVG(RentabilidadYTD) AS RentabilidadMediaYTD
+FROM Agentes.FactPrecioMercado
+WHERE FechaPrecio = '2026-04-30'
+  AND RentabilidadYTD IS NOT NULL
+  AND RentabilidadYTD <> 0
+GROUP BY
+    CASE
+        WHEN RentabilidadYTD > 0 THEN 'Positivos'
+        WHEN RentabilidadYTD < 0 THEN 'Negativos'
+    END;";completed;3;439;7056;0;0.00029;3360;1;0;0;212dd595b62ae88c
+Q059;Single-hop abstracta;3;False;ejecutada;;;False;False;False;2;2;"SELECT
+    CASE
+        WHEN RentabilidadYTD > 0 THEN 'Positivos'
+        WHEN RentabilidadYTD < 0 THEN 'Negativos'
+    END AS GrupoRentabilidad,
+    AVG(RentabilidadYTD) AS RentabilidadMediaYTD
+FROM Agentes.FactPrecioMercado
+WHERE FechaPrecio = '2026-04-30'
+  AND RentabilidadYTD IS NOT NULL
+  AND RentabilidadYTD <> 0
+GROUP BY CASE
+    WHEN RentabilidadYTD > 0 THEN 'Positivos'
+    WHEN RentabilidadYTD < 0 THEN 'Negativos'
+END;";completed;6;514;14112;430;0.000452;5412;2;1;0;212dd595b62ae88c
+Q060;Single-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaValoracion) AS Anio,
+    MONTH(FechaValoracion) AS Mes,
+    AVG(TIR) AS TIRMedia
+FROM Agentes.FactValoracion
+WHERE FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaValoracion), MONTH(FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;377;7019;23;0.000262;2963;1;0;0;1a00f0f841d5ea7b
+Q060;Single-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaValoracion) AS Anio,
+    MONTH(FechaValoracion) AS Mes,
+    AVG(TIR) AS TIRMedia
+FROM Agentes.FactValoracion
+WHERE FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaValoracion), MONTH(FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;425;7042;0;0.000283;3113;1;0;0;1a00f0f841d5ea7b
+Q060;Single-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(FechaValoracion) AS Anio,
+    MONTH(FechaValoracion) AS Mes,
+    AVG(TIR) AS TIRMedia
+FROM Agentes.FactValoracion
+WHERE FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(FechaValoracion), MONTH(FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;376;7042;0;0.000259;3181;1;0;0;1a00f0f841d5ea7b
+Q061;Multi-hop específica;1;False;ejecutada;;;True;False;False;3;3;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, c.FechaCall, i.FechaEmision
+FROM Agentes.FactCalendarioCall c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoId
+WHERE c.FechaCall >= '2027-01-01'
+  AND c.FechaCall < '2028-01-01'
+  AND i.TipoActivo = 'Renta Fija'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY c.FechaCall, i.ISIN, i.CodInstrumento;";completed;6;416;14062;447;0.000405;4240;2;1;0;a486a4bedcc67169
+Q061;Multi-hop específica;2;False;ejecutada;;;True;False;False;3;3;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, c.FechaCall, i.FechaEmision
+FROM Agentes.FactCalendarioCall c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoId
+WHERE i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND c.FechaCall >= '2027-01-01'
+  AND c.FechaCall < '2028-01-01'
+ORDER BY c.FechaCall, i.ISIN, i.CodInstrumento;";completed;9;602;21372;680;0.000601;5645;3;2;0;a486a4bedcc67169
+Q061;Multi-hop específica;3;False;ejecutada;;;True;False;False;3;3;"SELECT
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    c.FechaCall,
+    i.FechaEmision
+FROM Agentes.FactCalendarioCall c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoId
+WHERE i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND c.FechaCall >= '2027-01-01'
+  AND c.FechaCall < '2028-01-01'
+ORDER BY c.FechaCall, i.NomInstrumento;";completed;3;458;7043;0;0.0003;3767;1;0;0;a486a4bedcc67169
+Q062;Multi-hop específica;1;False;ejecutada;;;True;False;False;1;1;"SELECT DISTINCT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    cc.FechaCall,
+    cc.TipoCall
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.FactCalendarioCall cc
+    ON cc.InstrumentoId = i.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+  AND i.TipoActivo = 'Renta Fija'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND cc.FechaCall BETWEEN '2026-05-01' AND '2027-04-30'
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento, cc.FechaCall;";completed;3;654;7019;22;0.0004;4731;1;0;0;fbdec776679e4530
+Q062;Multi-hop específica;2;False;ejecutada;;;True;False;False;1;1;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, c.NomCartera,
+       cc.FechaCall, cc.TipoCall, cc.PrecioCall
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.FactCalendarioCall cc
+    ON cc.InstrumentoId = i.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND cc.FechaCall BETWEEN '2026-05-01' AND '2027-04-30'
+ORDER BY cc.FechaCall, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;6;795;14082;666;0.000622;6189;2;1;0;2ef974ff215928ca
+Q062;Multi-hop específica;3;False;ejecutada;;;True;False;False;1;1;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    cc.FechaCall
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.FactCalendarioCall cc
+    ON cc.InstrumentoId = i.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND cc.FechaCall BETWEEN '2026-05-01' AND '2027-04-30'
+ORDER BY cc.FechaCall, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;745;7041;0;0.000443;5567;1;0;0;6bda3de841b5503e
+Q063;Multi-hop específica;1;False;ejecutada;;;True;False;False;7;7;"SELECT c.NomCartera, i.ISIN, i.CodInstrumento, i.NomInstrumento,
+       i.FechaVencimiento, p.NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31'
+ORDER BY i.FechaVencimiento, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;6;789;14056;1028;0.000664;6165;2;1;0;dc8bfb254b09dcae
+Q063;Multi-hop específica;2;False;ejecutada;;;True;False;False;7;7;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    i.FechaVencimiento,
+    p.NominalEUR
+FROM Agentes.FactPosicion AS p
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31'
+ORDER BY i.FechaVencimiento, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;553;7037;0;0.000347;4090;1;0;0;dc8bfb254b09dcae
+Q063;Multi-hop específica;3;False;ejecutada;;;True;False;False;7;7;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    i.FechaVencimiento,
+    p.Nominal,
+    p.Cantidad,
+    p.Divisa
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31'
+ORDER BY i.FechaVencimiento, c.NomCartera, i.CodInstrumento;";completed;3;488;7037;0;0.000315;3722;1;0;0;a2241ef3672ea72f
+Q064;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(p.NominalEUR) AS NominalEURVencimientos
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31';";completed;6;459;14055;359;0.000416;4188;2;1;0;b1b6b4594af9c498
+Q064;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(p.NominalEUR) AS NominalEURVencimiento
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31';";completed;3;360;7036;0;0.000251;3201;1;0;0;b1b6b4594af9c498
+Q064;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(p.NominalEUR) AS NominalEURVencimiento
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.FechaVencimiento BETWEEN '2026-05-01' AND '2026-07-31';";completed;3;397;7036;0;0.000269;3033;1;0;0;b1b6b4594af9c498
+Q065;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;6;232;14063;211;0.000284;2775;2;1;0;e700ce18de72b40e
+Q065;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;3;192;7044;0;0.000167;1765;1;0;0;e700ce18de72b40e
+Q065;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;6;237;14088;191;0.000284;2820;2;1;0;e700ce18de72b40e
+Q066;Multi-hop específica;1;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorCarteraHTCEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;3;159;7019;22;0.000153;1562;1;0;0;ca62708751b0358b
+Q066;Multi-hop específica;2;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;3;182;7041;0;0.000162;1852;1;0;0;ca62708751b0358b
+Q066;Multi-hop específica;3;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion AS v
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;6;302;14082;252;0.000324;3522;2;1;0;ca62708751b0358b
+Q067;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.CosteAmortizadoEUR) AS CosteAmortizadoEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;3;150;7019;24;0.000148;1550;1;0;0;dd55322a58175004
+Q067;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.CosteAmortizadoEUR) AS CosteAmortizadoEUR
+FROM Agentes.FactContabilidad AS fc
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;6;274;14086;223;0.000306;3026;2;1;0;dd55322a58175004
+Q067;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.CosteAmortizadoEUR) AS CosteAmortizadoEUR
+FROM Agentes.FactContabilidad AS fc
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC';";completed;3;158;7043;0;0.00015;1670;1;0;0;dd55322a58175004
+Q068;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.PlusMinusEUR) AS PlusMinusMinusvaliaLatenteEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;3;195;7019;31;0.000172;1911;1;0;0;c2859f87e51ecb5e
+Q068;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.PlusMinusEUR) AS PlusMinusLatenteEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;3;208;7050;0;0.000175;2075;1;0;0;c2859f87e51ecb5e
+Q068;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.PlusMinusEUR) AS PlusvaliaMinusvaliaLatenteEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;3;179;7050;0;0.00016;1706;1;0;0;c2859f87e51ecb5e
+Q069;Multi-hop específica;1;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(DISTINCT e.EmisorId) AS NumEmisores
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND e.Sector = 'Financiero';";completed;6;579;14064;525;0.000496;5204;2;1;0;62eeec4b501fd4a9
+Q069;Multi-hop específica;2;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(DISTINCT e.EmisorId) AS NumEmisores
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND e.Sector = 'Financiero';";completed;6;603;14090;473;0.000502;4675;2;1;0;62eeec4b501fd4a9
+Q069;Multi-hop específica;3;True;ejecutada;;;True;True;True;1;1;"SELECT COUNT(DISTINCT e.EmisorId) AS NumeroEmisores
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND e.Sector = 'Financiero';";completed;3;208;7045;0;0.000175;2285;1;0;0;62eeec4b501fd4a9
+Q070;Multi-hop específica;1;False;ejecutada;;;True;False;False;11;11;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    p.NominalEUR
+FROM Agentes.FactPosicion AS p
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor AS e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND e.Pais = 'España'
+  AND e.TipoEmisor = 'Soberano'
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;804;7019;24;0.000475;6497;1;0;0;73f649618ab9343c
+Q070;Multi-hop específica;2;False;ejecutada;;;True;False;False;11;11;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    p.NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND e.TipoEmisor = 'Soberano'
+  AND e.Pais = 'España'
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;9;1046;22044;1678;0.000954;8814;3;2;0;73f649618ab9343c
+Q070;Multi-hop específica;3;False;ejecutada;;;True;False;False;11;11;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    p.NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND e.TipoEmisor = 'Soberano'
+  AND e.Pais = 'España';";completed;3;597;7043;0;0.000369;4779;1;0;0;d0fbf2347e06b2f1
+Q071;Multi-hop específica;1;False;ejecutada;;;True;False;False;6;6;"SELECT DISTINCT
+    i.ISIN,
+    i.CodInstrumento,
+    c.TipoCobertura
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoCubiertoId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND i.TipoProducto = 'Bono Ligado a Inflación';";completed;3;487;7019;28;0.000317;4094;1;0;0;16d91f9a7c8af150
+Q071;Multi-hop específica;2;False;ejecutada;;;True;False;False;6;6;"SELECT DISTINCT
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    c.TipoCobertura
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoCubiertoId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND i.TipoProducto = 'Bono Ligado a Inflación';";completed;3;453;7047;0;0.000297;3864;1;0;0;f8499d3b6129ba93
+Q071;Multi-hop específica;3;False;ejecutada;;;True;False;False;6;6;"SELECT DISTINCT
+    i.ISIN,
+    i.CodInstrumento,
+    c.TipoCobertura
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoCubiertoId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND i.TipoProducto = 'Bono Ligado a Inflación';";completed;3;372;7047;0;0.000257;3289;1;0;0;16d91f9a7c8af150
+Q072;Multi-hop específica;1;False;ejecutada;;;True;False;False;6;6;"SELECT
+    b.ISIN AS BonoISIN,
+    b.CodInstrumento AS BonoCodigo,
+    b.NomInstrumento AS Bono,
+    s.ISIN AS SwapISIN,
+    s.CodInstrumento AS SwapCodigo,
+    s.NomInstrumento AS Swap,
+    c.TipoCobertura
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento b
+    ON b.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento s
+    ON s.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND (b.TipoProducto = 'Bono Ligado a Inflación' OR b.EsInflacion = 1)
+ORDER BY b.CodInstrumento;";completed;6;921;14061;985;0.000725;7512;2;1;0;b09bc42f7ac2f3d1
+Q072;Multi-hop específica;2;False;ejecutada;;;True;False;False;6;6;"SELECT
+    bono.ISIN AS ISINBono,
+    bono.CodInstrumento AS CodBono,
+    bono.NomInstrumento AS NombreBono,
+    swap.ISIN AS ISINSwap,
+    swap.CodInstrumento AS CodSwap,
+    swap.NomInstrumento AS NombreSwap,
+    c.TipoCobertura,
+    c.HedgeRatio
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento bono
+    ON bono.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento swap
+    ON swap.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND bono.TipoProducto = 'Bono Ligado a Inflación'
+ORDER BY bono.ISIN, bono.CodInstrumento;";completed;6;802;14084;955;0.000662;9691;2;1;0;a14f90ad725ce95b
+Q072;Multi-hop específica;3;False;ejecutada;;;True;False;False;6;6;"SELECT
+    bono.ISIN AS ISINBono,
+    bono.CodInstrumento AS CodigoBono,
+    bono.NomInstrumento AS NombreBono,
+    swap.ISIN AS ISINSwap,
+    swap.CodInstrumento AS CodigoSwap,
+    swap.NomInstrumento AS NombreSwap,
+    c.TipoCobertura
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento bono
+    ON bono.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento swap
+    ON swap.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND bono.TipoProducto = 'Bono Ligado a Inflación'
+  AND swap.TipoProducto IN ('IRS', 'Asset Swap')
+ORDER BY bono.ISIN, bono.CodInstrumento, swap.ISIN, swap.CodInstrumento;";completed;6;1030;14084;1084;0.000792;7594;2;1;0;b09bc42f7ac2f3d1
+Q073;Multi-hop específica;1;True;ejecutada;;;True;True;True;1;1;"SELECT TOP 1 f.NomFondo, m.TVPI
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.FactMetricasFondoAlternativo m
+    ON m.FondoAlternativoId = f.FondoAlternativoId
+WHERE f.Vertical = 'Private Equity'
+  AND f.Vintage = 2016
+  AND m.Fecha = '2026-03-31'
+  AND m.TVPI IS NOT NULL
+ORDER BY m.TVPI DESC;";completed;6;424;14061;382;0.000401;4020;2;1;0;407eabaaf08ea5e6
+Q073;Multi-hop específica;2;True;ejecutada;;;True;True;True;1;1;"SELECT TOP (1) f.NomFondo, m.TVPI
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.FactMetricasFondoAlternativo m
+    ON m.FondoAlternativoId = f.FondoAlternativoId
+WHERE f.Vertical = 'Private Equity'
+  AND f.Vintage = 2016
+  AND m.Fecha = '2026-03-31'
+ORDER BY m.TVPI DESC;";completed;6;336;14084;279;0.000344;3221;2;1;0;407eabaaf08ea5e6
+Q073;Multi-hop específica;3;True;ejecutada;;;True;True;True;1;1;"WITH Metricas AS (
+    SELECT f.NomFondo, m.TVPI
+    FROM Agentes.DimFondoAlternativo f
+    JOIN Agentes.FactMetricasFondoAlternativo m
+        ON m.FondoAlternativoId = f.FondoAlternativoId
+    WHERE f.Vertical = 'Private Equity'
+      AND f.Vintage = 2016
+      AND m.Fecha = '2026-03-31'
+)
+SELECT NomFondo, TVPI
+FROM Metricas
+WHERE TVPI = (SELECT MAX(TVPI) FROM Metricas);";completed;6;421;14084;338;0.000394;4455;2;1;0;407eabaaf08ea5e6
+Q074;Multi-hop específica;1;False;ejecutada;;;True;False;False;1;1;"SELECT f.NomFondo, m.TVPI
+FROM Agentes.DimFondoAlternativo AS f
+JOIN Agentes.FactMetricasFondoAlternativo AS m
+    ON m.FondoAlternativoId = f.FondoAlternativoId
+WHERE f.NomFondo = 'Altair Buyout Fund II'
+  AND m.Fecha = '2026-03-31';";completed;6;233;14065;225;0.000286;2591;2;1;0;407eabaaf08ea5e6
+Q074;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT m.TVPI
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.FactMetricasFondoAlternativo m
+    ON m.FondoAlternativoId = f.FondoAlternativoId
+WHERE f.NomFondo = 'Altair Buyout Fund II'
+  AND m.Fecha = '2026-03-31';";completed;6;185;14092;158;0.000254;2303;2;1;0;000a8f3ba99b8e90
+Q074;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT m.TVPI
+FROM Agentes.FactMetricasFondoAlternativo AS m
+JOIN Agentes.DimFondoAlternativo AS f
+    ON f.FondoAlternativoId = m.FondoAlternativoId
+WHERE f.NomFondo = 'Altair Buyout Fund II'
+  AND m.Fecha = '2026-03-31';";completed;3;148;7046;0;0.000145;1600;1;0;0;000a8f3ba99b8e90
+Q075;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT AVG(cg.ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion cg
+JOIN Agentes.DimGestora g ON g.GestoraId = cg.GestoraId
+WHERE g.NomGestora = 'Altair Capital'
+  AND cg.Fecha BETWEEN '2025-01-01' AND '2025-12-31';";completed;3;198;7019;24;0.000172;2329;1;0;0;afb79a74015b499d
+Q075;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT AVG(c.ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion c
+JOIN Agentes.DimGestora g ON g.GestoraId = c.GestoraId
+WHERE g.NomGestora = 'Altair Capital'
+  AND c.Fecha BETWEEN '2025-01-01' AND '2025-12-31';";completed;6;326;14086;273;0.000339;3457;2;1;0;afb79a74015b499d
+Q075;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT AVG(cg.ComisionGestionPct) AS ComisionGestionMediaPct
+FROM Agentes.FactComisionGestion cg
+JOIN Agentes.DimGestora g ON g.GestoraId = cg.GestoraId
+WHERE g.NomGestora = 'Altair Capital'
+  AND cg.Fecha BETWEEN '2025-01-01' AND '2025-12-31';";completed;6;271;14086;217;0.000304;2972;2;1;0;afb79a74015b499d
+Q076;Multi-hop específica;1;False;ejecutada;;;True;True;True;3;3;"SELECT f.NomFondo, f.Vertical
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.DimGestora g ON g.GestoraId = f.GestoraId
+WHERE g.NomGestora = 'Boreal Partners';";completed;6;215;14055;231;0.000278;2379;2;1;0;506037fd702d5c4d
+Q076;Multi-hop específica;2;False;ejecutada;;;True;True;True;3;3;"SELECT f.NomFondo, f.Vertical
+FROM Agentes.DimFondoAlternativo AS f
+JOIN Agentes.DimGestora AS g
+    ON g.GestoraId = f.GestoraId
+WHERE g.NomGestora = 'Boreal Partners';";completed;3;139;7036;0;0.00014;1448;1;0;0;506037fd702d5c4d
+Q076;Multi-hop específica;3;False;ejecutada;;;True;True;True;3;3;"SELECT f.NomFondo, f.Vertical
+FROM Agentes.DimFondoAlternativo f
+JOIN Agentes.DimGestora g ON g.GestoraId = f.GestoraId
+WHERE g.NomGestora = 'Boreal Partners'
+ORDER BY f.NomFondo;";completed;6;216;14072;207;0.000275;2837;2;1;0;506037fd702d5c4d
+Q077;Multi-hop específica;1;False;ejecutada;;;False;False;False;5;5;"SELECT
+    o.FechaOperacion,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    o.TipoOperacion,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa,
+    o.EstadoOperacion
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimContraparte c
+    ON c.ContraparteId = o.ContraparteId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE c.NomContraparte = 'Banco Orion'
+  AND o.CompraVenta = 'Compra'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+ORDER BY o.FechaOperacion, i.ISIN, i.CodInstrumento;";completed;6;826;14058;921;0.000669;6871;2;1;0;a25c5f1571d32939
+Q077;Multi-hop específica;2;False;ejecutada;;;False;False;False;5;5;"SELECT
+    o.FechaOperacion,
+    i.ISIN,
+    o.TipoOperacion,
+    c.NomCartera,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimContraparte AS cp
+    ON cp.ContraparteId = o.ContraparteId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+WHERE cp.NomContraparte = 'Banco Orion'
+  AND o.CompraVenta = 'Compra'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+ORDER BY o.FechaOperacion, i.ISIN;";completed;6;924;14078;770;0.0007;6758;2;1;0;9ca2040d482f2c66
+Q077;Multi-hop específica;3;False;ejecutada;;;True;False;False;5;5;"SELECT
+    o.FechaOperacion,
+    o.CodOperacionOrigen,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    o.Nominal,
+    o.Importe,
+    o.Divisa,
+    o.EstadoOperacion
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimContraparte c
+    ON c.ContraparteId = o.ContraparteId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE c.NomContraparte = 'Banco Orion'
+  AND o.CompraVenta = 'Compra'
+  AND o.FechaOperacion >= '2026-01-01'
+  AND o.FechaOperacion < '2027-01-01'
+  AND (o.EstadoOperacion IS NULL OR o.EstadoOperacion <> 'Cancelada')
+ORDER BY o.FechaOperacion, o.OperacionId;";completed;6;825;14078;674;0.000638;6470;2;1;0;2f29570afe8156f5
+Q078;Multi-hop específica;1;False;ejecutada;;;False;False;False;15;15;"SELECT
+    c.NomCartera,
+    o.FechaOperacion,
+    i.ISIN,
+    i.CodInstrumento,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE c.ClasificacionContable = 'HTCS'
+  AND o.CompraVenta = 'Venta'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion BETWEEN '2026-01-01' AND '2026-03-31'
+ORDER BY o.FechaOperacion, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;418;7019;23;0.000282;3121;1;0;0;584e3d6f4fe96522
+Q078;Multi-hop específica;2;False;ejecutada;;;False;False;False;15;15;"SELECT
+    o.FechaOperacion,
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    o.Nominal,
+    o.Precio,
+    o.Divisa
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE c.ClasificacionContable = 'HTCS'
+  AND o.CompraVenta = 'Venta'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion BETWEEN '2026-01-01' AND '2026-03-31'
+ORDER BY o.FechaOperacion, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;475;7042;0;0.000308;3715;1;0;0;a2de851655561a0e
+Q078;Multi-hop específica;3;False;ejecutada;;;False;False;False;15;15;"SELECT
+    o.FechaOperacion,
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+WHERE c.ClasificacionContable = 'HTCS'
+  AND o.CompraVenta = 'Venta'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.FechaOperacion BETWEEN '2026-01-01' AND '2026-03-31'
+ORDER BY o.FechaOperacion, i.ISIN, i.CodInstrumento;";completed;9;691;22311;2540;0.000887;6357;3;2;0;e78d0ede10f97949
+Q079;Multi-hop específica;1;True;ejecutada;;;False;False;False;11;11;"SELECT
+    o.FechaOperacion,
+    o.CompraVenta,
+    o.TipoOperacion,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa,
+    c.NomCartera,
+    cp.NomContraparte,
+    o.EstadoOperacion
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+LEFT JOIN Agentes.DimContraparte AS cp
+    ON cp.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion BETWEEN '2026-04-01' AND '2026-04-15'
+  AND o.EstadoOperacion <> 'Cancelada'
+ORDER BY o.FechaOperacion, o.CompraVenta, i.ISIN, i.CodInstrumento;";completed;3;580;7019;25;0.000364;4142;1;0;0;093f6ffeb7e9a528
+Q079;Multi-hop específica;2;True;ejecutada;;;False;False;False;11;11;"SELECT o.FechaOperacion, o.CompraVenta, i.ISIN, i.CodInstrumento, i.NomInstrumento,
+       c.NomCartera, cp.NomContraparte, o.TipoOperacion, o.Nominal, o.Precio,
+       o.Importe, o.Divisa, o.EstadoOperacion
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = o.InstrumentoId
+JOIN Agentes.DimCartera c ON c.CarteraId = o.CarteraId
+LEFT JOIN Agentes.DimContraparte cp ON cp.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion BETWEEN '2026-04-01' AND '2026-04-15'
+  AND o.EstadoOperacion <> 'Cancelada'
+ORDER BY o.FechaOperacion, o.CompraVenta, i.ISIN, i.CodInstrumento;";completed;6;723;14088;1411;0.000679;5815;2;1;0;093f6ffeb7e9a528
+Q079;Multi-hop específica;3;True;ejecutada;;;False;False;False;11;11;"SELECT
+    o.FechaOperacion,
+    o.CompraVenta,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    c.NomCartera,
+    o.TipoOperacion,
+    o.Nominal,
+    o.Precio,
+    o.Importe,
+    o.Divisa,
+    cp.NomContraparte
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = o.InstrumentoId
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+LEFT JOIN Agentes.DimContraparte AS cp
+    ON cp.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion BETWEEN '2026-04-01' AND '2026-04-15'
+  AND o.EstadoOperacion <> 'Cancelada'
+ORDER BY o.FechaOperacion, o.CompraVenta, i.ISIN, i.CodInstrumento;";completed;6;785;14088;1347;0.000702;6138;2;1;0;c149e7425149c103
+Q080;Multi-hop específica;1;False;ejecutada;;;True;False;False;2;2;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, cf.FechaFlujo, cf.ImporteEUR
+FROM Agentes.FactCashFlow AS cf
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = cf.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = cf.InstrumentoId
+WHERE c.ClasificacionContable = 'HTC'
+  AND cf.TipoFlujo = 'CUPON'
+  AND cf.EsRealizado = 0
+  AND cf.FechaFlujo >= '2026-05-01'
+  AND cf.FechaFlujo < '2026-06-01'
+ORDER BY cf.FechaFlujo, i.ISIN, i.CodInstrumento;";completed;6;563;14058;524;0.000488;5099;2;1;0;475130fb4c5ec2a9
+Q080;Multi-hop específica;2;False;ejecutada;;;True;False;False;2;2;"SELECT
+    cf.FechaFlujo,
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    cf.ImporteEUR
+FROM Agentes.FactCashFlow AS cf
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = cf.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = cf.InstrumentoId
+WHERE c.ClasificacionContable = 'HTC'
+  AND cf.TipoFlujo = 'CUPON'
+  AND cf.FechaFlujo >= '2026-05-01'
+  AND cf.FechaFlujo < '2026-06-01'
+  AND cf.EsRealizado = 0
+ORDER BY cf.FechaFlujo, i.ISIN, i.CodInstrumento;";completed;6;579;14078;512;0.000495;4618;2;1;0;475130fb4c5ec2a9
+Q080;Multi-hop específica;3;False;ejecutada;;;True;False;False;2;2;"SELECT
+    cf.FechaFlujo,
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    cf.ImporteEUR
+FROM Agentes.FactCashFlow cf
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = cf.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = cf.InstrumentoId
+WHERE c.ClasificacionContable = 'HTC'
+  AND cf.TipoFlujo = 'CUPON'
+  AND cf.FechaFlujo BETWEEN '2026-05-01' AND '2026-05-31'
+  AND cf.EsRealizado = 0
+ORDER BY cf.FechaFlujo, c.NomCartera, i.CodInstrumento;";completed;3;572;7039;0;0.000357;4678;1;0;0;ad89cfe242eb8e7f
+Q081;Multi-hop específica;1;True;ejecutada;;;True;True;True;22;22;"SELECT e.NomEmisor AS Empresa, SUM(cf.ImporteEUR) AS ImporteEUR
+FROM Agentes.FactCashFlow cf
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = cf.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE cf.TipoFlujo = 'DIVIDENDO'
+  AND cf.EsRealizado = 1
+  AND cf.FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30'
+GROUP BY e.NomEmisor
+ORDER BY ImporteEUR DESC;";completed;6;624;14057;675;0.000538;5405;2;1;0;bc5b9b179b9d73b6
+Q081;Multi-hop específica;2;True;ejecutada;;;True;True;True;22;22;"SELECT e.NomEmisor AS Empresa, SUM(cf.ImporteEUR) AS ImporteDividendosEUR
+FROM Agentes.FactCashFlow cf
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = cf.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE cf.TipoFlujo = 'DIVIDENDO'
+  AND cf.EsRealizado = 1
+  AND cf.FechaFlujo >= '2025-05-01'
+  AND cf.FechaFlujo < '2026-05-01'
+GROUP BY e.NomEmisor
+ORDER BY ImporteDividendosEUR DESC;";completed;3;421;7038;0;0.000281;3726;1;0;0;bc5b9b179b9d73b6
+Q081;Multi-hop específica;3;True;ejecutada;;;True;True;True;22;22;"SELECT e.NomEmisor AS Empresa, SUM(cf.ImporteEUR) AS ImporteEUR
+FROM Agentes.FactCashFlow cf
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = cf.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE cf.TipoFlujo = 'DIVIDENDO'
+  AND cf.EsRealizado = 1
+  AND cf.FechaFlujo BETWEEN '2025-05-01' AND '2026-04-30'
+GROUP BY e.NomEmisor
+ORDER BY ImporteEUR DESC;";completed;3;459;7038;0;0.0003;3376;1;0;0;bc5b9b179b9d73b6
+Q082;Multi-hop específica;1;False;ejecutada;;;True;False;False;40;40;"SELECT c.NomCartera, i.ISIN, i.CodInstrumento, p.PrecioCierre
+FROM Agentes.FactPosicion fp
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = fp.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = fp.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.FactPrecioMercado p
+    ON p.InstrumentoMercadoId = b.InstrumentoMercadoId
+   AND p.FechaPrecio = '2026-04-30'
+WHERE fp.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;852;7019;28;0.0005;7521;1;0;0;c8516904a7702742
+Q082;Multi-hop específica;2;False;ejecutada;;;True;False;False;40;40;"SELECT DISTINCT i.ISIN, i.CodInstrumento, pm.PrecioCierre
+FROM Agentes.FactPosicion AS p
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento AS i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado AS b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.FactPrecioMercado AS pm
+    ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+   AND pm.FechaPrecio = '2026-04-30'
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoActivo = 'Renta Fija'
+ORDER BY i.ISIN, i.CodInstrumento;";completed;6;776;14094;951;0.000648;6375;2;1;0;6fd37ccd302c9709
+Q082;Multi-hop específica;3;False;ejecutada;;;True;False;False;40;40;"SELECT c.NomCartera, i.ISIN, i.CodInstrumento, pm.PrecioCierre
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.FactPrecioMercado pm
+    ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+   AND pm.FechaPrecio = '2026-04-30'
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;9;1227;22380;1568;0.001034;9736;3;2;0;c8516904a7702742
+Q083;Multi-hop específica;1;False;ejecutada;;;True;False;False;10;10;"SELECT DISTINCT i.ISIN, i.CodInstrumento, im.Rating
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+    AND b.EsMatchPrincipal = 1
+    AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado im
+    ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND im.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+ORDER BY im.Rating, i.ISIN, i.CodInstrumento;";completed;6;603;14063;590;0.000516;4763;2;1;0;e253085bc33d51ea
+Q083;Multi-hop específica;2;False;ejecutada;;;True;False;False;10;10;"SELECT DISTINCT i.ISIN, i.CodInstrumento, m.Rating
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+    AND b.EsMatchPrincipal = 1
+    AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado m
+    ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND m.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+ORDER BY i.ISIN, i.CodInstrumento;";completed;6;646;14088;612;0.000541;5148;2;1;0;e253085bc33d51ea
+Q083;Multi-hop específica;3;False;ejecutada;;;True;False;False;10;10;"SELECT DISTINCT i.ISIN, i.CodInstrumento, i.NomInstrumento, m.Rating
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+    AND b.EsMatchPrincipal = 1
+    AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado m
+    ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND m.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D');";completed;6;673;14088;799;0.000578;5411;2;1;0;9e2d72f2a85976aa
+Q084;Multi-hop específica;1;False;ejecutada;;;True;False;False;40;40;"SELECT i.ISIN, i.CodInstrumento, r.ModifiedDuration
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = r.InstrumentoId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación');";completed;6;672;14066;784;0.000575;5855;2;1;0;13f3884f75642279
+Q084;Multi-hop específica;2;False;ejecutada;;;True;False;False;40;40;"SELECT i.ISIN, i.CodInstrumento, r.ModifiedDuration
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = r.InstrumentoId
+JOIN Agentes.DimCartera c ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY i.ISIN, i.CodInstrumento;";completed;6;568;14094;806;0.000526;4850;2;1;0;13f3884f75642279
+Q084;Multi-hop específica;3;False;ejecutada;;;True;False;False;40;40;"SELECT
+    c.NomCartera,
+    i.ISIN,
+    i.CodInstrumento,
+    r.ModifiedDuration
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.FactRiesgo r
+    ON r.FechaRiesgo = p.FechaPosicion
+   AND r.CarteraId = p.CarteraId
+   AND r.InstrumentoId = p.InstrumentoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;3;737;7047;0;0.000439;5954;1;0;0;1e64d5ca06e7ebad
+Q085;Multi-hop específica;1;True;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.NomEmisor,
+    SUM(v.ValorMercadoEUR) AS ExposicionEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+GROUP BY e.NomEmisor
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;6;446;14064;364;0.00041;3855;2;1;0;2936cf50faf54c30
+Q085;Multi-hop específica;2;True;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.NomEmisor,
+    SUM(v.ValorMercadoEUR) AS ExposicionEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+GROUP BY e.NomEmisor
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;3;290;7045;0;0.000216;2628;1;0;0;2936cf50faf54c30
+Q085;Multi-hop específica;3;True;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.NomEmisor,
+    SUM(v.ValorMercadoEUR) AS ExposicionEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+GROUP BY e.NomEmisor
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;6;465;14090;351;0.000418;4087;2;1;0;2936cf50faf54c30
+Q086;Multi-hop específica;1;False;ejecutada;;;False;False;False;8;8;"SELECT i.ISIN, i.CodInstrumento
+FROM Agentes.DimInstrumento i
+JOIN Agentes.DimModeloNegocio m
+    ON m.ModeloNegocioId = i.ModeloNegocioId
+WHERE m.NomModeloNegocio = N'Bonos swapeados (cobertura de valor razonable)'
+ORDER BY i.ISIN, i.CodInstrumento;";completed;6;413;14067;552;0.000417;4773;2;1;0;a436f1dbcfc4c442
+Q086;Multi-hop específica;2;False;ejecutada;;;False;False;False;8;8;"SELECT i.ISIN, i.CodInstrumento
+FROM Agentes.DimInstrumento i
+JOIN Agentes.DimModeloNegocio m
+    ON m.ModeloNegocioId = i.ModeloNegocioId
+WHERE m.NomModeloNegocio = 'Bonos swapeados (cobertura de valor razonable)';";completed;6;273;14096;291;0.000314;3070;2;1;0;a436f1dbcfc4c442
+Q086;Multi-hop específica;3;False;ejecutada;;;False;False;False;8;8;"SELECT i.ISIN, i.CodInstrumento
+FROM Agentes.DimInstrumento AS i
+JOIN Agentes.DimModeloNegocio AS m
+    ON m.ModeloNegocioId = i.ModeloNegocioId
+WHERE m.NomModeloNegocio = 'Bonos swapeados (cobertura de valor razonable)'
+ORDER BY i.ISIN, i.CodInstrumento;";completed;6;350;14096;354;0.000361;3761;2;1;0;a436f1dbcfc4c442
+Q087;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorContableEUR) AS ValorContableEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND i.TipoActivo = 'Renta Variable';";completed;3;214;7019;28;0.000181;1864;1;0;0;6288dbe345a261cd
+Q087;Multi-hop específica;2;False;ejecutada;;;False;False;False;1;1;"SELECT SUM(fc.ValorLibroEUR) AS ValorContableEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = fc.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = fc.InstrumentoId
+WHERE fc.FechaContable = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND i.TipoActivo = 'Renta Variable';";completed;3;234;7047;0;0.000188;1926;1;0;0;cff1a15edf0eea89
+Q087;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(v.ValorContableEUR) AS ValorContableEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND i.TipoActivo = 'Renta Variable';";completed;3;503;7047;0;0.000322;3723;1;0;0;6288dbe345a261cd
+Q088;Multi-hop específica;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.DotacionEUR) AS DotacionDeterioroEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-03-31'
+  AND c.ClasificacionContable = 'HTC';";completed;3;140;7019;24;0.000143;1663;1;0;0;017d1b904c6ae3a1
+Q088;Multi-hop específica;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.DotacionEUR) AS DotacionDeterioroEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-03-31'
+  AND c.ClasificacionContable = 'HTC';";completed;6;314;14086;269;0.000332;3136;2;1;0;017d1b904c6ae3a1
+Q088;Multi-hop específica;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.DotacionEUR) AS DotacionEUR
+FROM Agentes.FactContabilidad AS fc
+JOIN Agentes.DimCartera AS c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable = '2026-03-31'
+  AND c.ClasificacionContable = 'HTC';";completed;6;271;14086;224;0.000305;2950;2;1;0;017d1b904c6ae3a1
+Q089;Multi-hop específica;1;False;ejecutada;;;False;False;False;9;9;"SELECT
+    iCubierto.ISIN AS ISINCubierto,
+    iCubierto.CodInstrumento AS CodInstrumentoCubierto,
+    iCobertura.ISIN AS ISINCobertura,
+    iCobertura.CodInstrumento AS CodInstrumentoCobertura,
+    c.ResultadoNetoContableEUR
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento iCubierto
+    ON iCubierto.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento iCobertura
+    ON iCobertura.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa';";completed;6;491;14066;382;0.000435;4069;2;1;0;1e63dd9a75e8b5b6
+Q089;Multi-hop específica;2;False;ejecutada;;;False;False;False;9;9;"SELECT
+    cubierto.ISIN AS ISINCubierto,
+    cubierto.CodInstrumento AS CodInstrumentoCubierto,
+    cobertura.ISIN AS ISINCobertura,
+    cobertura.CodInstrumento AS CodInstrumentoCobertura,
+    c.ResultadoNetoContableEUR
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento cubierto
+    ON cubierto.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento cobertura
+    ON cobertura.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa';";completed;3;343;7047;0;0.000242;2882;1;0;0;1e63dd9a75e8b5b6
+Q089;Multi-hop específica;3;False;ejecutada;;;False;False;False;9;9;"SELECT
+    COALESCE(ic.ISIN, ic.CodInstrumento) AS InstrumentoCubierto,
+    COALESCE(ih.ISIN, ih.CodInstrumento) AS InstrumentoCobertura,
+    c.ResultadoNetoContableEUR
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento ic
+    ON ic.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento ih
+    ON ih.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa';";completed;6;571;14094;618;0.000504;4928;2;1;0;56f47f7b2e5816ae
+Q090;Multi-hop específica;1;False;ejecutada;;;False;False;False;3;3;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, c.NomCartera
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimCartera c ON c.CarteraId = p.CarteraId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.TipoProducto = 'Pagaré'
+  AND i.FechaVencimiento >= '2026-06-01'
+  AND i.FechaVencimiento < '2026-07-01'
+ORDER BY c.NomCartera, i.ISIN, i.CodInstrumento;";completed;6;595;14059;594;0.000513;5210;2;1;0;645ec3c8ff6cdf7e
+Q090;Multi-hop específica;2;False;ejecutada;;;False;False;False;3;3;"SELECT i.ISIN, i.CodInstrumento, i.NomInstrumento, c.NomCartera, i.FechaVencimiento
+FROM Agentes.DimInstrumento AS i
+JOIN Agentes.FactPosicion AS p
+  ON p.InstrumentoId = i.InstrumentoId
+JOIN Agentes.DimCartera AS c
+  ON c.CarteraId = p.CarteraId
+WHERE i.TipoProducto = 'Pagaré'
+  AND i.FechaVencimiento >= '2026-06-01'
+  AND i.FechaVencimiento < '2026-07-01'
+  AND p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+ORDER BY i.FechaVencimiento, c.NomCartera, i.ISIN, i.CodInstrumento;";completed;9;741;22153;1590;0.000792;6208;3;2;0;35760386bdc931f0
+Q090;Multi-hop específica;3;False;ejecutada;;;False;False;False;3;3;"SELECT
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    i.FechaVencimiento,
+    c.NomCartera
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.TipoProducto = 'Pagaré'
+  AND i.FechaVencimiento >= '2026-06-01'
+  AND i.FechaVencimiento < '2026-07-01'
+ORDER BY i.FechaVencimiento, c.NomCartera, i.CodInstrumento;";completed;3;463;7040;0;0.000302;3645;1;0;0;35760386bdc931f0
+Q091;Multi-hop abstracta;1;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(r.DV01 * 150.0) AS ImpactoEstimadoEUR
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;6;382;14064;316;0.000372;4086;2;1;0;3d4bbcc09399cb93
+Q091;Multi-hop abstracta;2;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(r.DV01 * 150.0) AS ImpactoEstimadoEUR
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;6;290;14090;241;0.000317;3153;2;1;0;3d4bbcc09399cb93
+Q091;Multi-hop abstracta;3;True;ejecutada;;;True;True;True;1;1;"SELECT SUM(r.DV01) * 150 AS ImpactoEstimadoEUR
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS';";completed;6;324;14090;276;0.000338;3722;2;1;0;3d4bbcc09399cb93
+Q092;Multi-hop abstracta;1;False;ejecutada;;;False;False;False;10;10;"SELECT TOP 10
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    SUM(ABS(r.SensibilidadTipos)) AS SensibilidadTipos
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = r.InstrumentoId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto LIKE 'Bono%'
+  AND r.SensibilidadTipos IS NOT NULL
+GROUP BY i.ISIN, i.CodInstrumento, i.NomInstrumento
+ORDER BY SUM(ABS(r.SensibilidadTipos)) DESC;";completed;3;1126;7019;24;0.000636;8196;1;0;0;310e28efbccec2a7
+Q092;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;10;10;"SELECT TOP (10)
+    i.ISIN,
+    i.NomInstrumento,
+    SUM(r.SensibilidadTipos) AS SensibilidadTiposEUR
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = r.InstrumentoId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+GROUP BY i.ISIN, i.NomInstrumento
+ORDER BY ABS(SUM(r.SensibilidadTipos)) DESC;";completed;9;1369;22142;2017;0.001159;10678;3;2;0;6f9eb738c70e5e1a
+Q092;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;10;10;"SELECT TOP (10)
+    i.ISIN,
+    i.CodInstrumento,
+    i.NomInstrumento,
+    c.NomCartera,
+    r.SensibilidadTipos
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = r.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+ORDER BY ABS(r.SensibilidadTipos) DESC;";completed;9;1180;23174;3153;0.001217;9599;3;3;0;31e0f9f5c7cabe1b
+Q093;Multi-hop abstracta;1;False;error;otro;"('42000', ""[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]La columna 'Agentes.DimInstrumento.FechaVencimiento' de la cláusula ORDER BY no es válida, porque no está contenida en una función de agregado ni en la cláusula GROUP BY. (8127) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver";False;False;False;4;;"SELECT
+    CASE
+        WHEN i.FechaVencimiento <= '2028-04-30' THEN '0-2 años'
+        WHEN i.FechaVencimiento <= '2031-04-30' THEN '2-5 años'
+        WHEN i.FechaVencimiento <= '2036-04-30' THEN '5-10 años'
+        ELSE 'Más de 10 años'
+    END AS TramoVencimiento,
+    SUM(r.DV01) AS DV01
+FROM Agentes.FactRiesgo r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = r.InstrumentoId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+  AND i.FechaVencimiento >= '2026-04-30'
+GROUP BY
+    CASE
+        WHEN i.FechaVencimiento <= '2028-04-30' THEN '0-2 años'
+        WHEN i.FechaVencimiento <= '2031-04-30' THEN '2-5 años'
+        WHEN i.FechaVencimiento <= '2036-04-30' THEN '5-10 años'
+        ELSE 'Más de 10 años'
+    END
+ORDER BY
+    CASE
+        WHEN i.FechaVencimiento <= '2028-04-30' THEN 1
+        WHEN i.FechaVencimiento <= '2031-04-30' THEN 2
+        WHEN i.FechaVencimiento <= '2036-04-30' THEN 3
+        ELSE 4
+    END;";completed;6;1573;14060;1297;0.00109;11497;2;1;0;ERROR:otro
+Q093;Multi-hop abstracta;2;False;ejecutada;;;True;False;False;4;4;"WITH DV01PorTramo AS (
+    SELECT
+        CASE
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 2, '2026-04-30') THEN '0-2 años'
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 5, '2026-04-30') THEN '2-5 años'
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 10, '2026-04-30') THEN '5-10 años'
+            ELSE 'Más de 10 años'
+        END AS TramoVencimiento,
+        CASE
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 2, '2026-04-30') THEN 1
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 5, '2026-04-30') THEN 2
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 10, '2026-04-30') THEN 3
+            ELSE 4
+        END AS OrdenTramo,
+        SUM(r.DV01) AS DV01EUR
+    FROM Agentes.FactRiesgo r
+    JOIN Agentes.DimCartera c ON c.CarteraId = r.CarteraId
+    JOIN Agentes.DimInstrumento i ON i.InstrumentoId = r.InstrumentoId
+    WHERE r.FechaRiesgo = '2026-04-30'
+      AND c.ClasificacionContable = 'HTCS'
+      AND i.FechaVencimiento >= '2026-04-30'
+      AND r.DV01 IS NOT NULL
+    GROUP BY
+        CASE
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 2, '2026-04-30') THEN '0-2 años'
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 5, '2026-04-30') THEN '2-5 años'
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 10, '2026-04-30') THEN '5-10 años'
+            ELSE 'Más de 10 años'
+        END,
+        CASE
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 2, '2026-04-30') THEN 1
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 5, '2026-04-30') THEN 2
+            WHEN i.FechaVencimiento <= DATEADD(YEAR, 10, '2026-04-30') THEN 3
+            ELSE 4
+        END
+)
+SELECT
+    TramoVencimiento,
+    DV01EUR,
+    100.0 * DV01EUR / NULLIF(SUM(DV01EUR) OVER (), 0) AS PorcentajeDV01
+FROM DV01PorTramo
+ORDER BY OrdenTramo;";completed;3;1472;7041;0;0.000807;9995;1;0;0;825a17a982ccbf7c
+Q093;Multi-hop abstracta;3;False;ejecutada;;;True;False;False;4;4;"WITH DV01PorTramo AS (
+    SELECT
+        CASE
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 2, '2026-04-30') THEN '0-2 años'
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 5, '2026-04-30') THEN '2-5 años'
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 10, '2026-04-30') THEN '5-10 años'
+            ELSE 'Más de 10 años'
+        END AS TramoVencimiento,
+        CASE
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 2, '2026-04-30') THEN 1
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 5, '2026-04-30') THEN 2
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 10, '2026-04-30') THEN 3
+            ELSE 4
+        END AS OrdenTramo,
+        SUM(r.DV01) AS DV01
+    FROM Agentes.FactRiesgo r
+    JOIN Agentes.DimCartera c
+        ON c.CarteraId = r.CarteraId
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = r.InstrumentoId
+    WHERE r.FechaRiesgo = '2026-04-30'
+      AND c.ClasificacionContable = 'HTCS'
+      AND i.FechaVencimiento >= '2026-04-30'
+    GROUP BY
+        CASE
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 2, '2026-04-30') THEN '0-2 años'
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 5, '2026-04-30') THEN '2-5 años'
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 10, '2026-04-30') THEN '5-10 años'
+            ELSE 'Más de 10 años'
+        END,
+        CASE
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 2, '2026-04-30') THEN 1
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 5, '2026-04-30') THEN 2
+            WHEN i.FechaVencimiento < DATEADD(YEAR, 10, '2026-04-30') THEN 3
+            ELSE 4
+        END
+)
+SELECT
+    TramoVencimiento,
+    DV01,
+    100.0 * DV01 / NULLIF(SUM(DV01) OVER (), 0) AS PorcentajeDV01
+FROM DV01PorTramo
+ORDER BY OrdenTramo;";completed;3;1363;7041;0;0.000752;9108;1;0;0;825a17a982ccbf7c
+Q094;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;30;30;"WITH Distribucion AS (
+    SELECT
+        i.TipoProducto,
+        e.NomEmisor,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimCartera c
+        ON c.CarteraId = v.CarteraId
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND c.ClasificacionContable = 'HTC'
+      AND i.TipoProducto IS NOT NULL
+      AND e.NomEmisor IS NOT NULL
+      AND v.ValorMercadoEUR IS NOT NULL
+    GROUP BY i.TipoProducto, e.NomEmisor
+)
+SELECT
+    TipoProducto,
+    NomEmisor,
+    ValorMercadoEUR,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS PorcentajeValorMercado
+FROM Distribucion
+ORDER BY TipoProducto, NomEmisor;";completed;3;742;7019;29;0.000445;6183;1;0;0;6c92502a14d070b3
+Q094;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;30;30;"WITH Distribucion AS (
+    SELECT
+        i.TipoProducto,
+        e.NomEmisor,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimCartera c
+        ON c.CarteraId = v.CarteraId
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND c.ClasificacionContable = 'HTC'
+      AND i.TipoProducto IS NOT NULL
+    GROUP BY i.TipoProducto, e.NomEmisor
+)
+SELECT
+    TipoProducto,
+    NomEmisor,
+    ValorMercadoEUR,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS Porcentaje
+FROM Distribucion
+ORDER BY TipoProducto, NomEmisor;";completed;3;583;7048;0;0.000362;4797;1;0;0;6c92502a14d070b3
+Q094;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;30;30;"SELECT
+    i.TipoProducto,
+    e.NomEmisor,
+    SUM(v.ValorMercadoEUR) AS ValorMercadoEUR,
+    100.0 * SUM(v.ValorMercadoEUR)
+        / NULLIF(SUM(SUM(v.ValorMercadoEUR)) OVER (), 0) AS PesoPct
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTC'
+  AND i.TipoProducto IS NOT NULL
+GROUP BY i.TipoProducto, e.NomEmisor
+ORDER BY i.TipoProducto, e.NomEmisor;";completed;3;480;7048;0;0.000311;3531;1;0;0;6c92502a14d070b3
+Q095;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;10;10;"SELECT YEAR(i.FechaVencimiento) AS AnioVencimiento,
+       SUM(p.NominalEUR) AS NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND e.Pais = 'España'
+  AND e.TipoEmisor = 'Soberano'
+  AND i.FechaVencimiento IS NOT NULL
+GROUP BY YEAR(i.FechaVencimiento)
+ORDER BY AnioVencimiento;";completed;3;425;7019;23;0.000286;3603;1;0;0;f2247e6f67d0f421
+Q095;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;10;10;"SELECT
+    YEAR(i.FechaVencimiento) AS AnioVencimiento,
+    SUM(p.NominalEUR) AS NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.TipoActivo = 'Renta Fija'
+  AND e.TipoEmisor = 'Soberano'
+  AND e.Pais = 'España'
+  AND i.FechaVencimiento IS NOT NULL
+GROUP BY YEAR(i.FechaVencimiento)
+ORDER BY AnioVencimiento;";completed;9;1098;22222;1494;0.000959;8559;3;2;0;f2247e6f67d0f421
+Q095;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;10;10;"SELECT YEAR(i.FechaVencimiento) AS AnioVencimiento,
+       SUM(p.NominalEUR) AS NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND e.Pais = 'España'
+  AND e.TipoEmisor = 'Soberano'
+GROUP BY YEAR(i.FechaVencimiento)
+ORDER BY AnioVencimiento;";completed;9;992;21513;1032;0.000841;9154;3;2;0;f2247e6f67d0f421
+Q096;Multi-hop abstracta;1;False;ejecutada;;;False;False;False;11;11;"WITH ValorPorPais AS (
+    SELECT e.Pais, SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND e.Pais IS NOT NULL
+    GROUP BY e.Pais
+)
+SELECT
+    Pais,
+    100.0 * ValorMercadoEUR / SUM(ValorMercadoEUR) OVER () AS PesoPct
+FROM ValorPorPais
+ORDER BY PesoPct DESC;";completed;3;417;7019;26;0.000282;3580;1;0;0;6fb3cb7016e0e185
+Q096;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;11;11;"SELECT
+    e.Pais,
+    SUM(v.ValorMercadoEUR) AS ValorMercadoEUR,
+    100.0 * SUM(v.ValorMercadoEUR)
+        / SUM(SUM(v.ValorMercadoEUR)) OVER () AS PesoPct
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND e.Pais IS NOT NULL
+GROUP BY e.Pais
+ORDER BY PesoPct DESC;";completed;3;313;7045;0;0.000227;2765;1;0;0;63c15995e4473db4
+Q096;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;11;11;"WITH ValorPorPais AS (
+    SELECT
+        e.Pais,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND e.Pais IS NOT NULL
+    GROUP BY e.Pais
+)
+SELECT
+    Pais,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS PesoPct
+FROM ValorPorPais
+ORDER BY PesoPct DESC;";completed;3;335;7045;0;0.000238;2752;1;0;0;6fb3cb7016e0e185
+Q097;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.Sector,
+    SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND e.Sector IS NOT NULL
+GROUP BY e.Sector
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;6;450;14055;345;0.000409;4086;2;1;0;265b19942459b1ee
+Q097;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.Sector,
+    SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND e.Sector IS NOT NULL
+GROUP BY e.Sector
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;3;306;7036;0;0.000224;2548;1;0;0;265b19942459b1ee
+Q097;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    e.Sector,
+    SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'FVOCI'
+  AND e.Sector IS NOT NULL
+GROUP BY e.Sector
+ORDER BY SUM(v.ValorMercadoEUR) DESC;";completed;3;297;7036;0;0.000219;3066;1;0;0;265b19942459b1ee
+Q098;Multi-hop abstracta;1;True;ejecutada;;;False;False;False;3;1;"WITH Acciones AS (
+    SELECT m.Divisa, p.RentabilidadYTD
+    FROM Agentes.DimInstrumento i
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.DimInstrumentoMercado m
+        ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+    JOIN Agentes.FactPrecioMercado p
+        ON p.InstrumentoMercadoId = m.InstrumentoMercadoId
+    WHERE i.TipoProducto = 'Acción'
+      AND p.FechaPrecio = '2026-04-30'
+      AND p.RentabilidadYTD IS NOT NULL
+),
+PeorComportamiento AS (
+    SELECT MIN(RentabilidadYTD) AS RentabilidadMinima
+    FROM Acciones
+)
+SELECT DISTINCT a.Divisa, a.RentabilidadYTD
+FROM Acciones a
+CROSS JOIN PeorComportamiento p
+WHERE a.RentabilidadYTD = p.RentabilidadMinima;";completed;6;1432;14059;1184;0.001005;11391;2;1;0;c3d31222c0b98e34
+Q098;Multi-hop abstracta;2;True;ejecutada;;;False;False;False;3;1;"SELECT TOP (1) i.Divisa
+FROM Agentes.DimInstrumento i
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.FactPrecioMercado pm
+    ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+   AND pm.FechaPrecio = '2026-04-30'
+WHERE i.TipoProducto = 'Acción'
+  AND i.Divisa IS NOT NULL
+  AND pm.RentabilidadYTD IS NOT NULL
+  AND EXISTS (
+      SELECT 1
+      FROM Agentes.FactPosicion p
+      WHERE p.InstrumentoId = i.InstrumentoId
+        AND p.FechaPosicion = '2026-04-30'
+  )
+GROUP BY i.Divisa
+ORDER BY AVG(pm.RentabilidadYTD) ASC;";completed;6;1386;14080;885;0.000945;10678;2;1;0;35b1b1430ac4da10
+Q098;Multi-hop abstracta;3;True;ejecutada;;;False;False;False;3;1;"WITH RentabilidadAcciones AS (
+    SELECT
+        i.ISIN,
+        i.Divisa,
+        pm.RentabilidadYTD
+    FROM Agentes.FactPosicion p
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = p.InstrumentoId
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.FactPrecioMercado pm
+        ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+       AND pm.FechaPrecio = '2026-04-30'
+    WHERE p.FechaPosicion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Variable'
+      AND pm.RentabilidadYTD IS NOT NULL
+)
+SELECT ISIN, Divisa, RentabilidadYTD
+FROM RentabilidadAcciones
+WHERE RentabilidadYTD = (
+    SELECT MIN(RentabilidadYTD)
+    FROM RentabilidadAcciones
+);";completed;9;1936;22182;2431;0.001495;14968;3;2;0;3ec3439894d2d175
+Q099;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"WITH AccionesEnCartera AS (
+    SELECT DISTINCT p.InstrumentoId
+    FROM Agentes.FactPosicion p
+    JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+    WHERE p.FechaPosicion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Variable'
+      AND i.TipoProducto = 'Acción'
+),
+RentabilidadMediaSector AS (
+    SELECT e.Sector, AVG(pm.RentabilidadYTD) AS RentabilidadMediaYTD
+    FROM AccionesEnCartera a
+    JOIN Agentes.DimInstrumento i ON i.InstrumentoId = a.InstrumentoId
+    JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+    JOIN Agentes.BridgeInstrumentoMercado b
+      ON b.InstrumentoId = i.InstrumentoId
+     AND b.EsMatchPrincipal = 1
+     AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.FactPrecioMercado pm
+      ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+     AND pm.FechaPrecio = '2026-04-30'
+    WHERE e.Sector IS NOT NULL
+      AND pm.RentabilidadYTD IS NOT NULL
+    GROUP BY e.Sector
+),
+SectoresOrdenados AS (
+    SELECT Sector, RentabilidadMediaYTD,
+           RANK() OVER (ORDER BY RentabilidadMediaYTD ASC) AS Posicion
+    FROM RentabilidadMediaSector
+)
+SELECT Sector, RentabilidadMediaYTD
+FROM SectoresOrdenados
+WHERE Posicion = 1;";completed;6;1520;14062;1159;0.001046;10833;2;1;0;70a773b33ba8a9f6
+Q099;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;1;1;"WITH ValoracionAcciones AS (
+    SELECT
+        v.InstrumentoId,
+        SUM(CASE WHEN v.FechaValoracion = '2025-12-31' THEN v.ValorMercadoEUR END) AS ValorInicioEUR,
+        SUM(CASE WHEN v.FechaValoracion = '2026-04-30' THEN v.ValorMercadoEUR END) AS ValorFinEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY v.InstrumentoId
+),
+RentabilidadAccion AS (
+    SELECT
+        e.Sector,
+        100.0 * (a.ValorFinEUR - a.ValorInicioEUR) / NULLIF(a.ValorInicioEUR, 0) AS RentabilidadPct
+    FROM ValoracionAcciones a
+    JOIN Agentes.DimInstrumento i ON i.InstrumentoId = a.InstrumentoId
+    JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+    WHERE i.TipoActivo = 'Renta Variable'
+      AND e.Sector IS NOT NULL
+      AND a.ValorInicioEUR IS NOT NULL
+      AND a.ValorFinEUR IS NOT NULL
+)
+SELECT TOP 1
+    Sector,
+    AVG(RentabilidadPct) AS RentabilidadMediaYTD_Pct
+FROM RentabilidadAccion
+GROUP BY Sector
+ORDER BY AVG(RentabilidadPct);";completed;6;1403;14086;838;0.000948;11258;2;1;0;5c42018836c435c5
+Q099;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"WITH AccionesEnCartera AS (
+    SELECT DISTINCT
+        i.InstrumentoId,
+        e.Sector,
+        pm.RentabilidadYTD
+    FROM Agentes.FactPosicion p
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = p.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.FactPrecioMercado pm
+        ON pm.InstrumentoMercadoId = b.InstrumentoMercadoId
+       AND pm.FechaPrecio = '2026-04-30'
+    WHERE p.FechaPosicion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Variable'
+      AND e.Sector IS NOT NULL
+      AND pm.RentabilidadYTD IS NOT NULL
+)
+SELECT TOP 1
+    Sector,
+    AVG(RentabilidadYTD) AS RentabilidadMediaYTD
+FROM AccionesEnCartera
+GROUP BY Sector
+ORDER BY AVG(RentabilidadYTD) ASC;";completed;3;1083;7043;0;0.000612;7731;1;0;0;70a773b33ba8a9f6
+Q100;Multi-hop abstracta;1;True;ejecutada;;;False;False;False;1;1;"WITH TVPIAnual AS (
+    SELECT
+        m.FondoAlternativoId,
+        YEAR(m.Fecha) AS Anio,
+        m.TVPI,
+        LAG(m.TVPI) OVER (
+            PARTITION BY m.FondoAlternativoId
+            ORDER BY m.Fecha
+        ) AS TVPIAnioAnterior
+    FROM Agentes.FactMetricasFondoAlternativo AS m
+    WHERE m.Fecha = DATEFROMPARTS(YEAR(m.Fecha), 12, 31)
+),
+Crecimiento AS (
+    SELECT
+        f.Vertical,
+        100.0 * (a.TVPI - a.TVPIAnioAnterior)
+            / NULLIF(a.TVPIAnioAnterior, 0) AS CrecimientoPct
+    FROM TVPIAnual AS a
+    JOIN Agentes.DimFondoAlternativo AS f
+        ON f.FondoAlternativoId = a.FondoAlternativoId
+    JOIN Agentes.FactInflacionAnual AS i
+        ON i.Anio = a.Anio
+       AND i.Pais = 'España'
+    WHERE f.Vintage > 2010
+      AND f.Vertical IS NOT NULL
+      AND a.TVPI IS NOT NULL
+      AND a.TVPIAnioAnterior IS NOT NULL
+      AND i.InflacionPct > 4
+)
+SELECT TOP 1
+    Vertical,
+    AVG(CrecimientoPct) AS CrecimientoMedioMultiploPct
+FROM Crecimiento
+GROUP BY Vertical
+ORDER BY CrecimientoMedioMultiploPct DESC;";completed;12;1873;30977;2729;0.001589;14514;4;5;0;8a36dee8336d9e27
+Q100;Multi-hop abstracta;2;True;ejecutada;;;False;False;False;1;1;"WITH MetricasAnuales AS (
+    SELECT
+        f.FondoAlternativoId,
+        f.Vertical,
+        f.Vintage,
+        YEAR(m.Fecha) AS Anio,
+        m.TVPI,
+        ROW_NUMBER() OVER (
+            PARTITION BY f.FondoAlternativoId, YEAR(m.Fecha)
+            ORDER BY m.Fecha DESC
+        ) AS rn
+    FROM Agentes.FactMetricasFondoAlternativo m
+    JOIN Agentes.DimFondoAlternativo f
+        ON f.FondoAlternativoId = m.FondoAlternativoId
+    WHERE f.Vintage > 2010
+),
+Crecimientos AS (
+    SELECT
+        actual.Vertical,
+        100.0 * (actual.TVPI - anterior.TVPI) / NULLIF(anterior.TVPI, 0) AS CrecimientoPct
+    FROM MetricasAnuales actual
+    JOIN MetricasAnuales anterior
+        ON anterior.FondoAlternativoId = actual.FondoAlternativoId
+       AND anterior.Anio = actual.Anio - 1
+       AND anterior.rn = 1
+    JOIN Agentes.FactInflacionAnual inflacion
+        ON inflacion.Anio = actual.Anio
+       AND inflacion.Pais = 'España'
+    WHERE actual.rn = 1
+      AND actual.TVPI IS NOT NULL
+      AND anterior.TVPI IS NOT NULL
+      AND inflacion.InflacionPct > 4
+)
+SELECT TOP 1
+    Vertical,
+    AVG(CrecimientoPct) AS CrecimientoMedioPct
+FROM Crecimientos
+GROUP BY Vertical
+ORDER BY CrecimientoMedioPct DESC;";completed;9;1563;21543;943;0.001116;12108;3;2;0;8a36dee8336d9e27
+Q100;Multi-hop abstracta;3;True;ejecutada;;;True;True;True;1;1;"WITH CierresAnuales AS (
+    SELECT
+        YEAR(m.Fecha) AS Anio,
+        f.FondoAlternativoId,
+        f.Vertical,
+        m.TVPI,
+        ROW_NUMBER() OVER (
+            PARTITION BY f.FondoAlternativoId, YEAR(m.Fecha)
+            ORDER BY m.Fecha DESC
+        ) AS rn
+    FROM Agentes.FactMetricasFondoAlternativo m
+    JOIN Agentes.DimFondoAlternativo f
+        ON f.FondoAlternativoId = m.FondoAlternativoId
+    WHERE f.Vintage > 2010
+),
+VariacionAnual AS (
+    SELECT
+        Anio,
+        FondoAlternativoId,
+        Vertical,
+        TVPI - LAG(TVPI) OVER (
+            PARTITION BY FondoAlternativoId
+            ORDER BY Anio
+        ) AS CrecimientoTVPI
+    FROM CierresAnuales
+    WHERE rn = 1
+),
+MediaVertical AS (
+    SELECT
+        v.Vertical,
+        AVG(v.CrecimientoTVPI) AS CrecimientoMedioMultiplo
+    FROM VariacionAnual v
+    JOIN Agentes.FactInflacionAnual i
+        ON i.Anio = v.Anio
+       AND i.Pais = 'España'
+       AND i.InflacionPct > 4
+    WHERE v.CrecimientoTVPI IS NOT NULL
+    GROUP BY v.Vertical
+)
+SELECT TOP 1
+    Vertical,
+    CrecimientoMedioMultiplo
+FROM MediaVertical
+ORDER BY CrecimientoMedioMultiplo DESC;";completed;9;1783;21896;1719;0.001326;13013;3;3;0;1333799b955c5987
+Q101;Multi-hop abstracta;1;False;ejecutada;;;False;False;False;7;1;"WITH ComisionPorGestora AS (
+    SELECT
+        g.NomGestora,
+        AVG(c.ComisionGestionPct) AS ComisionMediaPct,
+        COUNT(*) AS NumRegistros
+    FROM Agentes.FactComisionGestion AS c
+    JOIN Agentes.DimGestora AS g
+        ON g.GestoraId = c.GestoraId
+    WHERE c.Fecha >= '2025-01-01'
+      AND c.Fecha < '2026-01-01'
+    GROUP BY g.NomGestora
+),
+GestorasRankeadas AS (
+    SELECT
+        NomGestora,
+        ComisionMediaPct,
+        NumRegistros,
+        RANK() OVER (ORDER BY ComisionMediaPct DESC) AS Posicion
+    FROM ComisionPorGestora
+),
+MediaResto AS (
+    SELECT AVG(ComisionMediaPct) AS ComisionMediaRestoPct
+    FROM ComisionPorGestora
+    WHERE NomGestora <> 'Altair Capital'
+)
+SELECT
+    a.NomGestora,
+    a.ComisionMediaPct,
+    r.ComisionMediaRestoPct,
+    a.ComisionMediaPct - r.ComisionMediaRestoPct AS DiferenciaVsRestoPuntosPorcentuales,
+    a.Posicion,
+    a.NumRegistros
+FROM GestorasRankeadas AS a
+CROSS JOIN MediaResto AS r
+WHERE a.NomGestora = 'Altair Capital';";completed;6;1598;14069;719;0.00103;12741;2;1;0;12378ad2393e6b41
+Q101;Multi-hop abstracta;2;False;ejecutada;;;True;False;False;7;7;"WITH ComisionesPorGestora AS (
+    SELECT
+        g.NomGestora,
+        AVG(c.ComisionGestionPct) AS ComisionMediaPct,
+        COUNT(*) AS NumFondos
+    FROM Agentes.FactComisionGestion c
+    JOIN Agentes.DimGestora g
+        ON g.GestoraId = c.GestoraId
+    WHERE c.Fecha >= '2025-01-01'
+      AND c.Fecha < '2026-01-01'
+    GROUP BY g.NomGestora
+)
+SELECT
+    NomGestora,
+    ComisionMediaPct,
+    NumFondos,
+    RANK() OVER (ORDER BY ComisionMediaPct DESC) AS PuestoPorComision
+FROM ComisionesPorGestora
+ORDER BY PuestoPorComision, NomGestora;";completed;6;691;14100;445;0.000543;6118;2;1;0;52249a14c2956610
+Q101;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;7;1;"WITH ComisionesPorGestora AS (
+    SELECT
+        g.GestoraId,
+        g.NomGestora,
+        COUNT(*) AS NumFondos,
+        AVG(c.ComisionGestionPct) AS ComisionMediaPct
+    FROM Agentes.FactComisionGestion c
+    JOIN Agentes.DimGestora g ON g.GestoraId = c.GestoraId
+    WHERE c.Fecha >= '2025-01-01'
+      AND c.Fecha < '2026-01-01'
+    GROUP BY g.GestoraId, g.NomGestora
+),
+Comparativa AS (
+    SELECT
+        *,
+        RANK() OVER (ORDER BY ComisionMediaPct DESC) AS Puesto
+    FROM ComisionesPorGestora
+)
+SELECT
+    a.NomGestora,
+    a.NumFondos,
+    a.ComisionMediaPct,
+    (SELECT AVG(ComisionMediaPct)
+     FROM ComisionesPorGestora
+     WHERE NomGestora <> 'Altair Capital') AS ComisionMediaRestoGestorasPct,
+    a.ComisionMediaPct - (SELECT AVG(ComisionMediaPct)
+                          FROM ComisionesPorGestora
+                          WHERE NomGestora <> 'Altair Capital') AS DiferenciaVsRestoPct,
+    a.Puesto,
+    (SELECT COUNT(*) FROM ComisionesPorGestora) AS NumGestoras
+FROM Comparativa a
+WHERE a.NomGestora = 'Altair Capital';";completed;6;1240;14100;538;0.000829;9185;2;1;0;706b338c0a349479
+Q102;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;12;12;"WITH TVPIMedio AS (
+    SELECT
+        f.Vintage,
+        f.Vertical,
+        AVG(m.TVPI) AS TVPIMedio
+    FROM Agentes.FactMetricasFondoAlternativo AS m
+    JOIN Agentes.DimFondoAlternativo AS f
+        ON f.FondoAlternativoId = m.FondoAlternativoId
+    WHERE m.Fecha = '2026-03-31'
+      AND m.TVPI IS NOT NULL
+      AND f.Vintage IS NOT NULL
+      AND f.Vertical IS NOT NULL
+    GROUP BY f.Vintage, f.Vertical
+),
+Clasificado AS (
+    SELECT
+        Vintage,
+        Vertical,
+        TVPIMedio,
+        DENSE_RANK() OVER (
+            PARTITION BY Vintage
+            ORDER BY TVPIMedio DESC
+        ) AS Posicion
+    FROM TVPIMedio
+)
+SELECT Vintage, Vertical, TVPIMedio
+FROM Clasificado
+WHERE Posicion = 1
+ORDER BY Vintage, Vertical;";completed;6;667;14062;668;0.000558;5455;2;1;0;01b5bc244ee569fd
+Q102;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;12;12;"WITH Medias AS (
+    SELECT
+        f.Vintage,
+        f.Vertical,
+        AVG(m.TVPI) AS TVPIMedio
+    FROM Agentes.FactMetricasFondoAlternativo m
+    JOIN Agentes.DimFondoAlternativo f
+        ON f.FondoAlternativoId = m.FondoAlternativoId
+    WHERE m.Fecha = '2026-03-31'
+    GROUP BY f.Vintage, f.Vertical
+),
+Clasificacion AS (
+    SELECT
+        Vintage,
+        Vertical,
+        TVPIMedio,
+        DENSE_RANK() OVER (
+            PARTITION BY Vintage
+            ORDER BY TVPIMedio DESC
+        ) AS Puesto
+    FROM Medias
+)
+SELECT Vintage, Vertical, TVPIMedio
+FROM Clasificacion
+WHERE Puesto = 1
+ORDER BY Vintage;";completed;9;710;21424;793;0.000669;7417;3;2;1;01b5bc244ee569fd
+Q102;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;12;12;"WITH TVPIMedio AS (
+    SELECT
+        f.Vintage,
+        f.Vertical,
+        AVG(m.TVPI) AS TVPIMedio
+    FROM Agentes.FactMetricasFondoAlternativo m
+    JOIN Agentes.DimFondoAlternativo f
+        ON f.FondoAlternativoId = m.FondoAlternativoId
+    WHERE m.Fecha = '2026-03-31'
+      AND m.TVPI IS NOT NULL
+      AND f.Vintage IS NOT NULL
+      AND f.Vertical IS NOT NULL
+    GROUP BY f.Vintage, f.Vertical
+),
+Clasificacion AS (
+    SELECT
+        Vintage,
+        Vertical,
+        TVPIMedio,
+        RANK() OVER (PARTITION BY Vintage ORDER BY TVPIMedio DESC) AS Posicion
+    FROM TVPIMedio
+)
+SELECT Vintage, Vertical, TVPIMedio
+FROM Clasificacion
+WHERE Posicion = 1
+ORDER BY Vintage;";completed;3;359;7043;0;0.00025;2964;1;0;0;01b5bc244ee569fd
+Q103;Multi-hop abstracta;1;False;ejecutada;;;False;False;False;7;1;"WITH Datos AS (
+    SELECT f.Vintage, m.DPI
+    FROM Agentes.DimFondoAlternativo f
+    JOIN Agentes.FactMetricasFondoAlternativo m
+        ON m.FondoAlternativoId = f.FondoAlternativoId
+    WHERE f.Vertical = 'Infraestructuras'
+      AND m.Fecha = '2026-03-31'
+      AND f.Vintage IS NOT NULL
+      AND m.DPI IS NOT NULL
+),
+Medias AS (
+    SELECT
+        COUNT(*) AS NumeroFondos,
+        AVG(1.0 * Vintage) AS MediaVintage,
+        AVG(1.0 * DPI) AS MediaDPI
+    FROM Datos
+)
+SELECT
+    m.NumeroFondos,
+    SUM((1.0 * d.Vintage - m.MediaVintage) * (1.0 * d.DPI - m.MediaDPI))
+        / NULLIF(
+            SQRT(
+                SUM(POWER(1.0 * d.Vintage - m.MediaVintage, 2))
+                * SUM(POWER(1.0 * d.DPI - m.MediaDPI, 2))
+            ),
+            0
+        ) AS CorrelacionPearsonVintageDPI
+FROM Datos d
+CROSS JOIN Medias m
+GROUP BY m.NumeroFondos;";completed;6;1013;14060;613;0.000724;8431;2;1;0;4b161dc91d6fe451
+Q103;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;7;1;"WITH MetricasRecientes AS (
+    SELECT
+        m.FondoAlternativoId,
+        m.DPI,
+        ROW_NUMBER() OVER (
+            PARTITION BY m.FondoAlternativoId
+            ORDER BY m.Fecha DESC
+        ) AS rn
+    FROM Agentes.FactMetricasFondoAlternativo m
+    WHERE m.Fecha <= '2026-04-30'
+),
+Datos AS (
+    SELECT
+        f.Vintage * 1.0 AS Vintage,
+        mr.DPI * 1.0 AS DPI
+    FROM Agentes.DimFondoAlternativo f
+    JOIN MetricasRecientes mr
+        ON mr.FondoAlternativoId = f.FondoAlternativoId
+       AND mr.rn = 1
+    WHERE f.Vertical = 'Infraestructuras'
+      AND f.Vintage IS NOT NULL
+      AND mr.DPI IS NOT NULL
+),
+Medias AS (
+    SELECT
+        AVG(Vintage) AS MediaVintage,
+        AVG(DPI) AS MediaDPI,
+        COUNT(*) AS NumFondos
+    FROM Datos
+)
+SELECT
+    NumFondos,
+    SUM((d.Vintage - m.MediaVintage) * (d.DPI - m.MediaDPI)) /
+        NULLIF(
+            SQRT(
+                SUM(POWER(d.Vintage - m.MediaVintage, 2)) *
+                SUM(POWER(d.DPI - m.MediaDPI, 2))
+            ),
+            0
+        ) AS CorrelacionPearson
+FROM Datos d
+CROSS JOIN Medias m
+GROUP BY NumFondos;";completed;6;1281;14082;891;0.000893;9756;2;1;0;4b161dc91d6fe451
+Q103;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;7;1;"WITH Datos AS (
+    SELECT
+        CAST(f.Vintage AS FLOAT) AS Vintage,
+        CAST(m.DPI AS FLOAT) AS DPI
+    FROM Agentes.DimFondoAlternativo f
+    JOIN Agentes.FactMetricasFondoAlternativo m
+        ON m.FondoAlternativoId = f.FondoAlternativoId
+    WHERE f.Vertical = 'Infraestructuras'
+      AND m.Fecha = '2026-03-31'
+      AND f.Vintage IS NOT NULL
+      AND m.DPI IS NOT NULL
+),
+Medias AS (
+    SELECT
+        COUNT(*) AS NumFondos,
+        AVG(Vintage) AS MediaVintage,
+        AVG(DPI) AS MediaDPI
+    FROM Datos
+),
+Sumas AS (
+    SELECT
+        SUM((d.Vintage - x.MediaVintage) * (d.DPI - x.MediaDPI)) AS CovNumerador,
+        SUM(POWER(d.Vintage - x.MediaVintage, 2)) AS VarVintage,
+        SUM(POWER(d.DPI - x.MediaDPI, 2)) AS VarDPI,
+        x.NumFondos
+    FROM Datos d
+    CROSS JOIN Medias x
+    GROUP BY x.NumFondos
+)
+SELECT
+    NumFondos,
+    CovNumerador / NULLIF(SQRT(VarVintage * VarDPI), 0) AS CorrelacionPearsonVintageDPI
+FROM Sumas;";completed;9;1112;21509;913;0.000886;9305;3;2;0;4b161dc91d6fe451
+Q104;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.ResultadoNetoContableEUR) AS ResultadoNetoContableEUR
+FROM Agentes.FactCobertura AS fc
+JOIN Agentes.DimInstrumento AS bono
+    ON bono.InstrumentoId = fc.InstrumentoCubiertoId
+WHERE fc.FechaCobertura = '2026-04-30'
+  AND fc.EstadoCobertura = 'Activa'
+  AND bono.TipoActivo = 'Renta Fija'
+  AND bono.EsInflacion = 1;";completed;6;688;14066;626;0.000564;5659;2;1;0;eb77231889e243fe
+Q104;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(c.ResultadoNetoContableEUR) AS ResultadoNetoContableEUR
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento b
+    ON b.InstrumentoId = c.InstrumentoCubiertoId
+JOIN Agentes.DimInstrumento s
+    ON s.InstrumentoId = c.InstrumentoCoberturaId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND b.EsInflacion = 1
+  AND b.TipoProducto = 'Bono Ligado a Inflación'
+  AND s.TipoProducto = 'IRS';";completed;9;978;21878;1081;0.000844;8290;3;2;0;eb77231889e243fe
+Q104;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"SELECT SUM(fc.ResultadoNetoContableEUR) AS ResultadoNetoContableEUR
+FROM Agentes.FactCobertura fc
+JOIN Agentes.DimInstrumento bono
+    ON bono.InstrumentoId = fc.InstrumentoCubiertoId
+WHERE fc.FechaCobertura = '2026-04-30'
+  AND fc.EstadoCobertura = 'Activa'
+  AND bono.TipoProducto = 'Bono Ligado a Inflación';";completed;6;919;14094;853;0.000708;7441;2;1;0;eb77231889e243fe
+Q105;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    c.TipoCobertura,
+    AVG(c.Efectividad) AS EfectividadMedia
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoCubiertoId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND i.EsInflacion = 1
+  AND c.Efectividad IS NOT NULL
+GROUP BY c.TipoCobertura
+ORDER BY AVG(c.Efectividad) DESC;";completed;6;680;14067;391;0.00053;5654;2;1;0;fd7d0bc559e3dfa3
+Q105;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;1;1;"SELECT TOP 1
+    c.TipoCobertura,
+    AVG(c.Efectividad) * 100.0 AS EfectividadMediaPct
+FROM Agentes.FactCobertura c
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = c.InstrumentoCubiertoId
+WHERE c.FechaCobertura = '2026-04-30'
+  AND c.EstadoCobertura = 'Activa'
+  AND i.TipoProducto = 'Bono Ligado a Inflación'
+GROUP BY c.TipoCobertura
+ORDER BY AVG(c.Efectividad) DESC;";completed;6;573;14096;484;0.000489;4814;2;1;0;4831fed080d56b51
+Q105;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;1;1;"SELECT TOP 1
+    fc.TipoCobertura,
+    AVG(fc.Efectividad) AS EfectividadMedia
+FROM Agentes.FactCobertura fc
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = fc.InstrumentoCubiertoId
+WHERE fc.FechaCobertura = '2026-04-30'
+  AND fc.EstadoCobertura = 'Activa'
+  AND i.TipoProducto = 'Bono Ligado a Inflación'
+GROUP BY fc.TipoCobertura
+ORDER BY AVG(fc.Efectividad) DESC;";completed;6;664;14096;424;0.000527;5361;2;1;0;fd7d0bc559e3dfa3
+Q106;Multi-hop abstracta;1;False;ejecutada;;;False;False;False;6;6;"SELECT
+    c.NomCartera,
+    SUM(CASE WHEN v.PlusMinusEUR > 0 THEN v.PlusMinusEUR END) AS PlusvaliasLatentesEUR,
+    SUM(CASE WHEN v.PlusMinusEUR < 0 THEN -v.PlusMinusEUR END) AS MinusvaliasLatentesEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+GROUP BY c.NomCartera;";completed;3;536;7019;29;0.000342;4507;1;0;0;36a7a8e222dfd02f
+Q106;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;6;7;"SELECT
+    c.NomCartera,
+    SUM(CASE WHEN v.PlusMinusEUR > 0 THEN v.PlusMinusEUR END) AS PlusvaliasLatentesEUR,
+    SUM(CASE WHEN v.PlusMinusEUR < 0 THEN -v.PlusMinusEUR END) AS MinusvaliasLatentesEUR
+FROM Agentes.DimCartera c
+LEFT JOIN Agentes.FactValoracion v
+    ON v.CarteraId = c.CarteraId
+   AND v.FechaValoracion = '2026-04-30'
+GROUP BY c.CarteraId, c.NomCartera
+ORDER BY c.NomCartera;";completed;3;724;7048;0;0.000433;5755;1;0;0;e213b01cb41859cc
+Q106;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;6;7;"SELECT
+    c.NomCartera,
+    SUM(CASE WHEN v.PlusMinusEUR > 0 THEN v.PlusMinusEUR ELSE 0 END) AS PlusvaliasLatentesEUR,
+    SUM(CASE WHEN v.PlusMinusEUR < 0 THEN v.PlusMinusEUR ELSE 0 END) AS MinusvaliasLatentesEUR
+FROM Agentes.DimCartera c
+LEFT JOIN Agentes.FactValoracion v
+    ON v.CarteraId = c.CarteraId
+   AND v.FechaValoracion = '2026-04-30'
+GROUP BY c.CarteraId, c.NomCartera
+ORDER BY c.NomCartera;";completed;6;638;14096;676;0.000545;5749;2;1;0;80c78e654a366e39
+Q107;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(v.FechaValoracion) AS Anio,
+    MONTH(v.FechaValoracion) AS Mes,
+    SUM(v.PlusMinusEUR) AS PlusvaliasLatentesNetasEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+WHERE c.ClasificacionContable = 'FVOCI'
+  AND v.FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(v.FechaValoracion), MONTH(v.FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;438;7019;26;0.000293;3503;1;0;0;64f965a7bd8dc1c3
+Q107;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(v.FechaValoracion) AS Anio,
+    MONTH(v.FechaValoracion) AS Mes,
+    SUM(v.PlusMinusEUR) AS PlusvaliasLatentesNetasEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+WHERE c.ClasificacionContable = 'FVOCI'
+  AND v.FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(v.FechaValoracion), MONTH(v.FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;412;7045;0;0.000277;3430;1;0;0;64f965a7bd8dc1c3
+Q107;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT
+    YEAR(v.FechaValoracion) AS Anio,
+    MONTH(v.FechaValoracion) AS Mes,
+    SUM(v.PlusMinusEUR) AS PlusvaliasLatentesNetasEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+WHERE c.ClasificacionContable = 'FVOCI'
+  AND v.FechaValoracion BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY YEAR(v.FechaValoracion), MONTH(v.FechaValoracion)
+ORDER BY Anio, Mes;";completed;3;405;7045;0;0.000273;3163;1;0;0;64f965a7bd8dc1c3
+Q108;Multi-hop abstracta;1;True;ejecutada;;;True;True;True;6;6;"WITH ValoresMensuales AS (
+    SELECT
+        CarteraId,
+        FechaValoracion,
+        SUM(ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion
+    WHERE FechaValoracion IN ('2026-03-31', '2026-04-30')
+    GROUP BY CarteraId, FechaValoracion
+)
+SELECT
+    c.NomCartera,
+    100.0 * (abril.ValorMercadoEUR - marzo.ValorMercadoEUR)
+        / NULLIF(marzo.ValorMercadoEUR, 0) AS RentabilidadPct
+FROM ValoresMensuales AS marzo
+JOIN ValoresMensuales AS abril
+    ON abril.CarteraId = marzo.CarteraId
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = marzo.CarteraId
+WHERE marzo.FechaValoracion = '2026-03-31'
+  AND abril.FechaValoracion = '2026-04-30'
+ORDER BY c.NomCartera;";completed;6;682;14059;560;0.000552;4867;2;1;0;60af9195224df5a0
+Q108;Multi-hop abstracta;2;True;ejecutada;;;True;True;True;6;6;"WITH ValoracionMensual AS (
+    SELECT
+        CarteraId,
+        FechaValoracion,
+        SUM(ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion
+    WHERE FechaValoracion IN ('2026-03-31', '2026-04-30')
+    GROUP BY CarteraId, FechaValoracion
+)
+SELECT
+    c.NomCartera,
+    100.0 * (abril.ValorMercadoEUR - marzo.ValorMercadoEUR)
+        / NULLIF(marzo.ValorMercadoEUR, 0) AS RentabilidadPct
+FROM ValoracionMensual AS abril
+JOIN ValoracionMensual AS marzo
+    ON marzo.CarteraId = abril.CarteraId
+   AND marzo.FechaValoracion = '2026-03-31'
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = abril.CarteraId
+WHERE abril.FechaValoracion = '2026-04-30'
+ORDER BY c.NomCartera;";completed;3;701;7040;0;0.000421;5080;1;0;0;60af9195224df5a0
+Q108;Multi-hop abstracta;3;True;ejecutada;;;True;True;True;6;6;"WITH ValoresCartera AS (
+    SELECT
+        v.CarteraId,
+        SUM(CASE WHEN v.FechaValoracion = '2026-03-31' THEN v.ValorMercadoEUR END) AS ValorMarzoEUR,
+        SUM(CASE WHEN v.FechaValoracion = '2026-04-30' THEN v.ValorMercadoEUR END) AS ValorAbrilEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion IN ('2026-03-31', '2026-04-30')
+    GROUP BY v.CarteraId
+)
+SELECT
+    c.NomCartera,
+    100.0 * (vc.ValorAbrilEUR - vc.ValorMarzoEUR) / NULLIF(vc.ValorMarzoEUR, 0) AS RentabilidadPct
+FROM ValoresCartera vc
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = vc.CarteraId
+WHERE vc.ValorMarzoEUR IS NOT NULL
+  AND vc.ValorAbrilEUR IS NOT NULL
+ORDER BY c.NomCartera;";completed;6;798;14080;671;0.000624;5656;2;1;0;60af9195224df5a0
+Q109;Multi-hop abstracta;1;True;ejecutada;;;True;True;True;1;1;"WITH Valores AS (
+    SELECT
+        v.FechaValoracion,
+        v.CarteraId,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY v.FechaValoracion, v.CarteraId
+),
+Rentabilidades AS (
+    SELECT
+        fin.CarteraId,
+        100.0 * (fin.ValorMercadoEUR - ini.ValorMercadoEUR)
+            / NULLIF(ini.ValorMercadoEUR, 0) AS RentabilidadPct
+    FROM Valores ini
+    JOIN Valores fin
+        ON fin.CarteraId = ini.CarteraId
+    WHERE ini.FechaValoracion = '2025-12-31'
+      AND fin.FechaValoracion = '2026-04-30'
+)
+SELECT TOP 1
+    c.NomCartera,
+    r.RentabilidadPct
+FROM Rentabilidades r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+ORDER BY r.RentabilidadPct DESC;";completed;6;778;14058;497;0.000592;5423;2;1;0;03be18c233b4d3f6
+Q109;Multi-hop abstracta;2;True;ejecutada;;;True;True;True;1;1;"WITH Valores AS (
+    SELECT
+        v.CarteraId,
+        SUM(CASE WHEN v.FechaValoracion = '2025-12-31' THEN v.ValorMercadoEUR END) AS ValorInicioEUR,
+        SUM(CASE WHEN v.FechaValoracion = '2026-04-30' THEN v.ValorMercadoEUR END) AS ValorFinEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY v.CarteraId
+    HAVING COUNT(DISTINCT v.FechaValoracion) = 2
+)
+SELECT TOP 1
+    c.NomCartera,
+    100.0 * (v.ValorFinEUR - v.ValorInicioEUR) / NULLIF(v.ValorInicioEUR, 0) AS RentabilidadPct
+FROM Valores v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.ValorInicioEUR <> 0
+ORDER BY RentabilidadPct DESC;";completed;6;954;14078;582;0.000691;7076;2;1;0;03be18c233b4d3f6
+Q109;Multi-hop abstracta;3;True;ejecutada;;;True;True;True;1;1;"WITH Valores AS (
+    SELECT
+        v.CarteraId,
+        SUM(CASE WHEN v.FechaValoracion = '2025-12-31' THEN v.ValorMercadoEUR END) AS ValorInicialEUR,
+        SUM(CASE WHEN v.FechaValoracion = '2026-04-30' THEN v.ValorMercadoEUR END) AS ValorFinalEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion IN ('2025-12-31', '2026-04-30')
+    GROUP BY v.CarteraId
+)
+SELECT TOP 1
+    c.NomCartera,
+    100.0 * (v.ValorFinalEUR - v.ValorInicialEUR) / NULLIF(v.ValorInicialEUR, 0) AS RentabilidadYTD_Pct
+FROM Valores v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+WHERE v.ValorInicialEUR IS NOT NULL
+  AND v.ValorFinalEUR IS NOT NULL
+ORDER BY RentabilidadYTD_Pct DESC;";completed;6;747;14078;519;0.00058;5639;2;1;0;03be18c233b4d3f6
+Q110;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT c.ClasificacionContable, SUM(fc.ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable BETWEEN '2026-01-01' AND '2026-04-30'
+GROUP BY c.ClasificacionContable
+ORDER BY c.ClasificacionContable;";completed;6;285;14062;217;0.000311;2908;2;1;0;3fdf62430177f649
+Q110;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT
+    c.ClasificacionContable,
+    SUM(fc.ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad fc
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = fc.CarteraId
+WHERE fc.FechaContable BETWEEN '2026-01-01' AND '2026-04-30'
+  AND c.ClasificacionContable IS NOT NULL
+GROUP BY c.ClasificacionContable
+ORDER BY c.ClasificacionContable;";completed;3;241;7043;0;0.000191;2469;1;0;0;3fdf62430177f649
+Q110;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT c.ClasificacionContable, SUM(f.ResultadoRealizadoEUR) AS ResultadoRealizadoEUR
+FROM Agentes.FactContabilidad f
+JOIN Agentes.DimCartera c ON c.CarteraId = f.CarteraId
+WHERE f.FechaContable BETWEEN '2026-01-01' AND '2026-04-30'
+  AND c.ClasificacionContable IS NOT NULL
+GROUP BY c.ClasificacionContable;";completed;3;264;7043;0;0.000203;2408;1;0;0;3fdf62430177f649
+Q111;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT mn.NomModeloNegocio, SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimModeloNegocio mn ON mn.ModeloNegocioId = i.ModeloNegocioId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+GROUP BY mn.NomModeloNegocio
+ORDER BY ValorMercadoEUR DESC;";completed;6;455;14058;427;0.000422;4429;2;1;0;ac5a59f6ced1f576
+Q111;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT m.NomModeloNegocio, SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimModeloNegocio m ON m.ModeloNegocioId = i.ModeloNegocioId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+GROUP BY m.NomModeloNegocio
+ORDER BY ValorMercadoEUR DESC;";completed;6;461;14078;413;0.000424;4120;2;1;0;ac5a59f6ced1f576
+Q111;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT mn.NomModeloNegocio, SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimModeloNegocio mn
+    ON mn.ModeloNegocioId = i.ModeloNegocioId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND c.ClasificacionContable = 'HTCS'
+GROUP BY mn.NomModeloNegocio
+ORDER BY ValorMercadoEUR DESC;";completed;6;484;14078;430;0.000437;4099;2;1;0;ac5a59f6ced1f576
+Q112;Multi-hop abstracta;1;False;ejecutada;;;True;False;True;27;27;"SELECT
+    YEAR(o.FechaOperacion) AS Anio,
+    MONTH(o.FechaOperacion) AS Mes,
+    c.NomCartera,
+    o.CompraVenta,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = o.CarteraId
+WHERE o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY
+    YEAR(o.FechaOperacion),
+    MONTH(o.FechaOperacion),
+    c.NomCartera,
+    o.CompraVenta
+ORDER BY
+    Anio,
+    Mes,
+    c.NomCartera,
+    o.CompraVenta;";completed;3;493;7019;23;0.00032;4068;1;0;0;95050e07d56f0436
+Q112;Multi-hop abstracta;2;False;ejecutada;;;True;False;True;27;27;"SELECT
+    YEAR(o.FechaOperacion) AS Anio,
+    MONTH(o.FechaOperacion) AS Mes,
+    c.NomCartera,
+    o.CompraVenta,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion AS o
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = o.CarteraId
+WHERE o.FechaOperacion >= '2026-01-01'
+  AND o.FechaOperacion < '2026-05-01'
+  AND o.EstadoOperacion <> 'Cancelada'
+  AND o.CompraVenta IN ('Compra', 'Venta')
+GROUP BY
+    YEAR(o.FechaOperacion),
+    MONTH(o.FechaOperacion),
+    c.NomCartera,
+    o.CompraVenta
+ORDER BY
+    Anio,
+    Mes,
+    c.NomCartera,
+    o.CompraVenta;";completed;3;707;7042;0;0.000424;5611;1;0;0;95050e07d56f0436
+Q112;Multi-hop abstracta;3;False;ejecutada;;;True;False;True;27;27;"SELECT
+    YEAR(o.FechaOperacion) AS Anio,
+    MONTH(o.FechaOperacion) AS Mes,
+    c.NomCartera,
+    o.CompraVenta,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = o.CarteraId
+WHERE o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY
+    YEAR(o.FechaOperacion),
+    MONTH(o.FechaOperacion),
+    c.NomCartera,
+    o.CompraVenta
+ORDER BY
+    Anio,
+    Mes,
+    c.NomCartera,
+    o.CompraVenta;";completed;3;450;7042;0;0.000296;3905;1;0;0;95050e07d56f0436
+Q113;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"SELECT TOP (4)
+    c.NomContraparte,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimContraparte c
+    ON c.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion >= '2026-01-01'
+  AND o.FechaOperacion < '2027-01-01'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY c.NomContraparte
+ORDER BY COUNT(*) DESC, c.NomContraparte;";completed;6;498;14066;221;0.000418;4115;2;1;0;c4ac3afe831ba8fa
+Q113;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;4;4;"SELECT TOP (4)
+    c.NomContraparte,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimContraparte c
+    ON c.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY c.NomContraparte
+ORDER BY COUNT(*) DESC;";completed;3;241;7047;0;0.000191;2167;1;0;0;c4ac3afe831ba8fa
+Q113;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"SELECT TOP 4
+    c.NomContraparte,
+    COUNT(*) AS NumeroOperaciones
+FROM Agentes.FactOperacion o
+JOIN Agentes.DimContraparte c
+    ON c.ContraparteId = o.ContraparteId
+WHERE o.FechaOperacion BETWEEN '2026-01-01' AND '2026-04-30'
+  AND o.EstadoOperacion <> 'Cancelada'
+GROUP BY c.NomContraparte
+ORDER BY NumeroOperaciones DESC;";completed;3;229;7047;0;0.000185;2004;1;0;0;c4ac3afe831ba8fa
+Q114;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;4;4;"WITH ValorCartera AS (
+    SELECT
+        v.CarteraId,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoCarteraEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion = '2026-04-30'
+    GROUP BY v.CarteraId
+),
+ValorEmisor AS (
+    SELECT
+        v.CarteraId,
+        e.EmisorId,
+        e.NomEmisor,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEmisorEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+    GROUP BY v.CarteraId, e.EmisorId, e.NomEmisor
+),
+PrincipalEmisor AS (
+    SELECT
+        ve.CarteraId,
+        ve.NomEmisor,
+        ve.ValorMercadoEmisorEUR,
+        ROW_NUMBER() OVER (
+            PARTITION BY ve.CarteraId
+            ORDER BY ve.ValorMercadoEmisorEUR DESC, ve.EmisorId
+        ) AS rn
+    FROM ValorEmisor ve
+)
+SELECT
+    c.NomCartera,
+    p.NomEmisor,
+    100.0 * p.ValorMercadoEmisorEUR
+        / NULLIF(vc.ValorMercadoCarteraEUR, 0) AS PesoPct
+FROM PrincipalEmisor p
+JOIN ValorCartera vc
+    ON vc.CarteraId = p.CarteraId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = p.CarteraId
+WHERE p.rn = 1
+ORDER BY c.NomCartera;";completed;6;1057;14066;784;0.000768;7484;2;1;0;e25ed203f20e4bc9
+Q114;Multi-hop abstracta;2;False;ejecutada;;;True;False;False;4;4;"WITH ValorCartera AS (
+    SELECT
+        v.CarteraId,
+        SUM(v.ValorMercadoEUR) AS ValorCarteraEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion = '2026-04-30'
+    GROUP BY v.CarteraId
+),
+ValorPorEmisor AS (
+    SELECT
+        v.CarteraId,
+        e.EmisorId,
+        e.NomEmisor,
+        SUM(v.ValorMercadoEUR) AS ValorEmisorEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE v.FechaValoracion = '2026-04-30'
+    GROUP BY v.CarteraId, e.EmisorId, e.NomEmisor
+),
+EmisoresOrdenados AS (
+    SELECT
+        ve.CarteraId,
+        ve.NomEmisor,
+        ve.ValorEmisorEUR,
+        vc.ValorCarteraEUR,
+        ROW_NUMBER() OVER (
+            PARTITION BY ve.CarteraId
+            ORDER BY ve.ValorEmisorEUR DESC, ve.NomEmisor
+        ) AS Orden
+    FROM ValorPorEmisor ve
+    JOIN ValorCartera vc
+        ON vc.CarteraId = ve.CarteraId
+)
+SELECT
+    c.NomCartera,
+    eo.NomEmisor,
+    eo.ValorEmisorEUR,
+    100.0 * eo.ValorEmisorEUR / NULLIF(eo.ValorCarteraEUR, 0) AS PesoPct
+FROM EmisoresOrdenados eo
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = eo.CarteraId
+WHERE eo.Orden = 1
+ORDER BY c.NomCartera;";completed;3;805;7047;0;0.000473;5506;1;0;0;9dce1885ab54559d
+Q114;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;4;4;"WITH ValorCartera AS (
+    SELECT
+        v.CarteraId,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoCarteraEUR
+    FROM Agentes.FactValoracion v
+    WHERE v.FechaValoracion = '2026-04-30'
+    GROUP BY v.CarteraId
+),
+ValorEmisor AS (
+    SELECT
+        v.CarteraId,
+        i.EmisorId,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEmisorEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND i.EmisorId IS NOT NULL
+    GROUP BY v.CarteraId, i.EmisorId
+),
+Ranking AS (
+    SELECT
+        ve.CarteraId,
+        e.NomEmisor,
+        ve.ValorMercadoEmisorEUR,
+        vc.ValorMercadoCarteraEUR,
+        ROW_NUMBER() OVER (
+            PARTITION BY ve.CarteraId
+            ORDER BY ve.ValorMercadoEmisorEUR DESC, e.NomEmisor
+        ) AS rn
+    FROM ValorEmisor ve
+    JOIN ValorCartera vc
+        ON vc.CarteraId = ve.CarteraId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = ve.EmisorId
+)
+SELECT
+    c.NomCartera,
+    r.NomEmisor AS EmisorPrincipal,
+    100.0 * r.ValorMercadoEmisorEUR
+        / NULLIF(r.ValorMercadoCarteraEUR, 0) AS PesoPct
+FROM Ranking r
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+WHERE r.rn = 1
+ORDER BY c.NomCartera;";completed;6;1117;14094;806;0.000801;7734;2;1;0;e25ed203f20e4bc9
+Q115;Multi-hop abstracta;1;False;ejecutada;;;True;False;False;13;13;"WITH PorRating AS (
+    SELECT
+        m.Rating,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.DimInstrumentoMercado m
+        ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Fija'
+      AND m.Rating IS NOT NULL
+    GROUP BY m.Rating
+)
+SELECT
+    Rating,
+    ValorMercadoEUR,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS PorcentajeValorMercado
+FROM PorRating
+ORDER BY CASE Rating
+    WHEN 'AAA' THEN 1
+    WHEN 'AA+' THEN 2
+    WHEN 'AA' THEN 3
+    WHEN 'AA-' THEN 4
+    WHEN 'A+' THEN 5
+    WHEN 'A' THEN 6
+    WHEN 'A-' THEN 7
+    WHEN 'BBB+' THEN 8
+    WHEN 'BBB' THEN 9
+    WHEN 'BBB-' THEN 10
+    WHEN 'BB+' THEN 11
+    WHEN 'BB' THEN 12
+    WHEN 'BB-' THEN 13
+    WHEN 'B+' THEN 14
+    WHEN 'B' THEN 15
+    WHEN 'B-' THEN 16
+    WHEN 'CCC' THEN 17
+    WHEN 'D' THEN 18
+    ELSE 19
+END;";completed;6;1098;14065;922;0.000806;7439;2;1;0;fa48c128b9bb6b78
+Q115;Multi-hop abstracta;2;False;ejecutada;;;True;False;False;13;13;"WITH ValorPorRating AS (
+    SELECT
+        im.Rating,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.DimInstrumentoMercado im
+        ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Fija'
+      AND im.Rating IS NOT NULL
+    GROUP BY im.Rating
+)
+SELECT
+    Rating,
+    ValorMercadoEUR,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS PorcentajeValorMercado
+FROM ValorPorRating
+ORDER BY Rating;";completed;3;503;7046;0;0.000322;4089;1;0;0;fa48c128b9bb6b78
+Q115;Multi-hop abstracta;3;False;ejecutada;;;True;False;False;13;13;"WITH ValoracionPorRating AS (
+    SELECT
+        m.Rating,
+        SUM(v.ValorMercadoEUR) AS ValorMercadoEUR
+    FROM Agentes.FactValoracion v
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = v.InstrumentoId
+    JOIN Agentes.BridgeInstrumentoMercado b
+        ON b.InstrumentoId = i.InstrumentoId
+       AND b.EsMatchPrincipal = 1
+       AND b.EstadoMatch = 'ACTIVO'
+    JOIN Agentes.DimInstrumentoMercado m
+        ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+    WHERE v.FechaValoracion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Fija'
+      AND m.Rating IS NOT NULL
+    GROUP BY m.Rating
+)
+SELECT
+    Rating,
+    ValorMercadoEUR,
+    100.0 * ValorMercadoEUR / NULLIF(SUM(ValorMercadoEUR) OVER (), 0) AS PesoPct
+FROM ValoracionPorRating
+ORDER BY Rating;";completed;6;900;14092;906;0.000705;7548;2;1;0;fa48c128b9bb6b78
+Q116;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;2;2;"WITH InstrumentoRating AS (
+    SELECT DISTINCT
+           b.InstrumentoId,
+           im.Rating
+    FROM Agentes.BridgeInstrumentoMercado b
+    JOIN Agentes.DimInstrumentoMercado im
+      ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+    WHERE b.EsMatchPrincipal = 1
+      AND b.EstadoMatch = 'ACTIVO'
+      AND im.Rating IS NOT NULL
+)
+SELECT c.NomCartera,
+       100.0 * SUM(
+           CASE WHEN ir.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+                THEN v.ValorMercadoEUR
+                ELSE 0
+           END
+       ) / NULLIF(SUM(v.ValorMercadoEUR), 0) AS PesoInferiorGradoInversionPct
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimInstrumento i
+  ON i.InstrumentoId = v.InstrumentoId
+JOIN InstrumentoRating ir
+  ON ir.InstrumentoId = v.InstrumentoId
+JOIN Agentes.DimCartera c
+  ON c.CarteraId = v.CarteraId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+GROUP BY c.CarteraId, c.NomCartera
+ORDER BY c.NomCartera;";completed;6;1353;14068;915;0.000932;9518;2;1;0;17daa79f17cc3888
+Q116;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;2;2;"SELECT
+    c.NomCartera,
+    100.0 * SUM(CASE
+        WHEN im.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+        THEN v.ValorMercadoEUR
+        ELSE 0
+    END) / NULLIF(SUM(v.ValorMercadoEUR), 0) AS PesoInferiorGradoInversionPct
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado im
+    ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND im.Rating IS NOT NULL
+GROUP BY c.NomCartera
+ORDER BY c.NomCartera;";completed;6;989;14098;644;0.000717;7484;2;1;0;17daa79f17cc3888
+Q116;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;2;2;"SELECT c.NomCartera AS Cartera,
+       100.0 * SUM(CASE
+                      WHEN im.Rating IN ('BB+', 'BB', 'BB-', 'B+', 'B', 'B-', 'CCC', 'D')
+                      THEN v.ValorMercadoEUR
+                      ELSE 0
+                  END)
+       / NULLIF(SUM(v.ValorMercadoEUR), 0) AS PesoInferiorGradoInversionPct
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = v.CarteraId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado im
+    ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND im.Rating IS NOT NULL
+GROUP BY c.NomCartera
+ORDER BY c.NomCartera;";completed;9;1441;22864;2636;0.00128;11455;3;2;0;17daa79f17cc3888
+Q117;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;13;13;"SELECT
+    YEAR(f.FechaFlujo) AS Anio,
+    DATEPART(QUARTER, f.FechaFlujo) AS Trimestre,
+    f.TipoFlujo,
+    SUM(f.ImporteEUR) AS ImporteEUR
+FROM Agentes.FactCashFlow f
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = f.CarteraId
+WHERE c.ClasificacionContable = 'HTC'
+  AND f.TipoFlujo IN ('CUPON', 'AMORTIZACION')
+  AND f.EsRealizado = 0
+  AND f.FechaFlujo BETWEEN '2026-05-01' AND '2027-12-31'
+GROUP BY
+    YEAR(f.FechaFlujo),
+    DATEPART(QUARTER, f.FechaFlujo),
+    f.TipoFlujo
+ORDER BY
+    Anio,
+    Trimestre,
+    f.TipoFlujo;";completed;3;494;7019;30;0.000321;3965;1;0;0;5a1300a5f4de73ba
+Q117;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;13;13;"SELECT
+    YEAR(cf.FechaFlujo) AS Anio,
+    DATEPART(QUARTER, cf.FechaFlujo) AS Trimestre,
+    cf.TipoFlujo,
+    SUM(cf.ImporteEUR) AS ImporteEUR
+FROM Agentes.FactCashFlow AS cf
+JOIN Agentes.DimCartera AS c
+    ON c.CarteraId = cf.CarteraId
+WHERE c.ClasificacionContable = 'HTC'
+  AND cf.EsRealizado = 0
+  AND cf.TipoFlujo IN ('CUPON', 'AMORTIZACION')
+  AND cf.FechaFlujo BETWEEN '2026-05-01' AND '2027-12-31'
+GROUP BY
+    YEAR(cf.FechaFlujo),
+    DATEPART(QUARTER, cf.FechaFlujo),
+    cf.TipoFlujo
+ORDER BY
+    Anio,
+    Trimestre,
+    cf.TipoFlujo;";completed;3;480;7049;0;0.000311;3568;1;0;0;5a1300a5f4de73ba
+Q117;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;13;13;"SELECT
+    YEAR(cf.FechaFlujo) AS Anio,
+    DATEPART(QUARTER, cf.FechaFlujo) AS Trimestre,
+    cf.TipoFlujo,
+    SUM(cf.ImporteEUR) AS ImporteEUR
+FROM Agentes.FactCashFlow cf
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = cf.CarteraId
+WHERE c.ClasificacionContable = 'HTC'
+  AND cf.EsRealizado = 0
+  AND cf.TipoFlujo IN ('CUPON', 'AMORTIZACION')
+  AND cf.FechaFlujo BETWEEN '2026-05-01' AND '2027-12-31'
+GROUP BY
+    YEAR(cf.FechaFlujo),
+    DATEPART(QUARTER, cf.FechaFlujo),
+    cf.TipoFlujo
+ORDER BY Anio, Trimestre, cf.TipoFlujo;";completed;3;443;7049;0;0.000292;3436;1;0;0;5a1300a5f4de73ba
+Q118;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;11;11;"SELECT
+    e.NomEmisor,
+    COUNT(DISTINCT i.InstrumentoId) AS NumeroBonosCallables,
+    SUM(p.NominalEUR) AS NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.TipoActivo = 'Renta Fija'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND i.EsCallable = 1
+GROUP BY e.NomEmisor
+ORDER BY NumeroBonosCallables DESC, NominalEUR DESC;";completed;9;1178;21977;1209;0.000961;9589;3;2;0;ef5f09f2e7a91160
+Q118;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;11;11;"SELECT
+    e.NomEmisor,
+    COUNT(DISTINCT i.InstrumentoId) AS NumBonosCallables,
+    SUM(p.NominalEUR) AS NominalEUR
+FROM Agentes.FactPosicion p
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimEmisor e
+    ON e.EmisorId = i.EmisorId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND p.EstadoPosicion = 'Viva'
+  AND i.TipoActivo = 'Renta Fija'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND i.EsCallable = 1
+GROUP BY e.NomEmisor
+ORDER BY NumBonosCallables DESC, NominalEUR DESC;";completed;9;1061;22157;1853;0.000985;8642;3;2;0;ef5f09f2e7a91160
+Q118;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;11;11;"WITH Emisores AS (
+    SELECT
+        e.NomEmisor,
+        COUNT(DISTINCT i.InstrumentoId) AS NumBonosCallables,
+        SUM(p.NominalEUR) AS NominalEUR
+    FROM Agentes.FactPosicion p
+    JOIN Agentes.DimInstrumento i
+        ON i.InstrumentoId = p.InstrumentoId
+    JOIN Agentes.DimEmisor e
+        ON e.EmisorId = i.EmisorId
+    WHERE p.FechaPosicion = '2026-04-30'
+      AND i.TipoActivo = 'Renta Fija'
+      AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+      AND i.EsCallable = 1
+    GROUP BY e.NomEmisor
+),
+Clasificacion AS (
+    SELECT
+        NomEmisor,
+        NumBonosCallables,
+        NominalEUR,
+        DENSE_RANK() OVER (ORDER BY NumBonosCallables DESC) AS Posicion
+    FROM Emisores
+)
+SELECT NomEmisor, NumBonosCallables, NominalEUR
+FROM Clasificacion
+WHERE Posicion = 1;";completed;3;746;7038;0;0.000444;5955;1;0;0;ef5f09f2e7a91160
+Q119;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;3;3;"SELECT
+    c.NomCartera,
+    SUM(r.ModifiedDuration * v.ValorMercadoEUR)
+        / NULLIF(SUM(v.ValorMercadoEUR), 0) AS DuracionModificadaMediaPonderada
+FROM Agentes.FactRiesgo r
+JOIN Agentes.FactValoracion v
+    ON v.FechaValoracion = r.FechaRiesgo
+   AND v.CarteraId = r.CarteraId
+   AND v.InstrumentoId = r.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND r.ModifiedDuration IS NOT NULL
+  AND v.ValorMercadoEUR IS NOT NULL
+GROUP BY c.NomCartera
+ORDER BY c.NomCartera;";completed;6;571;14061;481;0.000487;4883;2;1;0;342e055207c50a60
+Q119;Multi-hop abstracta;2;False;ejecutada;;;True;True;True;3;3;"SELECT
+    c.NomCartera,
+    SUM(r.ModifiedDuration * v.ValorMercadoEUR) / NULLIF(SUM(v.ValorMercadoEUR), 0) AS DuracionModificadaMediaPonderada
+FROM Agentes.FactRiesgo r
+JOIN Agentes.FactValoracion v
+    ON v.FechaValoracion = r.FechaRiesgo
+   AND v.CarteraId = r.CarteraId
+   AND v.InstrumentoId = r.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+  AND r.ModifiedDuration IS NOT NULL
+  AND v.ValorMercadoEUR IS NOT NULL
+GROUP BY c.NomCartera;";completed;3;444;7042;0;0.000293;3422;1;0;0;342e055207c50a60
+Q119;Multi-hop abstracta;3;False;ejecutada;;;True;True;True;3;3;"SELECT
+    c.NomCartera,
+    SUM(CASE
+            WHEN r.ModifiedDuration IS NOT NULL
+             AND v.ValorMercadoEUR IS NOT NULL
+            THEN r.ModifiedDuration * v.ValorMercadoEUR
+        END)
+    / NULLIF(SUM(CASE
+                     WHEN r.ModifiedDuration IS NOT NULL
+                      AND v.ValorMercadoEUR IS NOT NULL
+                     THEN v.ValorMercadoEUR
+                 END), 0) AS DuracionModificadaMediaPonderada
+FROM Agentes.FactRiesgo r
+JOIN Agentes.FactValoracion v
+    ON v.FechaValoracion = r.FechaRiesgo
+   AND v.CarteraId = r.CarteraId
+   AND v.InstrumentoId = r.InstrumentoId
+JOIN Agentes.DimCartera c
+    ON c.CarteraId = r.CarteraId
+WHERE r.FechaRiesgo = '2026-04-30'
+GROUP BY c.NomCartera;";completed;6;635;14084;494;0.000521;5193;2;1;0;342e055207c50a60
+Q120;Multi-hop abstracta;1;False;ejecutada;;;True;True;True;13;13;"SELECT
+    m.Rating,
+    AVG(v.TIR) AS TIRMedia,
+    COUNT(v.TIR) AS NumBonosConTIR
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado m
+    ON m.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND i.TipoProducto IN ('Bono Soberano', 'Bono Corporativo', 'Bono Ligado a Inflación')
+  AND m.Rating IS NOT NULL
+GROUP BY m.Rating
+ORDER BY CASE m.Rating
+    WHEN 'AAA' THEN 1
+    WHEN 'AA+' THEN 2 WHEN 'AA' THEN 3 WHEN 'AA-' THEN 4
+    WHEN 'A+' THEN 5 WHEN 'A' THEN 6 WHEN 'A-' THEN 7
+    WHEN 'BBB+' THEN 8 WHEN 'BBB' THEN 9 WHEN 'BBB-' THEN 10
+    WHEN 'BB+' THEN 11 WHEN 'BB' THEN 12 WHEN 'BB-' THEN 13
+    WHEN 'B+' THEN 14 WHEN 'B' THEN 15 WHEN 'B-' THEN 16
+    WHEN 'CCC' THEN 17
+    WHEN 'D' THEN 18
+END;";completed;3;782;7019;21;0.000464;5696;1;0;0;1631cf19e18838b3
+Q120;Multi-hop abstracta;2;False;ejecutada;;;False;False;False;13;13;"SELECT
+    im.Rating,
+    AVG(v.TIR) AS TIRMedia
+FROM Agentes.FactPosicion p
+JOIN Agentes.FactValoracion v
+    ON v.FechaValoracion = p.FechaPosicion
+   AND v.CarteraId = p.CarteraId
+   AND v.InstrumentoId = p.InstrumentoId
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = p.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado im
+    ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE p.FechaPosicion = '2026-04-30'
+  AND v.FechaValoracion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND im.Rating IS NOT NULL
+  AND v.TIR IS NOT NULL
+GROUP BY im.Rating
+ORDER BY im.Rating;";completed;3;886;7040;0;0.000514;7014;1;0;0;db6f3dc05121dfb8
+Q120;Multi-hop abstracta;3;False;ejecutada;;;False;False;False;13;13;"SELECT
+    im.Rating,
+    AVG(v.TIR) AS TIRMedia
+FROM Agentes.FactValoracion v
+JOIN Agentes.DimInstrumento i
+    ON i.InstrumentoId = v.InstrumentoId
+JOIN Agentes.BridgeInstrumentoMercado b
+    ON b.InstrumentoId = i.InstrumentoId
+   AND b.EsMatchPrincipal = 1
+   AND b.EstadoMatch = 'ACTIVO'
+JOIN Agentes.DimInstrumentoMercado im
+    ON im.InstrumentoMercadoId = b.InstrumentoMercadoId
+WHERE v.FechaValoracion = '2026-04-30'
+  AND i.TipoActivo = 'Renta Fija'
+  AND im.Rating IS NOT NULL
+GROUP BY im.Rating
+ORDER BY im.Rating;";completed;3;785;7040;0;0.000463;6366;1;0;0;db6f3dc05121dfb8

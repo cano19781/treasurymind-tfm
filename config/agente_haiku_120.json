@@ -1,0 +1,37 @@
+{
+  "tipo": "agente",
+  "nombre": "agente_react_haiku_120",
+  "descripcion": "Agente con ciclo de razonamiento y acción (zero-shot, DDL) sobre las 120 preguntas del conjunto de evaluación",
+  "modelo": "claude-haiku-5-5",
+  "esfuerzo": "medium",
+  "max_tokens": 8000,
+  "repeticiones": 3,
+  "filtro": {
+    "hops": null,
+    "naturaleza": null
+  },
+  "fecha_referencia": "2026-04-30",
+  "prompt_sistema": "prompts/sistema_agente_v1.txt",
+  "ddl": "sql/2_Modelo_Nucleo_DDL.sql",
+  "conjunto_evaluacion": "data/ground-truth_v3.xlsx",
+  "base_datos": {
+    "servidor": ".\\SQLEXPRESS",
+    "nombre": "TreasuryMindTFM",
+    "driver": "ODBC Driver 18 for SQL Server",
+    "timeout_s": 30
+  },
+  "precios_usd_por_millon": {
+    "_fuente": "https://platform.claude.com/docs/en/about-claude/pricing (consultado el 4 de noviembre de 2026; prompts de hasta 100.000 tokens)",
+    "entrada": 0.1,
+    "salida": 0.5,
+    "cache_lectura": 0.01,
+    "cache_escritura_5m": 0.125
+  },
+  "tope_coste_usd": 5.0,
+  "tokens_estimados_por_llamada": {
+    "entrada": 34000,
+    "salida": 3000,
+    "_nota": "por pregunta (unos cuatro pasos del ciclo), apartado 4.4 de la memoria"
+  },
+  "max_pasos": 6
+}

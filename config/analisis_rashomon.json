@@ -1,0 +1,60 @@
+{
+  "descripcion": "Preregistro del análisis del efecto Rashomon (apartado 3.4.2 de la memoria). Fijado el 02-12-2026, antes de consultar ningún resultado del experimento completo.",
+  "fecha_registro": "2026-12-02T18:35",
+  "configuraciones_agente": [
+    "exp_agente_haiku_zs_ddl",
+    "exp_agente_haiku_zs_filas",
+    "exp_agente_haiku_fs_ddl",
+    "exp_agente_haiku_fs_filas",
+    "exp_agente_gpt_zs_ddl",
+    "exp_agente_gpt_zs_filas",
+    "exp_agente_gpt_fs_ddl",
+    "exp_agente_gpt_fs_filas",
+    "exp_agente_gemini_zs_ddl",
+    "exp_agente_gemini_zs_filas",
+    "exp_agente_gemini_fs_ddl",
+    "exp_agente_gemini_fs_filas"
+  ],
+  "configuraciones_referencia": [
+    "referencia_haiku_120",
+    "referencia_gpt_120",
+    "referencia_gemini_120"
+  ],
+  "metrica_rendimiento": "Precisión de ejecución con el criterio principal (proyección con emparejamiento de filas), media de las 3 repeticiones sobre las 120 preguntas.",
+  "epsilon": {
+    "principal_pp": 5,
+    "sensibilidad_pp": [
+      2,
+      3,
+      5,
+      7.5,
+      10
+    ],
+    "justificacion": "Con 120 preguntas y una precisión en torno al 90 %, el error típico de la precisión de una configuración es de unos 2,7 pp y el de la diferencia pareada entre dos configuraciones, con un 10-15 % de preguntas discordantes, de unos 3 pp; diferencias inferiores a unos 5-6 pp no son distinguibles al 95 % (prueba de McNemar). Se toma ε = 5 pp y se estudia la sensibilidad entre 2 y 10 pp."
+  },
+  "conjunto_rashomon": "Configuraciones del agente (no las de referencia) cuya precisión no es inferior a la de la mejor en más de ε.",
+  "resultado_por_pregunta": "Resultado de ejecución de la SQL generada. Dos resultados se consideran coincidentes si uno es una proyección del otro (el mismo criterio de la evaluación, aplicado entre configuraciones y sin usar la referencia), de modo que las diferencias solo en columnas adicionales, nombres u orden de columnas no cuentan como desacuerdo y el desacuerdo puede calcularse en uso real, sin conocer la respuesta correcta. Las consultas rechazadas o con error no coinciden con ninguna otra. Como análisis de sensibilidad se repite todo con la igualdad exacta de resultados (firma).",
+  "metricas_multiplicidad": {
+    "tasa_desacuerdo": "Para cada pregunta, proporción de pares de configuraciones del conjunto Rashomon cuyos resultados no coinciden, emparejando la misma repetición y promediando las 3 repeticiones.",
+    "ambiguedad": "Adaptación de Marx et al. (2020): proporción de preguntas en las que al menos una configuración del conjunto obtiene un resultado (el mayoritario de sus 3 repeticiones) que no coincide con el de la mejor configuración.",
+    "discrepancia": "Adaptación de Marx et al. (2020): máximo, sobre las configuraciones del conjunto, de la proporción de preguntas cuyo resultado mayoritario no coincide con el de la mejor configuración.",
+    "resultados_distintos": "Número de grupos de resultados coincidentes por pregunta entre los resultados mayoritarios de las configuraciones del conjunto.",
+    "sql_distintas_mismo_resultado": "Indicador complementario: número de SQL normalizadas distintas entre las ejecuciones que comparten la firma correcta."
+  },
+  "fuentes_variabilidad": {
+    "intra_configuracion": "Proporción de pares de repeticiones de una misma configuración cuyos resultados no coinciden.",
+    "inter_configuracion": "Tasa de desacuerdo entre configuraciones del conjunto Rashomon.",
+    "ambiguas": "Ambas tasas separadas para las preguntas marcadas como ambiguas y para el resto.",
+    "por_tipo": "Ambas tasas por tipo de pregunta (single/multi-hop, específica/abstracta)."
+  },
+  "H1": {
+    "comparacion_principal": "Para cada modelo, agente zero-shot con DDL (mismo prompt que la referencia) frente a la configuración de referencia en un único paso.",
+    "prueba": "McNemar sobre el resultado mayoritario por pregunta (correcta en al menos 2 de 3 repeticiones), bilateral, α = 0,05; se informa además de la diferencia de precisión con intervalo bootstrap al 95 % (10.000 remuestreos de preguntas).",
+    "trazabilidad": "Proporción de respuestas del agente que incluyen la consulta ejecutada."
+  },
+  "H2": {
+    "asociacion": "Para cada respuesta de cada configuración del conjunto, proporción de las demás configuraciones del conjunto (excluida la propia, para evitar circularidad) cuyo resultado no coincide con ella en esa pregunta y repetición, frente a si la respuesta es incorrecta: AUROC con intervalo bootstrap al 95 % remuestreando preguntas (2.000 remuestreos) y regresión logística con un predictor.",
+    "mecanismo_control": "Principal: se emite la respuesta de la mejor configuración y el sistema se abstiene (o advierte) cuando la proporción de las demás configuraciones del conjunto que coinciden con ella es inferior a un umbral τ. Secundario: se emite el resultado del grupo mayoritario del conjunto y se abstiene si su proporción es inferior a τ. Para ambos se presenta la precisión de las respuestas emitidas frente a la cobertura en todos los umbrales posibles y se compara con la mejor configuración sin control y con el control basado solo en sus propias repeticiones (autoconsistencia).",
+    "criterio_aceptacion": "H2 se acepta si el AUROC es superior a 0,5 con un intervalo al 95 % que no incluye 0,5 y si existe algún umbral con el que la precisión de las respuestas emitidas supera a la de la mejor configuración sin control."
+  }
+}

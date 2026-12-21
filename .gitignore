@@ -12,3 +12,4 @@ __pycache__/
 
 # Ejecuciones de prueba (las ejecuciones completas sí se versionan)
 resultados/*_prueba/
+resultados/cache_analisis.pkl

@@ -1,0 +1,217 @@
+{
+  "precision": {
+    "exp_agente_haiku_zs_ddl": 0.8638888888888889,
+    "exp_agente_haiku_zs_filas": 0.8611111111111112,
+    "exp_agente_haiku_fs_ddl": 0.8888888888888888,
+    "exp_agente_haiku_fs_filas": 0.8944444444444445,
+    "exp_agente_gpt_zs_ddl": 0.8055555555555556,
+    "exp_agente_gpt_zs_filas": 0.8138888888888889,
+    "exp_agente_gpt_fs_ddl": 0.8111111111111111,
+    "exp_agente_gpt_fs_filas": 0.7916666666666666,
+    "exp_agente_gemini_zs_ddl": 0.7388888888888889,
+    "exp_agente_gemini_zs_filas": 0.7277777777777777,
+    "exp_agente_gemini_fs_ddl": 0.7111111111111111,
+    "exp_agente_gemini_fs_filas": 0.6972222222222222,
+    "referencia_haiku_120": 0.9083333333333333,
+    "referencia_gpt_120": 0.8138888888888889,
+    "referencia_gemini_120": 0.7694444444444445
+  },
+  "mejor": "exp_agente_haiku_fs_filas",
+  "conjunto": [
+    "exp_agente_haiku_fs_filas",
+    "exp_agente_haiku_fs_ddl",
+    "exp_agente_haiku_zs_ddl",
+    "exp_agente_haiku_zs_filas"
+  ],
+  "epsilon_pp": 5.0,
+  "desacuerdo_medio": 0.16064814814814815,
+  "sql_distintas": [
+    7.085470085470085,
+    12
+  ],
+  "desacuerdo_medio_exacta": 0.42268518518518516,
+  "ambiguedad_exacta": 0.5,
+  "discrepancia_exacta": 0.375,
+  "auroc_exacta": 0.7634633707744541,
+  "ambiguedad": 0.225,
+  "discrepancia": 0.15833333333333333,
+  "auroc": 0.8196317618798395,
+  "auroc_ic": [
+    0.7322496771123649,
+    0.9038917543616727
+  ],
+  "logistica": [
+    -2.995150411846286,
+    3.570982915740789
+  ],
+  "logistica_ic": [
+    2.6441903131390943,
+    4.8826491383221935
+  ],
+  "control": {
+    "principal": [
+      [
+        0.0,
+        1.0,
+        0.8944444444444445
+      ],
+      [
+        0.3333333333333333,
+        0.9527777777777777,
+        0.9154518950437318
+      ],
+      [
+        0.6666666666666666,
+        0.8555555555555555,
+        0.9285714285714286
+      ],
+      [
+        1.0,
+        0.7333333333333333,
+        0.9659090909090909
+      ]
+    ],
+    "mayoria": [
+      [
+        0.25,
+        1.0,
+        0.8888888888888888
+      ],
+      [
+        0.5,
+        0.9888888888888889,
+        0.8932584269662921
+      ],
+      [
+        0.75,
+        0.8694444444444445,
+        0.9201277955271565
+      ],
+      [
+        1.0,
+        0.7333333333333333,
+        0.9659090909090909
+      ]
+    ],
+    "autoconsistencia": [
+      [
+        0.0,
+        1.0,
+        0.8944444444444445
+      ],
+      [
+        0.5,
+        0.9305555555555556,
+        0.9134328358208955
+      ],
+      [
+        1.0,
+        0.8305555555555556,
+        0.9565217391304348
+      ]
+    ]
+  },
+  "sensibilidad": [
+    {
+      "eps_pp": 2.0,
+      "n": 2,
+      "ambiguedad": 0.09166666666666666,
+      "discrepancia": 0.09166666666666666,
+      "desacuerdo_medio": 0.13055555555555556,
+      "auroc": 0.7215432542535346
+    },
+    {
+      "eps_pp": 3.0,
+      "n": 2,
+      "ambiguedad": 0.09166666666666666,
+      "discrepancia": 0.09166666666666666,
+      "desacuerdo_medio": 0.13055555555555556,
+      "auroc": 0.7215432542535346
+    },
+    {
+      "eps_pp": 5.0,
+      "n": 4,
+      "ambiguedad": 0.225,
+      "discrepancia": 0.15833333333333333,
+      "desacuerdo_medio": 0.16064814814814815,
+      "auroc": 0.8196317618798395
+    },
+    {
+      "eps_pp": 7.5,
+      "n": 4,
+      "ambiguedad": 0.225,
+      "discrepancia": 0.15833333333333333,
+      "desacuerdo_medio": 0.16064814814814815,
+      "auroc": 0.8196317618798395
+    },
+    {
+      "eps_pp": 10.0,
+      "n": 7,
+      "ambiguedad": 0.35833333333333334,
+      "discrepancia": 0.225,
+      "desacuerdo_medio": 0.18505291005291005,
+      "auroc": 0.8301288330337596
+    }
+  ],
+  "h1": [
+    {
+      "modelo": "haiku",
+      "agente": 0.8638888888888889,
+      "referencia": 0.9083333333333333,
+      "diferencia": -0.044444444444444446,
+      "ic95": [
+        -0.08888888888888889,
+        -0.0027777777777777796
+      ],
+      "solo_agente": 3,
+      "solo_referencia": 7,
+      "p_mcnemar": 0.34375,
+      "trazabilidad": 1.0
+    },
+    {
+      "modelo": "gpt",
+      "agente": 0.8055555555555556,
+      "referencia": 0.8138888888888889,
+      "diferencia": -0.008333333333333333,
+      "ic95": [
+        -0.05,
+        0.030555555555555558
+      ],
+      "solo_agente": 4,
+      "solo_referencia": 5,
+      "p_mcnemar": 1.0,
+      "trazabilidad": 1.0
+    },
+    {
+      "modelo": "gemini",
+      "agente": 0.7388888888888889,
+      "referencia": 0.7694444444444445,
+      "diferencia": -0.030555555555555558,
+      "ic95": [
+        -0.0638888888888889,
+        0.002777777777777776
+      ],
+      "solo_agente": 1,
+      "solo_referencia": 4,
+      "p_mcnemar": 0.375,
+      "trazabilidad": 1.0
+    }
+  ],
+  "carpetas": {
+    "exp_agente_haiku_zs_ddl": "exp_agente_haiku_zs_ddl_20261202_183458",
+    "exp_agente_haiku_zs_filas": "exp_agente_haiku_zs_filas_20261202_190249",
+    "exp_agente_haiku_fs_ddl": "exp_agente_haiku_fs_ddl_20261202_192930",
+    "exp_agente_haiku_fs_filas": "exp_agente_haiku_fs_filas_20261202_195431",
+    "exp_agente_gpt_zs_ddl": "exp_agente_gpt_zs_ddl_20261202_183459",
+    "exp_agente_gpt_zs_filas": "exp_agente_gpt_zs_filas_20261202_190237",
+    "exp_agente_gpt_fs_ddl": "exp_agente_gpt_fs_ddl_20261202_193207",
+    "exp_agente_gpt_fs_filas": "exp_agente_gpt_fs_filas_20261202_195607",
+    "exp_agente_gemini_zs_ddl": "exp_agente_gemini_zs_ddl_20261202_184441",
+    "exp_agente_gemini_zs_filas": "exp_agente_gemini_zs_filas_20261202_212252",
+    "exp_agente_gemini_fs_ddl": "exp_agente_gemini_fs_ddl_20261202_214151",
+    "exp_agente_gemini_fs_filas": "exp_agente_gemini_fs_filas_20261202_220003",
+    "referencia_haiku_120": "referencia_haiku_120_20261202_201753",
+    "referencia_gpt_120": "referencia_gpt_120_20261202_201713",
+    "referencia_gemini_120": "referencia_gemini_120_20261202_221835"
+  }
+}

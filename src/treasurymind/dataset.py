@@ -1,4 +1,4 @@
-"""Lectura del conjunto de evaluación (ground-truth_v2.xlsx)."""
+"""Lectura del conjunto de evaluación (data/ground-truth_v*.xlsx)."""
 import warnings
 from dataclasses import dataclass
 from pathlib import Path

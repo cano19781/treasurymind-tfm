@@ -1,0 +1,11 @@
+{
+  "descripcion": "Mecanismo de control de la interfaz (requisito 4): conjunto Rashomon con ε = 5 pp del experimento completo (apartado 6.2.1 de la memoria). La primera configuración es la mejor (89,4 %) y es la que se presenta; las demás se usan para medir el desacuerdo. Con τ = 1 se exige que todas coincidan (apartado 6.2.5).",
+  "configuraciones": [
+    "exp_agente_haiku_fs_filas",
+    "exp_agente_haiku_fs_ddl",
+    "exp_agente_haiku_zs_ddl",
+    "exp_agente_haiku_zs_filas"
+  ],
+  "tau": 1.0,
+  "modo": "aviso"
+}
