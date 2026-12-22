@@ -1,0 +1,104 @@
+{
+  "particiones": 1000,
+  "semilla": 20261222,
+  "epsilon": 0.05,
+  "sql_reejecutadas_fuera_de_cache": 0,
+  "completo": {
+    "conjunto": [
+      "exp_agente_haiku_zs_ddl",
+      "exp_agente_haiku_zs_filas",
+      "exp_agente_haiku_fs_ddl",
+      "exp_agente_haiku_fs_filas"
+    ],
+    "mejor": "exp_agente_haiku_fs_filas",
+    "auroc": 0.8196317618798395,
+    "precision_sin_control": 0.8944444444444445,
+    "cobertura_tau1": 0.7333333333333333,
+    "precision_tau1": 0.9659090909090909
+  },
+  "conjuntos": {
+    "exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 548,
+    "exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 104,
+    "exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 67,
+    "exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 67,
+    "exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 38,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 23,
+    "exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 22,
+    "exp_agente_gpt_fs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 19,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 15,
+    "exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 14,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 8,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 7,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 6,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 6,
+    "exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 5,
+    "exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 5,
+    "exp_agente_gpt_fs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 4,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 4,
+    "exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 4,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 3,
+    "exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 3,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 3,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 2,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 2,
+    "exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 2,
+    "exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 2,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 2,
+    "exp_agente_gpt_fs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 1,
+    "exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 1,
+    "exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 1,
+    "exp_agente_gpt_zs_ddl + exp_agente_gpt_zs_filas": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas": 1,
+    "exp_agente_gpt_fs_filas + exp_agente_gpt_zs_ddl + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_filas": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl": 1,
+    "exp_agente_gpt_fs_ddl + exp_agente_gpt_fs_filas + exp_agente_gpt_zs_filas + exp_agente_haiku_fs_ddl + exp_agente_haiku_fs_filas + exp_agente_haiku_zs_ddl + exp_agente_haiku_zs_filas": 1
+  },
+  "mejor_configuracion": {
+    "exp_agente_haiku_fs_filas": 542,
+    "exp_agente_haiku_fs_ddl": 398,
+    "exp_agente_haiku_zs_ddl": 28,
+    "exp_agente_haiku_zs_filas": 19,
+    "exp_agente_gpt_zs_filas": 7,
+    "exp_agente_gpt_fs_ddl": 4,
+    "exp_agente_gpt_zs_ddl": 1,
+    "exp_agente_gpt_fs_filas": 1
+  },
+  "particiones_con_conjunto_de_una_sola_configuracion": 0,
+  "auroc": {
+    "mediana": 0.8063259088581669,
+    "p2_5": 0.694998460309299,
+    "p97_5": 0.903858061778834
+  },
+  "auroc_mayor_0_5": 1.0,
+  "precision_sin_control": {
+    "mediana": 0.8833333333333333,
+    "p2_5": 0.8221584699453551,
+    "p97_5": 0.9277777777777778
+  },
+  "cobertura_tau1": {
+    "mediana": 0.735632183908046,
+    "p2_5": 0.5932203389830508,
+    "p97_5": 0.877827868852459
+  },
+  "precision_tau1": {
+    "mediana": 0.9609882305194806,
+    "p2_5": 0.910342617152962,
+    "p97_5": 1.0
+  },
+  "ganancia_precision_pp": {
+    "mediana": 7.591268611312884,
+    "p2_5": 4.064513131359356,
+    "p97_5": 13.758773470593026
+  },
+  "ganancia_positiva": 1.0,
+  "conjunto_igual_al_completo": 0.548,
+  "conjunto_solo_haiku": 0.786,
+  "mejor_haiku": 0.987
+}
